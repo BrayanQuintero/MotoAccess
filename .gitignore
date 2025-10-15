@@ -1,0 +1,64 @@
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Archivos de compilación
+bin/
+obj/
+
+# Archivos generados por el sistema
+*.log
+*.tlog
+
+# Archivos de paquetes NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Archivos de configuración del usuario
+*.userprefs
+
+# Archivos de base de datos locales
+*.mdf
+*.ldf
+
+# Archivos temporales y de respaldo
+*.tmp
+*.bak
+*.old
+*.orig
+
+# Configuración de Rider (si se usa)
+.idea/
+*.sln.iml
+
+# Archivos de publicación
+publish/
+
+# Archivos de configuración para VS Code
+.vscode/
+
+# Archivos de diseño
+*.Designer.cs
+
+# Archivos generados por el diseñador de formularios (aunque suelen estar en control de versiones)
+# Puedes excluirlos si los generas automáticamente
+#*.resx
+
+# Archivos de Test (si aplica)
+TestResults/
+*.trx
+*.coverage
+
+# Archivos de herramientas de análisis
+*.dotCover
+*.scc
+
+# Certificados y claves
+*.pfx
+*.key
+
+# Archivos de configuración secretos (si los tienes)
+secrets.json
