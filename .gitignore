@@ -42,7 +42,6 @@ publish/
 
 # Archivos generados por el diseñador de formularios (aunque suelen estar en control de versiones)
 # Puedes excluirlos si los generas automáticamente
-#*.resx
 
 # Archivos de Test (si aplica)
 TestResults/
