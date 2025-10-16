@@ -40,9 +40,6 @@ publish/
 # Archivos de configuración para VS Code
 .vscode/
 
-# Archivos de diseño
-*.Designer.cs
-
 # Archivos generados por el diseñador de formularios (aunque suelen estar en control de versiones)
 # Puedes excluirlos si los generas automáticamente
 #*.resx
