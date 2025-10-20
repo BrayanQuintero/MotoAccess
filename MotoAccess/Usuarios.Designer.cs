@@ -85,7 +85,7 @@
             this.lblTotalUsuarios.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTotalUsuarios.AutoSize = true;
             this.lblTotalUsuarios.Font = new System.Drawing.Font("Microsoft YaHei", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalUsuarios.Location = new System.Drawing.Point(998, 424);
+            this.lblTotalUsuarios.Location = new System.Drawing.Point(652, 398);
             this.lblTotalUsuarios.Name = "lblTotalUsuarios";
             this.lblTotalUsuarios.Size = new System.Drawing.Size(118, 17);
             this.lblTotalUsuarios.TabIndex = 33;
@@ -104,9 +104,9 @@
             this.grBInfo.Controls.Add(this.lblInfoUsuario);
             this.grBInfo.Controls.Add(this.txtContraseña);
             this.grBInfo.Controls.Add(this.txtEmail);
-            this.grBInfo.Location = new System.Drawing.Point(12, 103);
+            this.grBInfo.Location = new System.Drawing.Point(10, 103);
             this.grBInfo.Name = "grBInfo";
-            this.grBInfo.Size = new System.Drawing.Size(913, 265);
+            this.grBInfo.Size = new System.Drawing.Size(523, 265);
             this.grBInfo.TabIndex = 32;
             this.grBInfo.TabStop = false;
             // 
@@ -122,7 +122,7 @@
             this.grBPermisos.Controls.Add(this.chkPromociones);
             this.grBPermisos.Controls.Add(this.chkCotizaciones);
             this.grBPermisos.Controls.Add(this.chkStock);
-            this.grBPermisos.Location = new System.Drawing.Point(732, 56);
+            this.grBPermisos.Location = new System.Drawing.Point(331, 48);
             this.grBPermisos.Name = "grBPermisos";
             this.grBPermisos.Size = new System.Drawing.Size(175, 188);
             this.grBPermisos.TabIndex = 28;
@@ -282,9 +282,9 @@
             // txtNombreU
             // 
             this.txtNombreU.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtNombreU.Location = new System.Drawing.Point(109, 52);
+            this.txtNombreU.Location = new System.Drawing.Point(117, 53);
             this.txtNombreU.Name = "txtNombreU";
-            this.txtNombreU.Size = new System.Drawing.Size(591, 20);
+            this.txtNombreU.Size = new System.Drawing.Size(191, 20);
             this.txtNombreU.TabIndex = 25;
             // 
             // lblContraseña
@@ -324,18 +324,18 @@
             // txtContraseña
             // 
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtContraseña.Location = new System.Drawing.Point(109, 109);
+            this.txtContraseña.Location = new System.Drawing.Point(117, 112);
             this.txtContraseña.Name = "txtContraseña";
-            this.txtContraseña.Size = new System.Drawing.Size(591, 20);
+            this.txtContraseña.Size = new System.Drawing.Size(75, 20);
             this.txtContraseña.TabIndex = 2;
             this.txtContraseña.UseSystemPasswordChar = true;
             // 
             // txtEmail
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtEmail.Location = new System.Drawing.Point(109, 82);
+            this.txtEmail.Location = new System.Drawing.Point(117, 85);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(591, 20);
+            this.txtEmail.Size = new System.Drawing.Size(191, 20);
             this.txtEmail.TabIndex = 1;
             // 
             // label1
@@ -364,7 +364,7 @@
             // 
             this.txtBuscar.AutoSize = true;
             this.txtBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscar.Location = new System.Drawing.Point(15, 8);
+            this.txtBuscar.Location = new System.Drawing.Point(237, 9);
             this.txtBuscar.Name = "txtBuscar";
             this.txtBuscar.Size = new System.Drawing.Size(65, 20);
             this.txtBuscar.TabIndex = 1;
@@ -374,9 +374,9 @@
             // 
             this.txtBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtBuscarUsuario.Location = new System.Drawing.Point(103, 10);
+            this.txtBuscarUsuario.Location = new System.Drawing.Point(72, 11);
             this.txtBuscarUsuario.Name = "txtBuscarUsuario";
-            this.txtBuscarUsuario.Size = new System.Drawing.Size(643, 20);
+            this.txtBuscarUsuario.Size = new System.Drawing.Size(137, 20);
             this.txtBuscarUsuario.TabIndex = 0;
             // 
             // dataGridView1
@@ -389,7 +389,7 @@
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridView1.Location = new System.Drawing.Point(35, 456);
             this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(1131, 157);
+            this.dataGridView1.Size = new System.Drawing.Size(752, 157);
             this.dataGridView1.TabIndex = 26;
             // 
             // btnModificar
@@ -401,7 +401,7 @@
             this.btnModificar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnModificar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnModificar.Image = global::MotoAccess.Properties.Resources.edit;
-            this.btnModificar.Location = new System.Drawing.Point(931, 205);
+            this.btnModificar.Location = new System.Drawing.Point(153, 374);
             this.btnModificar.Name = "btnModificar";
             this.btnModificar.Size = new System.Drawing.Size(75, 33);
             this.btnModificar.TabIndex = 34;
@@ -416,7 +416,7 @@
             this.btnBorrar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.btnBorrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBorrar.Image = global::MotoAccess.Properties.Resources.delete;
-            this.btnBorrar.Location = new System.Drawing.Point(931, 255);
+            this.btnBorrar.Location = new System.Drawing.Point(243, 372);
             this.btnBorrar.Name = "btnBorrar";
             this.btnBorrar.Size = new System.Drawing.Size(75, 36);
             this.btnBorrar.TabIndex = 29;
@@ -431,7 +431,7 @@
             this.btnCancelar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelar.Image = global::MotoAccess.Properties.Resources.cancel;
-            this.btnCancelar.Location = new System.Drawing.Point(931, 310);
+            this.btnCancelar.Location = new System.Drawing.Point(341, 371);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(75, 37);
             this.btnCancelar.TabIndex = 28;
@@ -446,7 +446,7 @@
             this.btnAgregar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAgregar.Image = global::MotoAccess.Properties.Resources.add;
-            this.btnAgregar.Location = new System.Drawing.Point(931, 151);
+            this.btnAgregar.Location = new System.Drawing.Point(60, 374);
             this.btnAgregar.Name = "btnAgregar";
             this.btnAgregar.Size = new System.Drawing.Size(75, 33);
             this.btnAgregar.TabIndex = 27;
