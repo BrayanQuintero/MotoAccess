@@ -72,6 +72,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
+            this.txtBuscarE = new System.Windows.Forms.Label();
             this.grBInfo.SuspendLayout();
             this.grBPermisos.SuspendLayout();
             this.grBRoles.SuspendLayout();
@@ -352,6 +353,7 @@
             // 
             this.grBBuscar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grBBuscar.Controls.Add(this.txtBuscarE);
             this.grBBuscar.Controls.Add(this.txtBuscar);
             this.grBBuscar.Controls.Add(this.txtBuscarUsuario);
             this.grBBuscar.Location = new System.Drawing.Point(35, 418);
@@ -364,7 +366,7 @@
             // 
             this.txtBuscar.AutoSize = true;
             this.txtBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscar.Location = new System.Drawing.Point(237, 9);
+            this.txtBuscar.Location = new System.Drawing.Point(275, 12);
             this.txtBuscar.Name = "txtBuscar";
             this.txtBuscar.Size = new System.Drawing.Size(65, 20);
             this.txtBuscar.TabIndex = 1;
@@ -374,7 +376,7 @@
             // 
             this.txtBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtBuscarUsuario.Location = new System.Drawing.Point(72, 11);
+            this.txtBuscarUsuario.Location = new System.Drawing.Point(132, 9);
             this.txtBuscarUsuario.Name = "txtBuscarUsuario";
             this.txtBuscarUsuario.Size = new System.Drawing.Size(137, 20);
             this.txtBuscarUsuario.TabIndex = 0;
@@ -612,6 +614,16 @@
             this.lblFecha.Text = "Fecha: 01/10/2025";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
+            // txtBuscarE
+            // 
+            this.txtBuscarE.AutoSize = true;
+            this.txtBuscarE.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBuscarE.Location = new System.Drawing.Point(6, 9);
+            this.txtBuscarE.Name = "txtBuscarE";
+            this.txtBuscarE.Size = new System.Drawing.Size(120, 15);
+            this.txtBuscarE.TabIndex = 2;
+            this.txtBuscarE.Text = "Email del usuario";
+            // 
             // Usuarios
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -693,5 +705,6 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label lblUsuarios;
         private System.Windows.Forms.Label lblFecha;
+        private System.Windows.Forms.Label txtBuscarE;
     }
 }
