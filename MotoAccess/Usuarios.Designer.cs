@@ -31,21 +31,19 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Usuarios));
             this.lblTotalUsuarios = new System.Windows.Forms.Label();
             this.grBInfo = new System.Windows.Forms.GroupBox();
-            this.grBPermisos = new System.Windows.Forms.GroupBox();
-            this.chkUsuarios = new System.Windows.Forms.CheckBox();
-            this.lblPermisos = new System.Windows.Forms.Label();
-            this.chkVentas = new System.Windows.Forms.CheckBox();
-            this.chkProductos = new System.Windows.Forms.CheckBox();
-            this.chkClientes = new System.Windows.Forms.CheckBox();
-            this.chkPromociones = new System.Windows.Forms.CheckBox();
-            this.chkCotizaciones = new System.Windows.Forms.CheckBox();
-            this.chkStock = new System.Windows.Forms.CheckBox();
             this.grBRoles = new System.Windows.Forms.GroupBox();
             this.lblRoles = new System.Windows.Forms.Label();
             this.rdbEncargadoCaja = new System.Windows.Forms.RadioButton();
             this.rdbGerente = new System.Windows.Forms.RadioButton();
             this.rdbAlmacenista = new System.Windows.Forms.RadioButton();
             this.lblNombreU = new System.Windows.Forms.Label();
+            this.grBPermisos = new System.Windows.Forms.GroupBox();
+            this.chkUsuarios = new System.Windows.Forms.CheckBox();
+            this.lblPermisos = new System.Windows.Forms.Label();
+            this.chkVentas = new System.Windows.Forms.CheckBox();
+            this.chkProductos = new System.Windows.Forms.CheckBox();
+            this.chkCategorias = new System.Windows.Forms.CheckBox();
+            this.chkCotizaciones = new System.Windows.Forms.CheckBox();
             this.txtNombreU = new System.Windows.Forms.TextBox();
             this.lblContraseña = new System.Windows.Forms.Label();
             this.lblEmail = new System.Windows.Forms.Label();
@@ -53,6 +51,7 @@
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.grBBuscar = new System.Windows.Forms.GroupBox();
+            this.btnBuscarUsuario = new System.Windows.Forms.Button();
             this.txtBuscarE = new System.Windows.Forms.Label();
             this.txtBuscarUsuario = new System.Windows.Forms.TextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
@@ -62,18 +61,18 @@
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblHora = new System.Windows.Forms.Label();
             this.lblUbicacion = new System.Windows.Forms.Label();
-            this.lblInicio = new System.Windows.Forms.Label();
-            this.lblCotizaciones = new System.Windows.Forms.Label();
-            this.lblVentas = new System.Windows.Forms.Label();
             this.lbllogo = new System.Windows.Forms.Label();
-            this.lblProductos = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
-            this.btnBuscarUsuario = new System.Windows.Forms.Button();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
             this.grBInfo.SuspendLayout();
-            this.grBPermisos.SuspendLayout();
             this.grBRoles.SuspendLayout();
+            this.grBPermisos.SuspendLayout();
             this.grBBuscar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.gbxMenu.SuspendLayout();
@@ -110,107 +109,6 @@
             this.grBInfo.TabStop = false;
             this.grBInfo.Text = "Informacion del usuario";
             this.grBInfo.UseCompatibleTextRendering = true;
-            // 
-            // grBPermisos
-            // 
-            this.grBPermisos.Anchor = System.Windows.Forms.AnchorStyles.Right;
-            this.grBPermisos.BackColor = System.Drawing.SystemColors.GradientActiveCaption;
-            this.grBPermisos.Controls.Add(this.chkUsuarios);
-            this.grBPermisos.Controls.Add(this.lblPermisos);
-            this.grBPermisos.Controls.Add(this.chkVentas);
-            this.grBPermisos.Controls.Add(this.chkProductos);
-            this.grBPermisos.Controls.Add(this.chkClientes);
-            this.grBPermisos.Controls.Add(this.chkPromociones);
-            this.grBPermisos.Controls.Add(this.chkCotizaciones);
-            this.grBPermisos.Controls.Add(this.chkStock);
-            this.grBPermisos.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grBPermisos.Location = new System.Drawing.Point(331, 28);
-            this.grBPermisos.Name = "grBPermisos";
-            this.grBPermisos.Size = new System.Drawing.Size(175, 188);
-            this.grBPermisos.TabIndex = 28;
-            this.grBPermisos.TabStop = false;
-            this.grBPermisos.UseCompatibleTextRendering = true;
-            // 
-            // chkUsuarios
-            // 
-            this.chkUsuarios.AutoSize = true;
-            this.chkUsuarios.Location = new System.Drawing.Point(42, 140);
-            this.chkUsuarios.Name = "chkUsuarios";
-            this.chkUsuarios.Size = new System.Drawing.Size(121, 17);
-            this.chkUsuarios.TabIndex = 20;
-            this.chkUsuarios.Text = "Gestion de Usuarios";
-            this.chkUsuarios.UseVisualStyleBackColor = true;
-            // 
-            // lblPermisos
-            // 
-            this.lblPermisos.AutoSize = true;
-            this.lblPermisos.Font = new System.Drawing.Font("MS Reference Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPermisos.Location = new System.Drawing.Point(26, 0);
-            this.lblPermisos.Name = "lblPermisos";
-            this.lblPermisos.Size = new System.Drawing.Size(78, 16);
-            this.lblPermisos.TabIndex = 11;
-            this.lblPermisos.Text = "Permisos:";
-            // 
-            // chkVentas
-            // 
-            this.chkVentas.AutoSize = true;
-            this.chkVentas.Location = new System.Drawing.Point(42, 42);
-            this.chkVentas.Name = "chkVentas";
-            this.chkVentas.Size = new System.Drawing.Size(59, 17);
-            this.chkVentas.TabIndex = 14;
-            this.chkVentas.Text = "Ventas";
-            this.chkVentas.UseVisualStyleBackColor = true;
-            // 
-            // chkProductos
-            // 
-            this.chkProductos.AutoSize = true;
-            this.chkProductos.Location = new System.Drawing.Point(42, 163);
-            this.chkProductos.Name = "chkProductos";
-            this.chkProductos.Size = new System.Drawing.Size(128, 17);
-            this.chkProductos.TabIndex = 15;
-            this.chkProductos.Text = "Gestion de Productos";
-            this.chkProductos.UseVisualStyleBackColor = true;
-            // 
-            // chkClientes
-            // 
-            this.chkClientes.AutoSize = true;
-            this.chkClientes.Location = new System.Drawing.Point(42, 115);
-            this.chkClientes.Name = "chkClientes";
-            this.chkClientes.Size = new System.Drawing.Size(117, 17);
-            this.chkClientes.TabIndex = 16;
-            this.chkClientes.Text = "Gestion de Clientes";
-            this.chkClientes.UseVisualStyleBackColor = true;
-            // 
-            // chkPromociones
-            // 
-            this.chkPromociones.AutoSize = true;
-            this.chkPromociones.Location = new System.Drawing.Point(42, 92);
-            this.chkPromociones.Name = "chkPromociones";
-            this.chkPromociones.Size = new System.Drawing.Size(87, 17);
-            this.chkPromociones.TabIndex = 17;
-            this.chkPromociones.Text = "Promociones";
-            this.chkPromociones.UseVisualStyleBackColor = true;
-            // 
-            // chkCotizaciones
-            // 
-            this.chkCotizaciones.AutoSize = true;
-            this.chkCotizaciones.Location = new System.Drawing.Point(42, 69);
-            this.chkCotizaciones.Name = "chkCotizaciones";
-            this.chkCotizaciones.Size = new System.Drawing.Size(86, 17);
-            this.chkCotizaciones.TabIndex = 19;
-            this.chkCotizaciones.Text = "Cotizaciones";
-            this.chkCotizaciones.UseVisualStyleBackColor = true;
-            // 
-            // chkStock
-            // 
-            this.chkStock.AutoSize = true;
-            this.chkStock.Location = new System.Drawing.Point(42, 19);
-            this.chkStock.Name = "chkStock";
-            this.chkStock.Size = new System.Drawing.Size(52, 18);
-            this.chkStock.TabIndex = 18;
-            this.chkStock.Text = "Stock";
-            this.chkStock.UseCompatibleTextRendering = true;
-            this.chkStock.UseVisualStyleBackColor = true;
             // 
             // grBRoles
             // 
@@ -285,6 +183,84 @@
             this.lblNombreU.TabIndex = 26;
             this.lblNombreU.Text = "Nombre:";
             // 
+            // grBPermisos
+            // 
+            this.grBPermisos.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            this.grBPermisos.BackColor = System.Drawing.SystemColors.GradientActiveCaption;
+            this.grBPermisos.Controls.Add(this.chkUsuarios);
+            this.grBPermisos.Controls.Add(this.lblPermisos);
+            this.grBPermisos.Controls.Add(this.chkVentas);
+            this.grBPermisos.Controls.Add(this.chkProductos);
+            this.grBPermisos.Controls.Add(this.chkCategorias);
+            this.grBPermisos.Controls.Add(this.chkCotizaciones);
+            this.grBPermisos.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grBPermisos.Location = new System.Drawing.Point(331, 38);
+            this.grBPermisos.Name = "grBPermisos";
+            this.grBPermisos.Size = new System.Drawing.Size(175, 146);
+            this.grBPermisos.TabIndex = 28;
+            this.grBPermisos.TabStop = false;
+            this.grBPermisos.UseCompatibleTextRendering = true;
+            // 
+            // chkUsuarios
+            // 
+            this.chkUsuarios.AutoSize = true;
+            this.chkUsuarios.Location = new System.Drawing.Point(45, 100);
+            this.chkUsuarios.Name = "chkUsuarios";
+            this.chkUsuarios.Size = new System.Drawing.Size(121, 17);
+            this.chkUsuarios.TabIndex = 20;
+            this.chkUsuarios.Text = "Gestion de Usuarios";
+            this.chkUsuarios.UseVisualStyleBackColor = true;
+            // 
+            // lblPermisos
+            // 
+            this.lblPermisos.AutoSize = true;
+            this.lblPermisos.Font = new System.Drawing.Font("MS Reference Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPermisos.Location = new System.Drawing.Point(26, 0);
+            this.lblPermisos.Name = "lblPermisos";
+            this.lblPermisos.Size = new System.Drawing.Size(78, 16);
+            this.lblPermisos.TabIndex = 11;
+            this.lblPermisos.Text = "Permisos:";
+            // 
+            // chkVentas
+            // 
+            this.chkVentas.AutoSize = true;
+            this.chkVentas.Location = new System.Drawing.Point(45, 32);
+            this.chkVentas.Name = "chkVentas";
+            this.chkVentas.Size = new System.Drawing.Size(59, 17);
+            this.chkVentas.TabIndex = 14;
+            this.chkVentas.Text = "Ventas";
+            this.chkVentas.UseVisualStyleBackColor = true;
+            // 
+            // chkProductos
+            // 
+            this.chkProductos.AutoSize = true;
+            this.chkProductos.Location = new System.Drawing.Point(45, 124);
+            this.chkProductos.Name = "chkProductos";
+            this.chkProductos.Size = new System.Drawing.Size(128, 17);
+            this.chkProductos.TabIndex = 15;
+            this.chkProductos.Text = "Gestion de Productos";
+            this.chkProductos.UseVisualStyleBackColor = true;
+            // 
+            // chkCategorias
+            // 
+            this.chkCategorias.AutoSize = true;
+            this.chkCategorias.Location = new System.Drawing.Point(45, 55);
+            this.chkCategorias.Name = "chkCategorias";
+            this.chkCategorias.Size = new System.Drawing.Size(78, 17);
+            this.chkCategorias.TabIndex = 17;
+            this.chkCategorias.Text = "Categorías";
+            this.chkCategorias.UseVisualStyleBackColor = true;
+            // 
+            // chkCotizaciones
+            // 
+            this.chkCotizaciones.AutoSize = true;
+            this.chkCotizaciones.Location = new System.Drawing.Point(45, 78);
+            this.chkCotizaciones.Name = "chkCotizaciones";
+            this.chkCotizaciones.Size = new System.Drawing.Size(86, 17);
+            this.chkCotizaciones.TabIndex = 19;
+            this.chkCotizaciones.Text = "Cotizaciones";
+            this.chkCotizaciones.UseVisualStyleBackColor = true;
+            // 
             // txtNombreU
             // 
             this.txtNombreU.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
@@ -322,7 +298,7 @@
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtContraseña.Location = new System.Drawing.Point(117, 112);
             this.txtContraseña.Name = "txtContraseña";
-            this.txtContraseña.Size = new System.Drawing.Size(75, 29);
+            this.txtContraseña.Size = new System.Drawing.Size(101, 29);
             this.txtContraseña.TabIndex = 2;
             this.txtContraseña.UseSystemPasswordChar = true;
             // 
@@ -356,6 +332,24 @@
             this.grBBuscar.Size = new System.Drawing.Size(752, 37);
             this.grBBuscar.TabIndex = 30;
             this.grBBuscar.TabStop = false;
+            // 
+            // btnBuscarUsuario
+            // 
+            this.btnBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnBuscarUsuario.BackColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBuscarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.btnBuscarUsuario.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBuscarUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBuscarUsuario.ForeColor = System.Drawing.Color.White;
+            this.btnBuscarUsuario.Location = new System.Drawing.Point(275, 5);
+            this.btnBuscarUsuario.Name = "btnBuscarUsuario";
+            this.btnBuscarUsuario.Size = new System.Drawing.Size(76, 27);
+            this.btnBuscarUsuario.TabIndex = 39;
+            this.btnBuscarUsuario.Text = "Buscar";
+            this.btnBuscarUsuario.UseVisualStyleBackColor = false;
             // 
             // txtBuscarE
             // 
@@ -440,15 +434,16 @@
             this.gbxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.gbxMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.gbxMenu.Controls.Add(this.label4);
+            this.gbxMenu.Controls.Add(this.label3);
             this.gbxMenu.Controls.Add(this.lblHora);
             this.gbxMenu.Controls.Add(this.lblUbicacion);
-            this.gbxMenu.Controls.Add(this.lblInicio);
-            this.gbxMenu.Controls.Add(this.lblCotizaciones);
-            this.gbxMenu.Controls.Add(this.lblVentas);
+            this.gbxMenu.Controls.Add(this.label7);
+            this.gbxMenu.Controls.Add(this.label6);
+            this.gbxMenu.Controls.Add(this.label5);
             this.gbxMenu.Controls.Add(this.lbllogo);
-            this.gbxMenu.Controls.Add(this.lblProductos);
+            this.gbxMenu.Controls.Add(this.label8);
             this.gbxMenu.Controls.Add(this.label2);
-            this.gbxMenu.Controls.Add(this.lblUsuarios);
             this.gbxMenu.Controls.Add(this.lblFecha);
             this.gbxMenu.Location = new System.Drawing.Point(-1, -8);
             this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
@@ -486,47 +481,6 @@
             this.lblUbicacion.Text = "Ubicacion: Navojoa, Sonora";
             this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblInicio
-            // 
-            this.lblInicio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblInicio.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInicio.ForeColor = System.Drawing.Color.Black;
-            this.lblInicio.Location = new System.Drawing.Point(0, 8);
-            this.lblInicio.Margin = new System.Windows.Forms.Padding(0);
-            this.lblInicio.Name = "lblInicio";
-            this.lblInicio.Size = new System.Drawing.Size(96, 55);
-            this.lblInicio.TabIndex = 7;
-            this.lblInicio.Text = "Inicio";
-            this.lblInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblInicio.Click += new System.EventHandler(this.lblInicio_Click);
-            this.lblInicio.MouseHover += new System.EventHandler(this.lblInicio_MouseHover);
-            // 
-            // lblCotizaciones
-            // 
-            this.lblCotizaciones.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblCotizaciones.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCotizaciones.ForeColor = System.Drawing.Color.Black;
-            this.lblCotizaciones.Location = new System.Drawing.Point(203, 8);
-            this.lblCotizaciones.Margin = new System.Windows.Forms.Padding(0);
-            this.lblCotizaciones.Name = "lblCotizaciones";
-            this.lblCotizaciones.Size = new System.Drawing.Size(184, 55);
-            this.lblCotizaciones.TabIndex = 6;
-            this.lblCotizaciones.Text = "Cotizaciones";
-            this.lblCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblVentas
-            // 
-            this.lblVentas.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblVentas.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVentas.ForeColor = System.Drawing.Color.Black;
-            this.lblVentas.Location = new System.Drawing.Point(96, 8);
-            this.lblVentas.Margin = new System.Windows.Forms.Padding(0);
-            this.lblVentas.Name = "lblVentas";
-            this.lblVentas.Size = new System.Drawing.Size(107, 55);
-            this.lblVentas.TabIndex = 1;
-            this.lblVentas.Text = "Ventas";
-            this.lblVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
             // lbllogo
             // 
             this.lbllogo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -539,19 +493,6 @@
             this.lbllogo.Size = new System.Drawing.Size(220, 55);
             this.lbllogo.TabIndex = 0;
             this.lbllogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblProductos
-            // 
-            this.lblProductos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblProductos.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProductos.ForeColor = System.Drawing.Color.Black;
-            this.lblProductos.Location = new System.Drawing.Point(387, 6);
-            this.lblProductos.Margin = new System.Windows.Forms.Padding(0);
-            this.lblProductos.Name = "lblProductos";
-            this.lblProductos.Size = new System.Drawing.Size(147, 57);
-            this.lblProductos.TabIndex = 2;
-            this.lblProductos.Text = "Productos";
-            this.lblProductos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // label2
             // 
@@ -567,19 +508,6 @@
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.label2.UseCompatibleTextRendering = true;
             // 
-            // lblUsuarios
-            // 
-            this.lblUsuarios.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.lblUsuarios.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsuarios.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
-            this.lblUsuarios.Location = new System.Drawing.Point(534, 6);
-            this.lblUsuarios.Margin = new System.Windows.Forms.Padding(0);
-            this.lblUsuarios.Name = "lblUsuarios";
-            this.lblUsuarios.Size = new System.Drawing.Size(133, 57);
-            this.lblUsuarios.TabIndex = 3;
-            this.lblUsuarios.Text = "Usuarios";
-            this.lblUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
             // lblFecha
             // 
             this.lblFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -594,23 +522,82 @@
             this.lblFecha.Text = "Fecha: 01/10/2025";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // btnBuscarUsuario
+            // label3
             // 
-            this.btnBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnBuscarUsuario.BackColor = System.Drawing.Color.DimGray;
-            this.btnBuscarUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
-            this.btnBuscarUsuario.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
-            this.btnBuscarUsuario.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
-            this.btnBuscarUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBuscarUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnBuscarUsuario.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarUsuario.Location = new System.Drawing.Point(275, 5);
-            this.btnBuscarUsuario.Name = "btnBuscarUsuario";
-            this.btnBuscarUsuario.Size = new System.Drawing.Size(76, 27);
-            this.btnBuscarUsuario.TabIndex = 39;
-            this.btnBuscarUsuario.Text = "Buscar";
-            this.btnBuscarUsuario.UseVisualStyleBackColor = false;
+            this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.White;
+            this.label3.Location = new System.Drawing.Point(462, 8);
+            this.label3.Margin = new System.Windows.Forms.Padding(0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(111, 55);
+            this.label3.TabIndex = 74;
+            this.label3.Text = "Categorías";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label4
+            // 
+            this.label4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(573, 8);
+            this.label4.Margin = new System.Windows.Forms.Padding(0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(99, 55);
+            this.label4.TabIndex = 71;
+            this.label4.Text = "Usuarios";
+            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label5
+            // 
+            this.label5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Black;
+            this.label5.Location = new System.Drawing.Point(0, 8);
+            this.label5.Margin = new System.Windows.Forms.Padding(0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(96, 55);
+            this.label5.TabIndex = 73;
+            this.label5.Text = "Inicio";
+            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label6
+            // 
+            this.label6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(203, 8);
+            this.label6.Margin = new System.Windows.Forms.Padding(0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(137, 55);
+            this.label6.TabIndex = 72;
+            this.label6.Text = "Cotizaciones";
+            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label7
+            // 
+            this.label7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.Black;
+            this.label7.Location = new System.Drawing.Point(338, 8);
+            this.label7.Margin = new System.Windows.Forms.Padding(0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(124, 55);
+            this.label7.TabIndex = 70;
+            this.label7.Text = "Productos";
+            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label8
+            // 
+            this.label8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.Black;
+            this.label8.Location = new System.Drawing.Point(96, 8);
+            this.label8.Margin = new System.Windows.Forms.Padding(0);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(107, 55);
+            this.label8.TabIndex = 69;
+            this.label8.Text = "Ventas";
+            this.label8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // Usuarios
             // 
@@ -634,10 +621,10 @@
             this.Load += new System.EventHandler(this.Form5_Load);
             this.grBInfo.ResumeLayout(false);
             this.grBInfo.PerformLayout();
-            this.grBPermisos.ResumeLayout(false);
-            this.grBPermisos.PerformLayout();
             this.grBRoles.ResumeLayout(false);
             this.grBRoles.PerformLayout();
+            this.grBPermisos.ResumeLayout(false);
+            this.grBPermisos.PerformLayout();
             this.grBBuscar.ResumeLayout(false);
             this.grBBuscar.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
@@ -655,10 +642,8 @@
         private System.Windows.Forms.Label lblPermisos;
         private System.Windows.Forms.CheckBox chkVentas;
         private System.Windows.Forms.CheckBox chkProductos;
-        private System.Windows.Forms.CheckBox chkClientes;
-        private System.Windows.Forms.CheckBox chkPromociones;
+        private System.Windows.Forms.CheckBox chkCategorias;
         private System.Windows.Forms.CheckBox chkCotizaciones;
-        private System.Windows.Forms.CheckBox chkStock;
         private System.Windows.Forms.GroupBox grBRoles;
         private System.Windows.Forms.Label lblRoles;
         private System.Windows.Forms.RadioButton rdbEncargadoCaja;
@@ -680,15 +665,16 @@
         private System.Windows.Forms.GroupBox gbxMenu;
         private System.Windows.Forms.Label lblHora;
         private System.Windows.Forms.Label lblUbicacion;
-        private System.Windows.Forms.Label lblInicio;
-        private System.Windows.Forms.Label lblCotizaciones;
-        private System.Windows.Forms.Label lblVentas;
         private System.Windows.Forms.Label lbllogo;
-        private System.Windows.Forms.Label lblProductos;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label lblUsuarios;
         private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label txtBuscarE;
         private System.Windows.Forms.Button btnBuscarUsuario;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
     }
 }

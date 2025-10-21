@@ -31,6 +31,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Cotizaciones));
             this.lblCotizacion = new System.Windows.Forms.Label();
             this.grbBuscarVenta = new System.Windows.Forms.GroupBox();
+            this.lbl_IDCotizacion = new System.Windows.Forms.Label();
             this.btnBuscarVenta = new System.Windows.Forms.Button();
             this.txtBuscarVenta = new System.Windows.Forms.TextBox();
             this.grbInfoProducto = new System.Windows.Forms.GroupBox();
@@ -67,15 +68,15 @@
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblHora = new System.Windows.Forms.Label();
             this.lblUbicacion = new System.Windows.Forms.Label();
-            this.lblInicio = new System.Windows.Forms.Label();
-            this.lblCotizaciones = new System.Windows.Forms.Label();
-            this.lblVentas = new System.Windows.Forms.Label();
-            this.lbllogo = new System.Windows.Forms.Label();
-            this.lblProductos = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
-            this.lbl_IDCotizacion = new System.Windows.Forms.Label();
+            this.lbllogo = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             this.grbBuscarVenta.SuspendLayout();
             this.grbInfoProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
@@ -89,11 +90,11 @@
             // 
             this.lblCotizacion.AutoSize = true;
             this.lblCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCotizacion.Location = new System.Drawing.Point(8, 96);
+            this.lblCotizacion.Location = new System.Drawing.Point(14, 78);
             this.lblCotizacion.Name = "lblCotizacion";
-            this.lblCotizacion.Size = new System.Drawing.Size(107, 24);
+            this.lblCotizacion.Size = new System.Drawing.Size(129, 24);
             this.lblCotizacion.TabIndex = 61;
-            this.lblCotizacion.Text = "Cotización";
+            this.lblCotizacion.Text = "Cotizaciones";
             // 
             // grbBuscarVenta
             // 
@@ -107,6 +108,17 @@
             this.grbBuscarVenta.Size = new System.Drawing.Size(449, 44);
             this.grbBuscarVenta.TabIndex = 62;
             this.grbBuscarVenta.TabStop = false;
+            this.grbBuscarVenta.Text = "Buscar cotización existente";
+            // 
+            // lbl_IDCotizacion
+            // 
+            this.lbl_IDCotizacion.AutoSize = true;
+            this.lbl_IDCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_IDCotizacion.Location = new System.Drawing.Point(16, 16);
+            this.lbl_IDCotizacion.Name = "lbl_IDCotizacion";
+            this.lbl_IDCotizacion.Size = new System.Drawing.Size(112, 20);
+            this.lbl_IDCotizacion.TabIndex = 38;
+            this.lbl_IDCotizacion.Text = "IDCotización";
             // 
             // btnBuscarVenta
             // 
@@ -531,15 +543,16 @@
             this.gbxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.gbxMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.gbxMenu.Controls.Add(this.label3);
+            this.gbxMenu.Controls.Add(this.label2);
             this.gbxMenu.Controls.Add(this.lblHora);
             this.gbxMenu.Controls.Add(this.lblUbicacion);
-            this.gbxMenu.Controls.Add(this.lblInicio);
-            this.gbxMenu.Controls.Add(this.lblCotizaciones);
-            this.gbxMenu.Controls.Add(this.lblVentas);
+            this.gbxMenu.Controls.Add(this.label6);
+            this.gbxMenu.Controls.Add(this.label5);
+            this.gbxMenu.Controls.Add(this.label4);
             this.gbxMenu.Controls.Add(this.lbllogo);
-            this.gbxMenu.Controls.Add(this.lblProductos);
+            this.gbxMenu.Controls.Add(this.label7);
             this.gbxMenu.Controls.Add(this.label1);
-            this.gbxMenu.Controls.Add(this.lblUsuarios);
             this.gbxMenu.Controls.Add(this.lblFecha);
             this.gbxMenu.Location = new System.Drawing.Point(0, -8);
             this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
@@ -577,73 +590,6 @@
             this.lblUbicacion.Text = "Ubicacion: Navojoa, Sonora";
             this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblInicio
-            // 
-            this.lblInicio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblInicio.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInicio.ForeColor = System.Drawing.Color.Black;
-            this.lblInicio.Location = new System.Drawing.Point(0, 8);
-            this.lblInicio.Margin = new System.Windows.Forms.Padding(0);
-            this.lblInicio.Name = "lblInicio";
-            this.lblInicio.Size = new System.Drawing.Size(96, 55);
-            this.lblInicio.TabIndex = 7;
-            this.lblInicio.Text = "Inicio";
-            this.lblInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblInicio.Click += new System.EventHandler(this.lblInicio_Click);
-            this.lblInicio.MouseHover += new System.EventHandler(this.lblInicio_MouseHover);
-            // 
-            // lblCotizaciones
-            // 
-            this.lblCotizaciones.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.lblCotizaciones.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCotizaciones.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
-            this.lblCotizaciones.Location = new System.Drawing.Point(203, 8);
-            this.lblCotizaciones.Margin = new System.Windows.Forms.Padding(0);
-            this.lblCotizaciones.Name = "lblCotizaciones";
-            this.lblCotizaciones.Size = new System.Drawing.Size(184, 55);
-            this.lblCotizaciones.TabIndex = 6;
-            this.lblCotizaciones.Text = "Cotizaciones";
-            this.lblCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblVentas
-            // 
-            this.lblVentas.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblVentas.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVentas.ForeColor = System.Drawing.Color.Black;
-            this.lblVentas.Location = new System.Drawing.Point(96, 8);
-            this.lblVentas.Margin = new System.Windows.Forms.Padding(0);
-            this.lblVentas.Name = "lblVentas";
-            this.lblVentas.Size = new System.Drawing.Size(107, 55);
-            this.lblVentas.TabIndex = 1;
-            this.lblVentas.Text = "Ventas";
-            this.lblVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lbllogo
-            // 
-            this.lbllogo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lbllogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lbllogo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbllogo.Image = global::MotoAccess.Properties.Resources.logo_horizontal_transparente;
-            this.lbllogo.Location = new System.Drawing.Point(1045, 9);
-            this.lbllogo.Margin = new System.Windows.Forms.Padding(0);
-            this.lbllogo.Name = "lbllogo";
-            this.lbllogo.Size = new System.Drawing.Size(220, 55);
-            this.lbllogo.TabIndex = 0;
-            this.lbllogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblProductos
-            // 
-            this.lblProductos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblProductos.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProductos.ForeColor = System.Drawing.Color.Black;
-            this.lblProductos.Location = new System.Drawing.Point(387, 8);
-            this.lblProductos.Margin = new System.Windows.Forms.Padding(0);
-            this.lblProductos.Name = "lblProductos";
-            this.lblProductos.Size = new System.Drawing.Size(147, 55);
-            this.lblProductos.TabIndex = 2;
-            this.lblProductos.Text = "Productos";
-            this.lblProductos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
             // label1
             // 
             this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
@@ -657,18 +603,6 @@
             this.label1.TabIndex = 5;
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.label1.UseCompatibleTextRendering = true;
-            // 
-            // lblUsuarios
-            // 
-            this.lblUsuarios.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblUsuarios.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsuarios.Location = new System.Drawing.Point(534, 8);
-            this.lblUsuarios.Margin = new System.Windows.Forms.Padding(0);
-            this.lblUsuarios.Name = "lblUsuarios";
-            this.lblUsuarios.Size = new System.Drawing.Size(133, 55);
-            this.lblUsuarios.TabIndex = 3;
-            this.lblUsuarios.Text = "Usuarios";
-            this.lblUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblFecha
             // 
@@ -684,15 +618,95 @@
             this.lblFecha.Text = "Fecha: 01/10/2025";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lbl_IDCotizacion
+            // lbllogo
             // 
-            this.lbl_IDCotizacion.AutoSize = true;
-            this.lbl_IDCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_IDCotizacion.Location = new System.Drawing.Point(16, 16);
-            this.lbl_IDCotizacion.Name = "lbl_IDCotizacion";
-            this.lbl_IDCotizacion.Size = new System.Drawing.Size(112, 20);
-            this.lbl_IDCotizacion.TabIndex = 38;
-            this.lbl_IDCotizacion.Text = "IDCotización";
+            this.lbllogo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lbllogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lbllogo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbllogo.Image = global::MotoAccess.Properties.Resources.logo_horizontal_transparente;
+            this.lbllogo.Location = new System.Drawing.Point(1045, 9);
+            this.lbllogo.Margin = new System.Windows.Forms.Padding(0);
+            this.lbllogo.Name = "lbllogo";
+            this.lbllogo.Size = new System.Drawing.Size(220, 55);
+            this.lbllogo.TabIndex = 0;
+            this.lbllogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label2
+            // 
+            this.label2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(464, 8);
+            this.label2.Margin = new System.Windows.Forms.Padding(0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(111, 55);
+            this.label2.TabIndex = 74;
+            this.label2.Text = "Categorías";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(568, 8);
+            this.label3.Margin = new System.Windows.Forms.Padding(0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(99, 55);
+            this.label3.TabIndex = 71;
+            this.label3.Text = "Usuarios";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label4
+            // 
+            this.label4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.Black;
+            this.label4.Location = new System.Drawing.Point(0, 8);
+            this.label4.Margin = new System.Windows.Forms.Padding(0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(96, 55);
+            this.label4.TabIndex = 73;
+            this.label4.Text = "Inicio";
+            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label5
+            // 
+            this.label5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Black;
+            this.label5.Location = new System.Drawing.Point(203, 8);
+            this.label5.Margin = new System.Windows.Forms.Padding(0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(137, 55);
+            this.label5.TabIndex = 72;
+            this.label5.Text = "Cotizaciones";
+            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label6
+            // 
+            this.label6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(340, 8);
+            this.label6.Margin = new System.Windows.Forms.Padding(0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(124, 55);
+            this.label6.TabIndex = 70;
+            this.label6.Text = "Productos";
+            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label7
+            // 
+            this.label7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.Black;
+            this.label7.Location = new System.Drawing.Point(96, 8);
+            this.label7.Margin = new System.Windows.Forms.Padding(0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(107, 55);
+            this.label7.TabIndex = 69;
+            this.label7.Text = "Ventas";
+            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // Cotizaciones
             // 
@@ -765,15 +779,16 @@
         private System.Windows.Forms.GroupBox gbxMenu;
         private System.Windows.Forms.Label lblHora;
         private System.Windows.Forms.Label lblUbicacion;
-        private System.Windows.Forms.Label lblInicio;
-        private System.Windows.Forms.Label lblCotizaciones;
-        private System.Windows.Forms.Label lblVentas;
         private System.Windows.Forms.Label lbllogo;
-        private System.Windows.Forms.Label lblProductos;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label lblUsuarios;
         private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label lbl_IDCotizacion;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label7;
     }
 }
 
