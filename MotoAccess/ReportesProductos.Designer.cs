@@ -172,7 +172,7 @@
             this.btnRegistrarCotizacion.Name = "btnRegistrarCotizacion";
             this.btnRegistrarCotizacion.Size = new System.Drawing.Size(188, 99);
             this.btnRegistrarCotizacion.TabIndex = 69;
-            this.btnRegistrarCotizacion.Text = "Generar reporte de productos";
+            this.btnRegistrarCotizacion.Text = "Generar reporte";
             this.btnRegistrarCotizacion.UseVisualStyleBackColor = false;
             // 
             // label3
