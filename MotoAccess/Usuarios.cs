@@ -47,5 +47,10 @@ namespace MotoAccess
         private void lblInicio_MouseHover(object sender, EventArgs e)
         {
         }
+
+        private void lblInfoUsuario_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

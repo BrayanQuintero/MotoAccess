@@ -1,0 +1,15 @@
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\bin\Debug\MotoAccess.exe.config
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\bin\Debug\MotoAccess.exe
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\bin\Debug\MotoAccess.pdb
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.csproj.AssemblyReference.cache
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\InterfazCotizacion.Cotizaciones.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\InterfazVenta.Ventas.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\Formulario1.frmLogin.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.MenuPrincipal.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\InterfazProductos.Productos.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.Usuarios.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.Properties.Resources.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.csproj.GenerateResource.cache
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.csproj.CoreCompileInputs.cache
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.exe
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.pdb

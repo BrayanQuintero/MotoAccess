@@ -49,15 +49,13 @@
             this.txtNombreU = new System.Windows.Forms.TextBox();
             this.lblContraseña = new System.Windows.Forms.Label();
             this.lblEmail = new System.Windows.Forms.Label();
-            this.lblInfoUsuario = new System.Windows.Forms.Label();
             this.txtContraseña = new System.Windows.Forms.TextBox();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.grBBuscar = new System.Windows.Forms.GroupBox();
-            this.txtBuscar = new System.Windows.Forms.Label();
+            this.txtBuscarE = new System.Windows.Forms.Label();
             this.txtBuscarUsuario = new System.Windows.Forms.TextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.btnModificar = new System.Windows.Forms.Button();
             this.btnBorrar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
             this.btnAgregar = new System.Windows.Forms.Button();
@@ -72,7 +70,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
-            this.txtBuscarE = new System.Windows.Forms.Label();
+            this.btnBuscarUsuario = new System.Windows.Forms.Button();
             this.grBInfo.SuspendLayout();
             this.grBPermisos.SuspendLayout();
             this.grBRoles.SuspendLayout();
@@ -96,20 +94,22 @@
             // 
             this.grBInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.grBInfo.Controls.Add(this.grBPermisos);
             this.grBInfo.Controls.Add(this.grBRoles);
             this.grBInfo.Controls.Add(this.lblNombreU);
+            this.grBInfo.Controls.Add(this.grBPermisos);
             this.grBInfo.Controls.Add(this.txtNombreU);
             this.grBInfo.Controls.Add(this.lblContraseña);
             this.grBInfo.Controls.Add(this.lblEmail);
-            this.grBInfo.Controls.Add(this.lblInfoUsuario);
             this.grBInfo.Controls.Add(this.txtContraseña);
             this.grBInfo.Controls.Add(this.txtEmail);
+            this.grBInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grBInfo.Location = new System.Drawing.Point(10, 103);
             this.grBInfo.Name = "grBInfo";
             this.grBInfo.Size = new System.Drawing.Size(523, 265);
             this.grBInfo.TabIndex = 32;
             this.grBInfo.TabStop = false;
+            this.grBInfo.Text = "Informacion del usuario";
+            this.grBInfo.UseCompatibleTextRendering = true;
             // 
             // grBPermisos
             // 
@@ -123,11 +123,13 @@
             this.grBPermisos.Controls.Add(this.chkPromociones);
             this.grBPermisos.Controls.Add(this.chkCotizaciones);
             this.grBPermisos.Controls.Add(this.chkStock);
-            this.grBPermisos.Location = new System.Drawing.Point(331, 48);
+            this.grBPermisos.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grBPermisos.Location = new System.Drawing.Point(331, 28);
             this.grBPermisos.Name = "grBPermisos";
             this.grBPermisos.Size = new System.Drawing.Size(175, 188);
             this.grBPermisos.TabIndex = 28;
             this.grBPermisos.TabStop = false;
+            this.grBPermisos.UseCompatibleTextRendering = true;
             // 
             // chkUsuarios
             // 
@@ -204,9 +206,10 @@
             this.chkStock.AutoSize = true;
             this.chkStock.Location = new System.Drawing.Point(42, 19);
             this.chkStock.Name = "chkStock";
-            this.chkStock.Size = new System.Drawing.Size(54, 17);
+            this.chkStock.Size = new System.Drawing.Size(52, 18);
             this.chkStock.TabIndex = 18;
             this.chkStock.Text = "Stock";
+            this.chkStock.UseCompatibleTextRendering = true;
             this.chkStock.UseVisualStyleBackColor = true;
             // 
             // grBRoles
@@ -218,11 +221,13 @@
             this.grBRoles.Controls.Add(this.rdbGerente);
             this.grBRoles.Controls.Add(this.rdbAlmacenista);
             this.grBRoles.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.grBRoles.Location = new System.Drawing.Point(36, 148);
+            this.grBRoles.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grBRoles.Location = new System.Drawing.Point(18, 147);
             this.grBRoles.Name = "grBRoles";
             this.grBRoles.Size = new System.Drawing.Size(200, 88);
             this.grBRoles.TabIndex = 27;
             this.grBRoles.TabStop = false;
+            this.grBRoles.UseCompatibleTextRendering = true;
             // 
             // lblRoles
             // 
@@ -274,7 +279,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblNombreU.AutoSize = true;
             this.lblNombreU.Font = new System.Drawing.Font("MS Reference Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombreU.Location = new System.Drawing.Point(30, 54);
+            this.lblNombreU.Location = new System.Drawing.Point(31, 47);
             this.lblNombreU.Name = "lblNombreU";
             this.lblNombreU.Size = new System.Drawing.Size(68, 16);
             this.lblNombreU.TabIndex = 26;
@@ -283,9 +288,9 @@
             // txtNombreU
             // 
             this.txtNombreU.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtNombreU.Location = new System.Drawing.Point(117, 53);
+            this.txtNombreU.Location = new System.Drawing.Point(117, 38);
             this.txtNombreU.Name = "txtNombreU";
-            this.txtNombreU.Size = new System.Drawing.Size(191, 20);
+            this.txtNombreU.Size = new System.Drawing.Size(191, 29);
             this.txtNombreU.TabIndex = 25;
             // 
             // lblContraseña
@@ -306,37 +311,27 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblEmail.AutoSize = true;
             this.lblEmail.Font = new System.Drawing.Font("MS Reference Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmail.Location = new System.Drawing.Point(47, 86);
+            this.lblEmail.Location = new System.Drawing.Point(34, 77);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(51, 16);
             this.lblEmail.TabIndex = 3;
             this.lblEmail.Text = "Email:";
-            // 
-            // lblInfoUsuario
-            // 
-            this.lblInfoUsuario.AutoSize = true;
-            this.lblInfoUsuario.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInfoUsuario.Location = new System.Drawing.Point(6, 9);
-            this.lblInfoUsuario.Name = "lblInfoUsuario";
-            this.lblInfoUsuario.Size = new System.Drawing.Size(193, 21);
-            this.lblInfoUsuario.TabIndex = 2;
-            this.lblInfoUsuario.Text = "Informacion del usuario";
             // 
             // txtContraseña
             // 
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtContraseña.Location = new System.Drawing.Point(117, 112);
             this.txtContraseña.Name = "txtContraseña";
-            this.txtContraseña.Size = new System.Drawing.Size(75, 20);
+            this.txtContraseña.Size = new System.Drawing.Size(75, 29);
             this.txtContraseña.TabIndex = 2;
             this.txtContraseña.UseSystemPasswordChar = true;
             // 
             // txtEmail
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtEmail.Location = new System.Drawing.Point(117, 85);
+            this.txtEmail.Location = new System.Drawing.Point(117, 77);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(191, 20);
+            this.txtEmail.Size = new System.Drawing.Size(191, 29);
             this.txtEmail.TabIndex = 1;
             // 
             // label1
@@ -353,24 +348,24 @@
             // 
             this.grBBuscar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grBBuscar.Controls.Add(this.btnBuscarUsuario);
             this.grBBuscar.Controls.Add(this.txtBuscarE);
-            this.grBBuscar.Controls.Add(this.txtBuscar);
             this.grBBuscar.Controls.Add(this.txtBuscarUsuario);
-            this.grBBuscar.Location = new System.Drawing.Point(35, 418);
+            this.grBBuscar.Location = new System.Drawing.Point(35, 413);
             this.grBBuscar.Name = "grBBuscar";
-            this.grBBuscar.Size = new System.Drawing.Size(752, 32);
+            this.grBBuscar.Size = new System.Drawing.Size(752, 37);
             this.grBBuscar.TabIndex = 30;
             this.grBBuscar.TabStop = false;
             // 
-            // txtBuscar
+            // txtBuscarE
             // 
-            this.txtBuscar.AutoSize = true;
-            this.txtBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscar.Location = new System.Drawing.Point(275, 12);
-            this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(65, 20);
-            this.txtBuscar.TabIndex = 1;
-            this.txtBuscar.Text = "Buscar";
+            this.txtBuscarE.AutoSize = true;
+            this.txtBuscarE.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBuscarE.Location = new System.Drawing.Point(6, 9);
+            this.txtBuscarE.Name = "txtBuscarE";
+            this.txtBuscarE.Size = new System.Drawing.Size(120, 15);
+            this.txtBuscarE.TabIndex = 2;
+            this.txtBuscarE.Text = "Email del usuario";
             // 
             // txtBuscarUsuario
             // 
@@ -393,21 +388,6 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.Size = new System.Drawing.Size(752, 157);
             this.dataGridView1.TabIndex = 26;
-            // 
-            // btnModificar
-            // 
-            this.btnModificar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnModificar.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnModificar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnModificar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Yellow;
-            this.btnModificar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-            this.btnModificar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnModificar.Image = global::MotoAccess.Properties.Resources.edit;
-            this.btnModificar.Location = new System.Drawing.Point(153, 374);
-            this.btnModificar.Name = "btnModificar";
-            this.btnModificar.Size = new System.Drawing.Size(75, 33);
-            this.btnModificar.TabIndex = 34;
-            this.btnModificar.UseVisualStyleBackColor = false;
             // 
             // btnBorrar
             // 
@@ -448,9 +428,9 @@
             this.btnAgregar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAgregar.Image = global::MotoAccess.Properties.Resources.add;
-            this.btnAgregar.Location = new System.Drawing.Point(60, 374);
+            this.btnAgregar.Location = new System.Drawing.Point(153, 371);
             this.btnAgregar.Name = "btnAgregar";
-            this.btnAgregar.Size = new System.Drawing.Size(75, 33);
+            this.btnAgregar.Size = new System.Drawing.Size(75, 37);
             this.btnAgregar.TabIndex = 27;
             this.btnAgregar.UseVisualStyleBackColor = false;
             this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
@@ -614,15 +594,23 @@
             this.lblFecha.Text = "Fecha: 01/10/2025";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // txtBuscarE
+            // btnBuscarUsuario
             // 
-            this.txtBuscarE.AutoSize = true;
-            this.txtBuscarE.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscarE.Location = new System.Drawing.Point(6, 9);
-            this.txtBuscarE.Name = "txtBuscarE";
-            this.txtBuscarE.Size = new System.Drawing.Size(120, 15);
-            this.txtBuscarE.TabIndex = 2;
-            this.txtBuscarE.Text = "Email del usuario";
+            this.btnBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnBuscarUsuario.BackColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBuscarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.btnBuscarUsuario.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBuscarUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBuscarUsuario.ForeColor = System.Drawing.Color.White;
+            this.btnBuscarUsuario.Location = new System.Drawing.Point(275, 5);
+            this.btnBuscarUsuario.Name = "btnBuscarUsuario";
+            this.btnBuscarUsuario.Size = new System.Drawing.Size(76, 27);
+            this.btnBuscarUsuario.TabIndex = 39;
+            this.btnBuscarUsuario.Text = "Buscar";
+            this.btnBuscarUsuario.UseVisualStyleBackColor = false;
             // 
             // Usuarios
             // 
@@ -630,7 +618,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1264, 681);
             this.Controls.Add(this.gbxMenu);
-            this.Controls.Add(this.btnModificar);
             this.Controls.Add(this.lblTotalUsuarios);
             this.Controls.Add(this.grBInfo);
             this.Controls.Add(this.label1);
@@ -661,8 +648,6 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Button btnModificar;
         private System.Windows.Forms.Label lblTotalUsuarios;
         private System.Windows.Forms.GroupBox grBInfo;
         private System.Windows.Forms.GroupBox grBPermisos;
@@ -683,12 +668,10 @@
         private System.Windows.Forms.TextBox txtNombreU;
         private System.Windows.Forms.Label lblContraseña;
         private System.Windows.Forms.Label lblEmail;
-        private System.Windows.Forms.Label lblInfoUsuario;
         private System.Windows.Forms.TextBox txtContraseña;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.GroupBox grBBuscar;
-        private System.Windows.Forms.Label txtBuscar;
         private System.Windows.Forms.TextBox txtBuscarUsuario;
         private System.Windows.Forms.Button btnBorrar;
         private System.Windows.Forms.Button btnCancelar;
@@ -706,5 +689,6 @@
         private System.Windows.Forms.Label lblUsuarios;
         private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label txtBuscarE;
+        private System.Windows.Forms.Button btnBuscarUsuario;
     }
 }

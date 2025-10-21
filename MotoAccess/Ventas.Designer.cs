@@ -94,7 +94,7 @@
             this.grbBuscarVenta.Controls.Add(this.txtBuscarVenta);
             this.grbBuscarVenta.Location = new System.Drawing.Point(12, 132);
             this.grbBuscarVenta.Name = "grbBuscarVenta";
-            this.grbBuscarVenta.Size = new System.Drawing.Size(915, 44);
+            this.grbBuscarVenta.Size = new System.Drawing.Size(449, 44);
             this.grbBuscarVenta.TabIndex = 34;
             this.grbBuscarVenta.TabStop = false;
             // 
@@ -122,7 +122,7 @@
             this.btnBuscarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBuscarVenta.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarVenta.Location = new System.Drawing.Point(833, 11);
+            this.btnBuscarVenta.Location = new System.Drawing.Point(367, 11);
             this.btnBuscarVenta.Name = "btnBuscarVenta";
             this.btnBuscarVenta.Size = new System.Drawing.Size(76, 27);
             this.btnBuscarVenta.TabIndex = 37;
@@ -136,7 +136,7 @@
             this.txtBuscarVenta.Location = new System.Drawing.Point(144, 10);
             this.txtBuscarVenta.Multiline = true;
             this.txtBuscarVenta.Name = "txtBuscarVenta";
-            this.txtBuscarVenta.Size = new System.Drawing.Size(683, 28);
+            this.txtBuscarVenta.Size = new System.Drawing.Size(217, 28);
             this.txtBuscarVenta.TabIndex = 0;
             // 
             // grbInfoProducto
@@ -160,7 +160,7 @@
             this.grbInfoProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grbInfoProducto.Location = new System.Drawing.Point(12, 182);
             this.grbInfoProducto.Name = "grbInfoProducto";
-            this.grbInfoProducto.Size = new System.Drawing.Size(991, 168);
+            this.grbInfoProducto.Size = new System.Drawing.Size(669, 168);
             this.grbInfoProducto.TabIndex = 39;
             this.grbInfoProducto.TabStop = false;
             this.grbInfoProducto.Text = "Información de Producto";
@@ -169,9 +169,9 @@
             // numericUpDown1
             // 
             this.numericUpDown1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.numericUpDown1.Location = new System.Drawing.Point(860, 112);
+            this.numericUpDown1.Location = new System.Drawing.Point(526, 112);
             this.numericUpDown1.Name = "numericUpDown1";
-            this.numericUpDown1.Size = new System.Drawing.Size(35, 26);
+            this.numericUpDown1.Size = new System.Drawing.Size(47, 26);
             this.numericUpDown1.TabIndex = 45;
             this.numericUpDown1.Value = new decimal(new int[] {
             1,
@@ -183,7 +183,7 @@
             // 
             this.textBox4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.textBox4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(849, 51);
+            this.textBox4.Location = new System.Drawing.Point(527, 51);
             this.textBox4.Name = "textBox4";
             this.textBox4.ReadOnly = true;
             this.textBox4.Size = new System.Drawing.Size(66, 20);
@@ -197,7 +197,7 @@
             this.textBox3.Location = new System.Drawing.Point(6, 112);
             this.textBox3.Name = "textBox3";
             this.textBox3.ReadOnly = true;
-            this.textBox3.Size = new System.Drawing.Size(671, 20);
+            this.textBox3.Size = new System.Drawing.Size(349, 20);
             this.textBox3.TabIndex = 43;
             // 
             // lblAgregar
@@ -205,7 +205,7 @@
             this.lblAgregar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblAgregar.AutoSize = true;
             this.lblAgregar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAgregar.Location = new System.Drawing.Point(919, 11);
+            this.lblAgregar.Location = new System.Drawing.Point(597, 89);
             this.lblAgregar.Name = "lblAgregar";
             this.lblAgregar.Size = new System.Drawing.Size(66, 20);
             this.lblAgregar.TabIndex = 41;
@@ -215,7 +215,7 @@
             // 
             this.textBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(727, 112);
+            this.textBox1.Location = new System.Drawing.Point(405, 112);
             this.textBox1.Name = "textBox1";
             this.textBox1.ReadOnly = true;
             this.textBox1.Size = new System.Drawing.Size(90, 20);
@@ -231,7 +231,7 @@
             this.btnAgregarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAgregarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAgregarVenta.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnAgregarVenta.Location = new System.Drawing.Point(930, 34);
+            this.btnAgregarVenta.Location = new System.Drawing.Point(608, 112);
             this.btnAgregarVenta.Name = "btnAgregarVenta";
             this.btnAgregarVenta.Size = new System.Drawing.Size(48, 40);
             this.btnAgregarVenta.TabIndex = 40;
@@ -243,7 +243,7 @@
             this.lblCantidad.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblCantidad.AutoSize = true;
             this.lblCantidad.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidad.Location = new System.Drawing.Point(844, 89);
+            this.lblCantidad.Location = new System.Drawing.Point(522, 89);
             this.lblCantidad.Name = "lblCantidad";
             this.lblCantidad.Size = new System.Drawing.Size(73, 20);
             this.lblCantidad.TabIndex = 40;
@@ -254,7 +254,7 @@
             this.lblPrecio.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPrecio.AutoSize = true;
             this.lblPrecio.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPrecio.Location = new System.Drawing.Point(744, 89);
+            this.lblPrecio.Location = new System.Drawing.Point(422, 89);
             this.lblPrecio.Name = "lblPrecio";
             this.lblPrecio.Size = new System.Drawing.Size(53, 20);
             this.lblPrecio.TabIndex = 39;
@@ -275,7 +275,7 @@
             this.lblStock.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblStock.AutoSize = true;
             this.lblStock.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStock.Location = new System.Drawing.Point(856, 28);
+            this.lblStock.Location = new System.Drawing.Point(534, 28);
             this.lblStock.Name = "lblStock";
             this.lblStock.Size = new System.Drawing.Size(50, 20);
             this.lblStock.TabIndex = 37;
@@ -292,7 +292,7 @@
             this.btnBuscarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscarProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBuscarProducto.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarProducto.Location = new System.Drawing.Point(748, 34);
+            this.btnBuscarProducto.Location = new System.Drawing.Point(373, 34);
             this.btnBuscarProducto.Name = "btnBuscarProducto";
             this.btnBuscarProducto.Size = new System.Drawing.Size(76, 27);
             this.btnBuscarProducto.TabIndex = 36;
@@ -307,7 +307,7 @@
             this.txtIDProducto.Location = new System.Drawing.Point(102, 34);
             this.txtIDProducto.Multiline = true;
             this.txtIDProducto.Name = "txtIDProducto";
-            this.txtIDProducto.Size = new System.Drawing.Size(640, 27);
+            this.txtIDProducto.Size = new System.Drawing.Size(253, 27);
             this.txtIDProducto.TabIndex = 3;
             // 
             // lblIDProducto
