@@ -76,6 +76,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
+            this.button3 = new System.Windows.Forms.Button();
             this.grbBuscarVenta.SuspendLayout();
             this.grbInfoProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
@@ -380,6 +381,7 @@
             // grbOp
             // 
             this.grbOp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.grbOp.Controls.Add(this.button3);
             this.grbOp.Controls.Add(this.button2);
             this.grbOp.Controls.Add(this.txtCambio);
             this.grbOp.Controls.Add(this.lblCambio);
@@ -408,7 +410,7 @@
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.SystemColors.Control;
-            this.button2.Location = new System.Drawing.Point(101, 383);
+            this.button2.Location = new System.Drawing.Point(19, 383);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(121, 68);
             this.button2.TabIndex = 68;
@@ -704,6 +706,17 @@
             this.lblFecha.Text = "Fecha: 01/10/2025";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
+            // button3
+            // 
+            this.button3.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button3.Image = global::MotoAccess.Properties.Resources.cancel;
+            this.button3.Location = new System.Drawing.Point(161, 383);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(75, 68);
+            this.button3.TabIndex = 69;
+            this.button3.UseVisualStyleBackColor = false;
+            // 
             // Ventas
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -785,6 +798,7 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label lblUsuarios;
         private System.Windows.Forms.Label lblFecha;
+        private System.Windows.Forms.Button button3;
     }
 }
 
