@@ -53,5 +53,15 @@ namespace InterfazVenta
             this.Owner.Show();
             this.Hide();
         }
+
+        private void grbOp_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblPagaCon_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
