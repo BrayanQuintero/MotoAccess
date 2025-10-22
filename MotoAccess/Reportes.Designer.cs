@@ -57,8 +57,8 @@
             this.label13 = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
             this.gbxTipoReporte = new System.Windows.Forms.GroupBox();
-            this.radioButton1 = new System.Windows.Forms.RadioButton();
             this.radioButton2 = new System.Windows.Forms.RadioButton();
+            this.radioButton1 = new System.Windows.Forms.RadioButton();
             ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).BeginInit();
             this.gbxMenu.SuspendLayout();
             this.gbxTipoReporte.SuspendLayout();
@@ -101,7 +101,7 @@
             this.tblProductos.RowHeadersWidth = 60;
             this.tblProductos.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.tblProductos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.tblProductos.Size = new System.Drawing.Size(1010, 337);
+            this.tblProductos.Size = new System.Drawing.Size(720, 337);
             this.tblProductos.TabIndex = 3;
             // 
             // idProducto
@@ -188,9 +188,9 @@
             this.btnRegistrarCotizacion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRegistrarCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegistrarCotizacion.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnRegistrarCotizacion.Location = new System.Drawing.Point(1041, 159);
+            this.btnRegistrarCotizacion.Location = new System.Drawing.Point(774, 244);
             this.btnRegistrarCotizacion.Name = "btnRegistrarCotizacion";
-            this.btnRegistrarCotizacion.Size = new System.Drawing.Size(188, 99);
+            this.btnRegistrarCotizacion.Size = new System.Drawing.Size(132, 66);
             this.btnRegistrarCotizacion.TabIndex = 69;
             this.btnRegistrarCotizacion.Text = "Generar";
             this.btnRegistrarCotizacion.UseVisualStyleBackColor = false;
@@ -199,11 +199,11 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(21, 85);
+            this.label3.Location = new System.Drawing.Point(25, 57);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(159, 24);
+            this.label3.Size = new System.Drawing.Size(195, 24);
             this.label3.TabIndex = 70;
-            this.label3.Text = "Generar reporte";
+            this.label3.Text = "Generar reporte de:";
             // 
             // button3
             // 
@@ -211,9 +211,9 @@
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.White;
-            this.button3.Location = new System.Drawing.Point(834, 159);
+            this.button3.Location = new System.Drawing.Point(774, 351);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(188, 60);
+            this.button3.Size = new System.Drawing.Size(132, 48);
             this.button3.TabIndex = 71;
             this.button3.Text = "Limpiar";
             this.button3.UseVisualStyleBackColor = false;
@@ -245,8 +245,9 @@
             // 
             // label14
             // 
-            this.label14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label14.ForeColor = System.Drawing.Color.White;
             this.label14.Location = new System.Drawing.Point(659, 9);
             this.label14.Margin = new System.Windows.Forms.Padding(0);
             this.label14.Name = "label14";
@@ -310,9 +311,9 @@
             // 
             // label12
             // 
-            this.label12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.ForeColor = System.Drawing.Color.White;
+            this.label12.ForeColor = System.Drawing.Color.Black;
             this.label12.Location = new System.Drawing.Point(329, 8);
             this.label12.Margin = new System.Windows.Forms.Padding(0);
             this.label12.Name = "label12";
@@ -320,6 +321,7 @@
             this.label12.TabIndex = 70;
             this.label12.Text = "Productos";
             this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.label12.Click += new System.EventHandler(this.label12_Click);
             // 
             // label11
             // 
@@ -406,34 +408,35 @@
             // 
             this.gbxTipoReporte.Controls.Add(this.radioButton2);
             this.gbxTipoReporte.Controls.Add(this.radioButton1);
-            this.gbxTipoReporte.Location = new System.Drawing.Point(226, 85);
+            this.gbxTipoReporte.Location = new System.Drawing.Point(29, 85);
             this.gbxTipoReporte.Name = "gbxTipoReporte";
             this.gbxTipoReporte.Size = new System.Drawing.Size(258, 62);
             this.gbxTipoReporte.TabIndex = 73;
             this.gbxTipoReporte.TabStop = false;
-            this.gbxTipoReporte.Text = "Tipo de reporte";
-            // 
-            // radioButton1
-            // 
-            this.radioButton1.AutoSize = true;
-            this.radioButton1.Location = new System.Drawing.Point(6, 33);
-            this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(113, 17);
-            this.radioButton1.TabIndex = 0;
-            this.radioButton1.TabStop = true;
-            this.radioButton1.Text = "Reporte de ventas";
-            this.radioButton1.UseVisualStyleBackColor = true;
             // 
             // radioButton2
             // 
             this.radioButton2.AutoSize = true;
-            this.radioButton2.Location = new System.Drawing.Point(124, 33);
+            this.radioButton2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radioButton2.Location = new System.Drawing.Point(140, 19);
             this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(128, 17);
+            this.radioButton2.Size = new System.Drawing.Size(108, 24);
             this.radioButton2.TabIndex = 1;
             this.radioButton2.TabStop = true;
-            this.radioButton2.Text = "Reporte de productos";
+            this.radioButton2.Text = "Productos";
             this.radioButton2.UseVisualStyleBackColor = true;
+            // 
+            // radioButton1
+            // 
+            this.radioButton1.AutoSize = true;
+            this.radioButton1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.radioButton1.Location = new System.Drawing.Point(6, 19);
+            this.radioButton1.Name = "radioButton1";
+            this.radioButton1.Size = new System.Drawing.Size(84, 24);
+            this.radioButton1.TabIndex = 0;
+            this.radioButton1.TabStop = true;
+            this.radioButton1.Text = "Ventas";
+            this.radioButton1.UseVisualStyleBackColor = true;
             // 
             // Reportes
             // 
