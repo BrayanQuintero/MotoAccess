@@ -13,21 +13,3 @@ C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.csproj.CoreCompileInputs.cache
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.exe
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess-main\MotoAccess-main\MotoAccess\obj\Debug\MotoAccess.pdb
-E:\escritorio\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe.config
-E:\escritorio\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe
-E:\escritorio\MotoAccess\MotoAccess\bin\Debug\MotoAccess.pdb
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.AssemblyReference.cache
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Categorias.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.Cotizaciones.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Reportes.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.ReportesVentas.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.Ventas.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\Formulario1.frmLogin.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.MenuPrincipal.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.Productos.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Usuarios.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Properties.Resources.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.GenerateResource.cache
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.CoreCompileInputs.cache
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
