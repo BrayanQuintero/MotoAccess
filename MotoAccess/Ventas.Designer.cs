@@ -69,7 +69,6 @@
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblHora = new System.Windows.Forms.Label();
             this.lblUbicacion = new System.Windows.Forms.Label();
-            this.lblInicio = new System.Windows.Forms.Label();
             this.lblCotizaciones = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.lbllogo = new System.Windows.Forms.Label();
@@ -78,6 +77,7 @@
             this.lblUsuarios = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
+            this.lblInicio = new System.Windows.Forms.Label();
             this.grbBuscarVenta.SuspendLayout();
             this.grbInfoProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
@@ -612,20 +612,6 @@
             this.lblUbicacion.Text = "Ubicacion: Navojoa, Sonora";
             this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblInicio
-            // 
-            this.lblInicio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblInicio.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInicio.ForeColor = System.Drawing.Color.Black;
-            this.lblInicio.Location = new System.Drawing.Point(0, 8);
-            this.lblInicio.Margin = new System.Windows.Forms.Padding(0);
-            this.lblInicio.Name = "lblInicio";
-            this.lblInicio.Size = new System.Drawing.Size(96, 55);
-            this.lblInicio.TabIndex = 7;
-            this.lblInicio.Text = "Inicio";
-            this.lblInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblInicio.Click += new System.EventHandler(this.lblInicio_Click);
-            // 
             // lblCotizaciones
             // 
             this.lblCotizaciones.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
@@ -735,6 +721,20 @@
             this.button1.Text = "Generar reporte de ventas";
             this.button1.UseVisualStyleBackColor = false;
             // 
+            // lblInicio
+            // 
+            this.lblInicio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblInicio.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInicio.ForeColor = System.Drawing.Color.Black;
+            this.lblInicio.Location = new System.Drawing.Point(0, 8);
+            this.lblInicio.Margin = new System.Windows.Forms.Padding(0);
+            this.lblInicio.Name = "lblInicio";
+            this.lblInicio.Size = new System.Drawing.Size(96, 55);
+            this.lblInicio.TabIndex = 7;
+            this.lblInicio.Text = "Inicio";
+            this.lblInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblInicio.Click += new System.EventHandler(this.lblInicio_Click);
+            // 
             // Ventas
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -809,7 +809,6 @@
         private System.Windows.Forms.GroupBox gbxMenu;
         private System.Windows.Forms.Label lblHora;
         private System.Windows.Forms.Label lblUbicacion;
-        private System.Windows.Forms.Label lblInicio;
         private System.Windows.Forms.Label lblCotizaciones;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lbllogo;
@@ -819,6 +818,7 @@
         private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Label lblInicio;
     }
 }
 
