@@ -64,11 +64,11 @@
     <Compile Include="ReportesVentas.Designer.cs">
       <DependentUpon>ReportesVentas.cs</DependentUpon>
     </Compile>
-    <Compile Include="ReportesProductos.cs">
+    <Compile Include="Reportes.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ReportesProductos.Designer.cs">
-      <DependentUpon>ReportesProductos.cs</DependentUpon>
+    <Compile Include="Reportes.Designer.cs">
+      <DependentUpon>Reportes.cs</DependentUpon>
     </Compile>
     <Compile Include="Ventas.cs">
       <SubType>Form</SubType>
@@ -108,8 +108,8 @@
     <EmbeddedResource Include="Cotizaciones.resx">
       <DependentUpon>Cotizaciones.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="ReportesProductos.resx">
-      <DependentUpon>ReportesProductos.cs</DependentUpon>
+    <EmbeddedResource Include="Reportes.resx">
+      <DependentUpon>Reportes.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ReportesVentas.resx">
       <DependentUpon>ReportesVentas.cs</DependentUpon>

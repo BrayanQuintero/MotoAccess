@@ -1,6 +1,6 @@
 ﻿namespace MotoAccess
 {
-    partial class ReportesProductos
+    partial class Reportes
     {
         /// <summary>
         /// Required designer variable.
