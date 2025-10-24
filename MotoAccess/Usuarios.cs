@@ -52,5 +52,15 @@ namespace MotoAccess
         {
 
         }
+
+        private void lblContraseña_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void grBPermisos_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }

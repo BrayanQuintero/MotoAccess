@@ -134,5 +134,10 @@ namespace InterfazProductos
         {
 
         }
+
+        private void btnBuscarIDProducto_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
