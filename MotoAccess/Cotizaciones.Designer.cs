@@ -126,7 +126,7 @@
             this.button1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button1.BackColor = System.Drawing.Color.DimGray;
             this.button1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.button1.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.button1.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -223,6 +223,7 @@
             this.btnAgregarVenta.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnAgregarVenta.BackColor = System.Drawing.Color.DarkGreen;
             this.btnAgregarVenta.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAgregarVenta.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnAgregarVenta.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.btnAgregarVenta.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnAgregarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -283,7 +284,7 @@
             this.btnBuscarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnBuscarProducto.BackColor = System.Drawing.Color.DimGray;
             this.btnBuscarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarProducto.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnBuscarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnBuscarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.btnBuscarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.btnBuscarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -348,6 +349,7 @@
             this.btnEliminarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnEliminarProducto.BackColor = System.Drawing.Color.Red;
             this.btnEliminarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEliminarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnEliminarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Firebrick;
             this.btnEliminarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.btnEliminarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -388,16 +390,17 @@
             this.button2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.button2.BackColor = System.Drawing.Color.DarkBlue;
             this.button2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.button2.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.button2.FlatAppearance.MouseDownBackColor = System.Drawing.Color.MidnightBlue;
             this.button2.FlatAppearance.MouseOverBackColor = System.Drawing.Color.RoyalBlue;
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.SystemColors.Control;
-            this.button2.Location = new System.Drawing.Point(15, 393);
+            this.button2.Location = new System.Drawing.Point(15, 404);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(121, 68);
+            this.button2.Size = new System.Drawing.Size(121, 46);
             this.button2.TabIndex = 70;
-            this.button2.Text = "Registrar Cotización";
+            this.button2.Text = "Registrar";
             this.button2.UseVisualStyleBackColor = false;
             // 
             // btnLimpiarVenta
@@ -405,6 +408,7 @@
             this.btnLimpiarVenta.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnLimpiarVenta.BackColor = System.Drawing.Color.Gray;
             this.btnLimpiarVenta.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLimpiarVenta.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnLimpiarVenta.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
             this.btnLimpiarVenta.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
             this.btnLimpiarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -567,9 +571,9 @@
             // 
             // label14
             // 
-            this.label14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.ForeColor = System.Drawing.Color.White;
+            this.label14.ForeColor = System.Drawing.Color.Black;
             this.label14.Location = new System.Drawing.Point(659, 9);
             this.label14.Margin = new System.Windows.Forms.Padding(0);
             this.label14.Name = "label14";
@@ -646,9 +650,9 @@
             // 
             // label11
             // 
-            this.label11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.label11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.Black;
+            this.label11.ForeColor = System.Drawing.Color.White;
             this.label11.Location = new System.Drawing.Point(189, 9);
             this.label11.Margin = new System.Windows.Forms.Padding(0);
             this.label11.Name = "label11";

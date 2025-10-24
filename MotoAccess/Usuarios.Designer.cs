@@ -205,6 +205,16 @@
             this.checkBox1.Text = "Reportes";
             this.checkBox1.UseVisualStyleBackColor = true;
             // 
+            // checkBox1
+            // 
+            this.checkBox1.AutoSize = true;
+            this.checkBox1.Location = new System.Drawing.Point(45, 55);
+            this.checkBox1.Name = "checkBox1";
+            this.checkBox1.Size = new System.Drawing.Size(69, 17);
+            this.checkBox1.TabIndex = 21;
+            this.checkBox1.Text = "Reportes";
+            this.checkBox1.UseVisualStyleBackColor = true;
+            // 
             // chkUsuarios
             // 
             this.chkUsuarios.AutoSize = true;
@@ -351,7 +361,7 @@
             this.btnBuscarUsuario.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnBuscarUsuario.BackColor = System.Drawing.Color.DimGray;
             this.btnBuscarUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnBuscarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnBuscarUsuario.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.btnBuscarUsuario.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.btnBuscarUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -399,6 +409,7 @@
             // 
             this.btnEliminar.BackColor = System.Drawing.Color.Red;
             this.btnEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEliminar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnEliminar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Firebrick;
             this.btnEliminar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -415,6 +426,7 @@
             // 
             this.btnCancelar.BackColor = System.Drawing.SystemColors.ButtonShadow;
             this.btnCancelar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCancelar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnCancelar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Silver;
             this.btnCancelar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -431,6 +443,7 @@
             // 
             this.btnRegistrar.BackColor = System.Drawing.Color.DarkGreen;
             this.btnRegistrar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRegistrar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnRegistrar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.btnRegistrar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;

@@ -537,7 +537,7 @@
             this.btnBuscarIDProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnBuscarIDProducto.BackColor = System.Drawing.Color.DimGray;
             this.btnBuscarIDProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarIDProducto.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnBuscarIDProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnBuscarIDProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.btnBuscarIDProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.btnBuscarIDProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -554,6 +554,7 @@
             // button3
             // 
             this.button3.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.button3.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.White;
@@ -567,6 +568,7 @@
             // button2
             // 
             this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.button2.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.Color.White;
@@ -580,6 +582,7 @@
             // button1
             // 
             this.button1.BackColor = System.Drawing.Color.DarkGreen;
+            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.White;
