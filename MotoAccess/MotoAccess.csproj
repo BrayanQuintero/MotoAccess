@@ -58,12 +58,6 @@
     <Compile Include="Categorias.Designer.cs">
       <DependentUpon>Categorias.cs</DependentUpon>
     </Compile>
-    <Compile Include="ReportesVentas.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ReportesVentas.Designer.cs">
-      <DependentUpon>ReportesVentas.cs</DependentUpon>
-    </Compile>
     <Compile Include="Reportes.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -110,9 +104,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Reportes.resx">
       <DependentUpon>Reportes.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ReportesVentas.resx">
-      <DependentUpon>ReportesVentas.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Ventas.resx">
       <DependentUpon>Ventas.cs</DependentUpon>

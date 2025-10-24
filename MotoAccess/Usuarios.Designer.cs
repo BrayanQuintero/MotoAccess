@@ -168,7 +168,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblNombreU.AutoSize = true;
             this.lblNombreU.Font = new System.Drawing.Font("MS Reference Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombreU.Location = new System.Drawing.Point(37, 39);
+            this.lblNombreU.Location = new System.Drawing.Point(51, 38);
             this.lblNombreU.Name = "lblNombreU";
             this.lblNombreU.Size = new System.Drawing.Size(126, 29);
             this.lblNombreU.TabIndex = 26;
@@ -198,19 +198,9 @@
             // 
             this.checkBox1.AutoSize = true;
             this.checkBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox1.Location = new System.Drawing.Point(9, 44);
+            this.checkBox1.Location = new System.Drawing.Point(9, 42);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(82, 20);
-            this.checkBox1.TabIndex = 21;
-            this.checkBox1.Text = "Reportes";
-            this.checkBox1.UseVisualStyleBackColor = true;
-            // 
-            // checkBox1
-            // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(45, 55);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(69, 17);
             this.checkBox1.TabIndex = 21;
             this.checkBox1.Text = "Reportes";
             this.checkBox1.UseVisualStyleBackColor = true;
@@ -284,7 +274,7 @@
             // 
             this.txtNombreU.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtNombreU.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNombreU.Location = new System.Drawing.Point(169, 36);
+            this.txtNombreU.Location = new System.Drawing.Point(183, 36);
             this.txtNombreU.Name = "txtNombreU";
             this.txtNombreU.Size = new System.Drawing.Size(261, 35);
             this.txtNombreU.TabIndex = 25;
@@ -295,7 +285,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblContraseña.AutoSize = true;
             this.lblContraseña.Font = new System.Drawing.Font("MS Reference Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblContraseña.Location = new System.Drawing.Point(-6, 142);
+            this.lblContraseña.Location = new System.Drawing.Point(6, 141);
             this.lblContraseña.Name = "lblContraseña";
             this.lblContraseña.Size = new System.Drawing.Size(171, 29);
             this.lblContraseña.TabIndex = 4;
@@ -308,7 +298,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblEmail.AutoSize = true;
             this.lblEmail.Font = new System.Drawing.Font("MS Reference Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmail.Location = new System.Drawing.Point(69, 88);
+            this.lblEmail.Location = new System.Drawing.Point(83, 88);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(94, 29);
             this.lblEmail.TabIndex = 3;
@@ -318,7 +308,7 @@
             // 
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtContraseña.Location = new System.Drawing.Point(169, 139);
+            this.txtContraseña.Location = new System.Drawing.Point(183, 139);
             this.txtContraseña.Name = "txtContraseña";
             this.txtContraseña.Size = new System.Drawing.Size(171, 35);
             this.txtContraseña.TabIndex = 2;
@@ -328,7 +318,7 @@
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtEmail.Location = new System.Drawing.Point(169, 84);
+            this.txtEmail.Location = new System.Drawing.Point(183, 86);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(261, 35);
             this.txtEmail.TabIndex = 1;

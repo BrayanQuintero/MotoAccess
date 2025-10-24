@@ -62,5 +62,10 @@ namespace MotoAccess
         {
 
         }
+
+        private void lblEmail_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
