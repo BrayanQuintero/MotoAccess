@@ -32,14 +32,8 @@ C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\Moto
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.AssemblyReference.cache
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Categorias.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.Cotizaciones.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Reportes.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.Ventas.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\Formulario1.frmLogin.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.MenuPrincipal.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.Productos.resources
-E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Usuarios.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Properties.Resources.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.GenerateResource.cache
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.CoreCompileInputs.cache
@@ -48,3 +42,9 @@ E:\escritorio\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess\MotoAccess\bin\Debug\MotoAccess.pdb
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmCategorias.resources
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.frmCotizaciones.resources
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.frmVentas.resources
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmMenuPrincipal.resources
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.frmProductos.resources
+E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmUsuarios.resources

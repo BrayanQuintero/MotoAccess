@@ -56,7 +56,7 @@ namespace MotoAccess
 
         private void btnVentas_Click(object sender, EventArgs e)
         {
-            Ventas ventas = new Ventas();
+            frmVentas ventas = new frmVentas();
             ventas.Owner = this;
             ventas.Show();
             this.Hide();
