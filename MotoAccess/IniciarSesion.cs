@@ -22,7 +22,7 @@ namespace Formulario1
             listTextBox = new List<TextBox>();
             listTextBox.Add(txtEmail);
             listTextBox.Add(txtContraseña);
-            object[] imagenes = { pbxUsuario };
+            object[] imagenes = { pbxLogo };
         //    login = new Logica.Login(listTextBox, imagenes);
             txtContraseña.Font = new Font("Microsoft Sans Serif", 16);
             txtEmail.Font = new Font("Microsoft Sans Serif", 16);
@@ -178,7 +178,7 @@ namespace Formulario1
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
-            MenuPrincipal menuPrincipal = new MenuPrincipal();
+            frmMenuPrincipal menuPrincipal = new frmMenuPrincipal();
             menuPrincipal.Show();
             this.Hide();
         }

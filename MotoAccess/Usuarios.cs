@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace MotoAccess
 {
-    public partial class Usuarios : Form
+    public partial class frmUsuarios : Form
     {
-        public Usuarios()
+        public frmUsuarios()
         {
             InitializeComponent();
         }

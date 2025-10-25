@@ -1,6 +1,6 @@
 ﻿namespace MotoAccess
 {
-    partial class MenuPrincipal
+    partial class frmMenuPrincipal
     {
         /// <summary>
         /// Required designer variable.
@@ -28,31 +28,31 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MenuPrincipal));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMenuPrincipal));
             this.lblBienv = new System.Windows.Forms.Label();
             this.btnUsuarios = new System.Windows.Forms.Button();
             this.btnCotizaciones = new System.Windows.Forms.Button();
             this.btnProductos = new System.Windows.Forms.Button();
-            this.gBOpciones = new System.Windows.Forms.GroupBox();
-            this.btnCerrarSesion = new System.Windows.Forms.Button();
-            this.label2 = new System.Windows.Forms.Label();
-            this.lblUsuario = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.btnVentas = new System.Windows.Forms.Button();
-            this.gbxMenu = new System.Windows.Forms.GroupBox();
-            this.lblFecha = new System.Windows.Forms.Label();
-            this.lblHora = new System.Windows.Forms.Label();
-            this.lblUbicacion = new System.Windows.Forms.Label();
-            this.lbllogo = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.pbxImage = new System.Windows.Forms.PictureBox();
-            this.btnCategorias = new System.Windows.Forms.Button();
+            this.gbxMenuVertical = new System.Windows.Forms.GroupBox();
             this.btnReportes = new System.Windows.Forms.Button();
-            this.gBOpciones.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            this.gbxMenu.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxImage)).BeginInit();
+            this.btnCategorias = new System.Windows.Forms.Button();
+            this.btnCerrarSesion = new System.Windows.Forms.Button();
+            this.lblFondo = new System.Windows.Forms.Label();
+            this.lblNombreUsuario = new System.Windows.Forms.Label();
+            this.pbxUsuario = new System.Windows.Forms.PictureBox();
+            this.lblFondoUsuario = new System.Windows.Forms.Label();
+            this.btnVentas = new System.Windows.Forms.Button();
+            this.gbxMenuHorizontal = new System.Windows.Forms.GroupBox();
+            this.lblMenuFecha = new System.Windows.Forms.Label();
+            this.lblMenuHora = new System.Windows.Forms.Label();
+            this.lblMenuUbicacion = new System.Windows.Forms.Label();
+            this.lblMenuLogo = new System.Windows.Forms.Label();
+            this.lblMenuFondo = new System.Windows.Forms.Label();
+            this.pbxLogo = new System.Windows.Forms.PictureBox();
+            this.gbxMenuVertical.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).BeginInit();
+            this.gbxMenuHorizontal.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).BeginInit();
             this.SuspendLayout();
             // 
             // lblBienv
@@ -127,29 +127,65 @@
             this.btnProductos.UseVisualStyleBackColor = false;
             this.btnProductos.Click += new System.EventHandler(this.btnProductos_Click);
             // 
-            // gBOpciones
+            // gbxMenuVertical
             // 
-            this.gBOpciones.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.gbxMenuVertical.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            this.gBOpciones.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.gBOpciones.Controls.Add(this.btnReportes);
-            this.gBOpciones.Controls.Add(this.btnUsuarios);
-            this.gBOpciones.Controls.Add(this.btnCategorias);
-            this.gBOpciones.Controls.Add(this.btnCerrarSesion);
-            this.gBOpciones.Controls.Add(this.label2);
-            this.gBOpciones.Controls.Add(this.lblUsuario);
-            this.gBOpciones.Controls.Add(this.pictureBox1);
-            this.gBOpciones.Controls.Add(this.label1);
-            this.gBOpciones.Controls.Add(this.btnCotizaciones);
-            this.gBOpciones.Controls.Add(this.btnVentas);
-            this.gBOpciones.Controls.Add(this.btnProductos);
-            this.gBOpciones.Location = new System.Drawing.Point(0, 57);
-            this.gBOpciones.Margin = new System.Windows.Forms.Padding(0);
-            this.gBOpciones.Name = "gBOpciones";
-            this.gBOpciones.Padding = new System.Windows.Forms.Padding(0);
-            this.gBOpciones.Size = new System.Drawing.Size(95, 629);
-            this.gBOpciones.TabIndex = 16;
-            this.gBOpciones.TabStop = false;
+            this.gbxMenuVertical.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.gbxMenuVertical.Controls.Add(this.btnReportes);
+            this.gbxMenuVertical.Controls.Add(this.btnUsuarios);
+            this.gbxMenuVertical.Controls.Add(this.btnCategorias);
+            this.gbxMenuVertical.Controls.Add(this.btnCerrarSesion);
+            this.gbxMenuVertical.Controls.Add(this.lblFondo);
+            this.gbxMenuVertical.Controls.Add(this.lblNombreUsuario);
+            this.gbxMenuVertical.Controls.Add(this.pbxUsuario);
+            this.gbxMenuVertical.Controls.Add(this.lblFondoUsuario);
+            this.gbxMenuVertical.Controls.Add(this.btnCotizaciones);
+            this.gbxMenuVertical.Controls.Add(this.btnVentas);
+            this.gbxMenuVertical.Controls.Add(this.btnProductos);
+            this.gbxMenuVertical.Location = new System.Drawing.Point(0, 57);
+            this.gbxMenuVertical.Margin = new System.Windows.Forms.Padding(0);
+            this.gbxMenuVertical.Name = "gbxMenuVertical";
+            this.gbxMenuVertical.Padding = new System.Windows.Forms.Padding(0);
+            this.gbxMenuVertical.Size = new System.Drawing.Size(95, 629);
+            this.gbxMenuVertical.TabIndex = 16;
+            this.gbxMenuVertical.TabStop = false;
+            // 
+            // btnReportes
+            // 
+            this.btnReportes.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnReportes.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnReportes.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnReportes.FlatAppearance.MouseDownBackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.btnReportes.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.btnReportes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnReportes.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnReportes.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnReportes.Location = new System.Drawing.Point(0, 419);
+            this.btnReportes.Margin = new System.Windows.Forms.Padding(0);
+            this.btnReportes.Name = "btnReportes";
+            this.btnReportes.Size = new System.Drawing.Size(95, 64);
+            this.btnReportes.TabIndex = 22;
+            this.btnReportes.Text = "Reportes";
+            this.btnReportes.UseVisualStyleBackColor = false;
+            // 
+            // btnCategorias
+            // 
+            this.btnCategorias.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnCategorias.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCategorias.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnCategorias.FlatAppearance.MouseDownBackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.btnCategorias.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.btnCategorias.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCategorias.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCategorias.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnCategorias.Location = new System.Drawing.Point(0, 291);
+            this.btnCategorias.Margin = new System.Windows.Forms.Padding(0);
+            this.btnCategorias.Name = "btnCategorias";
+            this.btnCategorias.Size = new System.Drawing.Size(95, 64);
+            this.btnCategorias.TabIndex = 21;
+            this.btnCategorias.Text = "Categorias";
+            this.btnCategorias.UseVisualStyleBackColor = false;
             // 
             // btnCerrarSesion
             // 
@@ -171,53 +207,53 @@
             this.btnCerrarSesion.UseVisualStyleBackColor = false;
             this.btnCerrarSesion.Click += new System.EventHandler(this.btnCerrarSesion_Click);
             // 
-            // label2
+            // lblFondo
             // 
-            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.lblFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            this.label2.AutoEllipsis = true;
-            this.label2.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.label2.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.label2.Location = new System.Drawing.Point(-3, 378);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(98, 259);
-            this.label2.TabIndex = 19;
-            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblFondo.AutoEllipsis = true;
+            this.lblFondo.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.lblFondo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.lblFondo.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFondo.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lblFondo.Location = new System.Drawing.Point(-3, 378);
+            this.lblFondo.Name = "lblFondo";
+            this.lblFondo.Size = new System.Drawing.Size(98, 259);
+            this.lblFondo.TabIndex = 19;
+            this.lblFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblUsuario
+            // lblNombreUsuario
             // 
-            this.lblUsuario.AutoEllipsis = true;
-            this.lblUsuario.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.lblUsuario.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsuario.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.lblUsuario.Location = new System.Drawing.Point(0, 53);
-            this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(95, 28);
-            this.lblUsuario.TabIndex = 4;
-            this.lblUsuario.Text = "Usuario";
-            this.lblUsuario.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblUsuario.Click += new System.EventHandler(this.lblUsuario_Click);
+            this.lblNombreUsuario.AutoEllipsis = true;
+            this.lblNombreUsuario.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.lblNombreUsuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.lblNombreUsuario.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombreUsuario.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lblNombreUsuario.Location = new System.Drawing.Point(0, 53);
+            this.lblNombreUsuario.Name = "lblNombreUsuario";
+            this.lblNombreUsuario.Size = new System.Drawing.Size(95, 28);
+            this.lblNombreUsuario.TabIndex = 4;
+            this.lblNombreUsuario.Text = "Usuario";
+            this.lblNombreUsuario.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblNombreUsuario.Click += new System.EventHandler(this.lblUsuario_Click);
             // 
-            // pictureBox1
+            // pbxUsuario
             // 
-            this.pictureBox1.Image = global::MotoAccess.Properties.Resources.perfil;
-            this.pictureBox1.Location = new System.Drawing.Point(0, 16);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(95, 30);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 17;
-            this.pictureBox1.TabStop = false;
+            this.pbxUsuario.Image = global::MotoAccess.Properties.Resources.perfil;
+            this.pbxUsuario.Location = new System.Drawing.Point(0, 16);
+            this.pbxUsuario.Name = "pbxUsuario";
+            this.pbxUsuario.Size = new System.Drawing.Size(95, 30);
+            this.pbxUsuario.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbxUsuario.TabIndex = 17;
+            this.pbxUsuario.TabStop = false;
             // 
-            // label1
+            // lblFondoUsuario
             // 
-            this.label1.Location = new System.Drawing.Point(0, 0);
-            this.label1.Margin = new System.Windows.Forms.Padding(0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(95, 99);
-            this.label1.TabIndex = 18;
+            this.lblFondoUsuario.Location = new System.Drawing.Point(0, 0);
+            this.lblFondoUsuario.Margin = new System.Windows.Forms.Padding(0);
+            this.lblFondoUsuario.Name = "lblFondoUsuario";
+            this.lblFondoUsuario.Size = new System.Drawing.Size(95, 99);
+            this.lblFondoUsuario.TabIndex = 18;
             // 
             // btnVentas
             // 
@@ -238,184 +274,148 @@
             this.btnVentas.UseVisualStyleBackColor = false;
             this.btnVentas.Click += new System.EventHandler(this.btnVentas_Click);
             // 
-            // gbxMenu
+            // gbxMenuHorizontal
             // 
-            this.gbxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.gbxMenuHorizontal.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.gbxMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.gbxMenu.Controls.Add(this.lblFecha);
-            this.gbxMenu.Controls.Add(this.lblHora);
-            this.gbxMenu.Controls.Add(this.lblUbicacion);
-            this.gbxMenu.Controls.Add(this.lbllogo);
-            this.gbxMenu.Controls.Add(this.label3);
-            this.gbxMenu.Location = new System.Drawing.Point(0, -9);
-            this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
-            this.gbxMenu.Name = "gbxMenu";
-            this.gbxMenu.Padding = new System.Windows.Forms.Padding(0);
-            this.gbxMenu.Size = new System.Drawing.Size(1268, 66);
-            this.gbxMenu.TabIndex = 18;
-            this.gbxMenu.TabStop = false;
+            this.gbxMenuHorizontal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.gbxMenuHorizontal.Controls.Add(this.lblMenuFecha);
+            this.gbxMenuHorizontal.Controls.Add(this.lblMenuHora);
+            this.gbxMenuHorizontal.Controls.Add(this.lblMenuUbicacion);
+            this.gbxMenuHorizontal.Controls.Add(this.lblMenuLogo);
+            this.gbxMenuHorizontal.Controls.Add(this.lblMenuFondo);
+            this.gbxMenuHorizontal.Location = new System.Drawing.Point(0, -9);
+            this.gbxMenuHorizontal.Margin = new System.Windows.Forms.Padding(0);
+            this.gbxMenuHorizontal.Name = "gbxMenuHorizontal";
+            this.gbxMenuHorizontal.Padding = new System.Windows.Forms.Padding(0);
+            this.gbxMenuHorizontal.Size = new System.Drawing.Size(1268, 66);
+            this.gbxMenuHorizontal.TabIndex = 18;
+            this.gbxMenuHorizontal.TabStop = false;
             // 
-            // lblFecha
+            // lblMenuFecha
             // 
-            this.lblFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFecha.ForeColor = System.Drawing.Color.White;
-            this.lblFecha.Location = new System.Drawing.Point(794, 9);
-            this.lblFecha.Margin = new System.Windows.Forms.Padding(0);
-            this.lblFecha.Name = "lblFecha";
-            this.lblFecha.Size = new System.Drawing.Size(146, 21);
-            this.lblFecha.TabIndex = 4;
-            this.lblFecha.Text = "Fecha: 01/10/2025";
-            this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuFecha.ForeColor = System.Drawing.Color.White;
+            this.lblMenuFecha.Location = new System.Drawing.Point(794, 9);
+            this.lblMenuFecha.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuFecha.Name = "lblMenuFecha";
+            this.lblMenuFecha.Size = new System.Drawing.Size(146, 21);
+            this.lblMenuFecha.TabIndex = 4;
+            this.lblMenuFecha.Text = "Fecha: 01/10/2025";
+            this.lblMenuFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblHora
+            // lblMenuHora
             // 
-            this.lblHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblHora.ForeColor = System.Drawing.Color.White;
-            this.lblHora.Location = new System.Drawing.Point(949, 9);
-            this.lblHora.Margin = new System.Windows.Forms.Padding(0);
-            this.lblHora.Name = "lblHora";
-            this.lblHora.Size = new System.Drawing.Size(99, 21);
-            this.lblHora.TabIndex = 9;
-            this.lblHora.Text = "Hora: 05:56";
-            this.lblHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblMenuHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuHora.ForeColor = System.Drawing.Color.White;
+            this.lblMenuHora.Location = new System.Drawing.Point(949, 9);
+            this.lblMenuHora.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuHora.Name = "lblMenuHora";
+            this.lblMenuHora.Size = new System.Drawing.Size(99, 21);
+            this.lblMenuHora.TabIndex = 9;
+            this.lblMenuHora.Text = "Hora: 05:56";
+            this.lblMenuHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblUbicacion
+            // lblMenuUbicacion
             // 
-            this.lblUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblUbicacion.Location = new System.Drawing.Point(771, 30);
-            this.lblUbicacion.Margin = new System.Windows.Forms.Padding(0);
-            this.lblUbicacion.Name = "lblUbicacion";
-            this.lblUbicacion.Size = new System.Drawing.Size(277, 35);
-            this.lblUbicacion.TabIndex = 8;
-            this.lblUbicacion.Text = "Ubicacion: Navojoa, Sonora";
-            this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblMenuUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuUbicacion.ForeColor = System.Drawing.Color.White;
+            this.lblMenuUbicacion.Location = new System.Drawing.Point(771, 30);
+            this.lblMenuUbicacion.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuUbicacion.Name = "lblMenuUbicacion";
+            this.lblMenuUbicacion.Size = new System.Drawing.Size(277, 35);
+            this.lblMenuUbicacion.TabIndex = 8;
+            this.lblMenuUbicacion.Text = "Ubicacion: Navojoa, Sonora";
+            this.lblMenuUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lbllogo
+            // lblMenuLogo
             // 
-            this.lbllogo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lbllogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lbllogo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbllogo.Image = global::MotoAccess.Properties.Resources.logo_horizontal_transparente;
-            this.lbllogo.Location = new System.Drawing.Point(1048, 9);
-            this.lbllogo.Margin = new System.Windows.Forms.Padding(0);
-            this.lbllogo.Name = "lbllogo";
-            this.lbllogo.Size = new System.Drawing.Size(220, 57);
-            this.lbllogo.TabIndex = 0;
-            this.lbllogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuLogo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuLogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuLogo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuLogo.Image = global::MotoAccess.Properties.Resources.logo_horizontal_transparente;
+            this.lblMenuLogo.Location = new System.Drawing.Point(1048, 9);
+            this.lblMenuLogo.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuLogo.Name = "lblMenuLogo";
+            this.lblMenuLogo.Size = new System.Drawing.Size(220, 57);
+            this.lblMenuLogo.TabIndex = 0;
+            this.lblMenuLogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // label3
+            // lblMenuFondo
             // 
-            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.lblMenuFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(0, 8);
-            this.label3.Margin = new System.Windows.Forms.Padding(0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(771, 57);
-            this.label3.TabIndex = 5;
-            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.label3.UseCompatibleTextRendering = true;
+            this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuFondo.Location = new System.Drawing.Point(0, 8);
+            this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuFondo.Name = "lblMenuFondo";
+            this.lblMenuFondo.Size = new System.Drawing.Size(771, 57);
+            this.lblMenuFondo.TabIndex = 5;
+            this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuFondo.UseCompatibleTextRendering = true;
             // 
-            // pbxImage
+            // pbxLogo
             // 
-            this.pbxImage.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.pbxLogo.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.pbxImage.Image = global::MotoAccess.Properties.Resources.motosonora1;
-            this.pbxImage.Location = new System.Drawing.Point(233, 122);
-            this.pbxImage.Name = "pbxImage";
-            this.pbxImage.Size = new System.Drawing.Size(904, 464);
-            this.pbxImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbxImage.TabIndex = 17;
-            this.pbxImage.TabStop = false;
+            this.pbxLogo.Image = global::MotoAccess.Properties.Resources.motosonora1;
+            this.pbxLogo.Location = new System.Drawing.Point(233, 122);
+            this.pbxLogo.Name = "pbxLogo";
+            this.pbxLogo.Size = new System.Drawing.Size(904, 464);
+            this.pbxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbxLogo.TabIndex = 17;
+            this.pbxLogo.TabStop = false;
             // 
-            // btnCategorias
-            // 
-            this.btnCategorias.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnCategorias.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnCategorias.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnCategorias.FlatAppearance.MouseDownBackColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.btnCategorias.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.btnCategorias.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCategorias.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCategorias.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btnCategorias.Location = new System.Drawing.Point(0, 291);
-            this.btnCategorias.Margin = new System.Windows.Forms.Padding(0);
-            this.btnCategorias.Name = "btnCategorias";
-            this.btnCategorias.Size = new System.Drawing.Size(95, 64);
-            this.btnCategorias.TabIndex = 21;
-            this.btnCategorias.Text = "Categorias";
-            this.btnCategorias.UseVisualStyleBackColor = false;
-            // 
-            // btnReportes
-            // 
-            this.btnReportes.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnReportes.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnReportes.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnReportes.FlatAppearance.MouseDownBackColor = System.Drawing.SystemColors.ControlDarkDark;
-            this.btnReportes.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.btnReportes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnReportes.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnReportes.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btnReportes.Location = new System.Drawing.Point(0, 419);
-            this.btnReportes.Margin = new System.Windows.Forms.Padding(0);
-            this.btnReportes.Name = "btnReportes";
-            this.btnReportes.Size = new System.Drawing.Size(95, 64);
-            this.btnReportes.TabIndex = 22;
-            this.btnReportes.Text = "Reportes";
-            this.btnReportes.UseVisualStyleBackColor = false;
-            // 
-            // MenuPrincipal
+            // frmMenuPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1264, 681);
-            this.Controls.Add(this.gbxMenu);
-            this.Controls.Add(this.pbxImage);
-            this.Controls.Add(this.gBOpciones);
+            this.Controls.Add(this.gbxMenuHorizontal);
+            this.Controls.Add(this.pbxLogo);
+            this.Controls.Add(this.gbxMenuVertical);
             this.Controls.Add(this.lblBienv);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Name = "MenuPrincipal";
+            this.Name = "frmMenuPrincipal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MotoAccess";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MenuPrincipal_FormClosing);
             this.Load += new System.EventHandler(this.MenuPrincipal_Load);
-            this.gBOpciones.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            this.gbxMenu.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pbxImage)).EndInit();
+            this.gbxMenuVertical.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).EndInit();
+            this.gbxMenuHorizontal.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
         private System.Windows.Forms.Label lblBienv;
-        private System.Windows.Forms.Label lblUsuario;
+        private System.Windows.Forms.Label lblNombreUsuario;
         private System.Windows.Forms.Button btnUsuarios;
         private System.Windows.Forms.Button btnCotizaciones;
         private System.Windows.Forms.Button btnProductos;
-        private System.Windows.Forms.GroupBox gBOpciones;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.GroupBox gbxMenuVertical;
+        private System.Windows.Forms.PictureBox pbxUsuario;
         private System.Windows.Forms.Button btnVentas;
-        private System.Windows.Forms.PictureBox pbxImage;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.PictureBox pbxLogo;
+        private System.Windows.Forms.Label lblFondoUsuario;
+        private System.Windows.Forms.Label lblFondo;
         public System.Windows.Forms.Button btnCerrarSesion;
-        private System.Windows.Forms.GroupBox gbxMenu;
-        private System.Windows.Forms.Label lblHora;
-        private System.Windows.Forms.Label lblUbicacion;
-        private System.Windows.Forms.Label lbllogo;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label lblFecha;
+        private System.Windows.Forms.GroupBox gbxMenuHorizontal;
+        private System.Windows.Forms.Label lblMenuHora;
+        private System.Windows.Forms.Label lblMenuUbicacion;
+        private System.Windows.Forms.Label lblMenuLogo;
+        private System.Windows.Forms.Label lblMenuFondo;
+        private System.Windows.Forms.Label lblMenuFecha;
         private System.Windows.Forms.Button btnCategorias;
         private System.Windows.Forms.Button btnReportes;
     }

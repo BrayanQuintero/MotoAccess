@@ -11,9 +11,9 @@ using System.Windows.Forms;
 
 namespace InterfazProductos
 {
-    public partial class Productos : Form
+    public partial class frmProductos : Form
     {
-        public Productos()
+        public frmProductos()
         {
             InitializeComponent();
 

@@ -36,9 +36,9 @@
             this.lineaContra = new System.Windows.Forms.Panel();
             this.lineaEmail = new System.Windows.Forms.Panel();
             this.lblBienvenida = new System.Windows.Forms.Label();
-            this.pbxUsuario = new System.Windows.Forms.PictureBox();
+            this.pbxLogo = new System.Windows.Forms.PictureBox();
             this.gbxInfo.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).BeginInit();
             this.SuspendLayout();
             // 
             // txtEmail
@@ -135,19 +135,19 @@
             this.lblBienvenida.Text = "¡Bienvenido de nuevo!";
             this.lblBienvenida.Click += new System.EventHandler(this.lblBienvenida_Click);
             // 
-            // pbxUsuario
+            // pbxLogo
             // 
-            this.pbxUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.pbxUsuario.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.pbxUsuario.Image = global::MotoAccess.Properties.Resources.motosonora1;
-            this.pbxUsuario.Location = new System.Drawing.Point(0, 0);
-            this.pbxUsuario.Margin = new System.Windows.Forms.Padding(0);
-            this.pbxUsuario.Name = "pbxUsuario";
-            this.pbxUsuario.Size = new System.Drawing.Size(402, 462);
-            this.pbxUsuario.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbxUsuario.TabIndex = 0;
-            this.pbxUsuario.TabStop = false;
-            this.pbxUsuario.Click += new System.EventHandler(this.pbxUsuario_Click);
+            this.pbxLogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.pbxLogo.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.pbxLogo.Image = global::MotoAccess.Properties.Resources.motosonora1;
+            this.pbxLogo.Location = new System.Drawing.Point(0, 0);
+            this.pbxLogo.Margin = new System.Windows.Forms.Padding(0);
+            this.pbxLogo.Name = "pbxLogo";
+            this.pbxLogo.Size = new System.Drawing.Size(402, 462);
+            this.pbxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbxLogo.TabIndex = 0;
+            this.pbxLogo.TabStop = false;
+            this.pbxLogo.Click += new System.EventHandler(this.pbxUsuario_Click);
             // 
             // frmLogin
             // 
@@ -156,7 +156,7 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
             this.ClientSize = new System.Drawing.Size(784, 461);
             this.Controls.Add(this.gbxInfo);
-            this.Controls.Add(this.pbxUsuario);
+            this.Controls.Add(this.pbxLogo);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
@@ -168,14 +168,14 @@
             this.Load += new System.EventHandler(this.frmLogin_Load);
             this.gbxInfo.ResumeLayout(false);
             this.gbxInfo.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.PictureBox pbxUsuario;
+        private System.Windows.Forms.PictureBox pbxLogo;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.TextBox txtContraseña;
         private System.Windows.Forms.Button btnIniciar;

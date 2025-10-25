@@ -14,9 +14,9 @@ using InterfazVenta;
 
 namespace MotoAccess
 {
-    public partial class MenuPrincipal : Form
+    public partial class frmMenuPrincipal : Form
     {
-        public MenuPrincipal()
+        public frmMenuPrincipal()
         {
             InitializeComponent();
         }
@@ -48,7 +48,7 @@ namespace MotoAccess
 
         private void btnUsuarios_Click(object sender, EventArgs e)
         {
-            Usuarios usuarios = new Usuarios();
+            frmUsuarios usuarios = new frmUsuarios();
             usuarios.Owner = this;
             usuarios.Show();
             this.Hide();
@@ -64,7 +64,7 @@ namespace MotoAccess
 
         private void btnCotizaciones_Click(object sender, EventArgs e)
         {
-            Cotizaciones cotizaciones = new Cotizaciones();
+            frmCotizaciones cotizaciones = new frmCotizaciones();
             cotizaciones.Owner = this;
             cotizaciones.Show();
             this.Hide();
@@ -72,7 +72,7 @@ namespace MotoAccess
 
         private void btnProductos_Click(object sender, EventArgs e)
         {
-            Productos productos = new Productos();
+            frmProductos productos = new frmProductos();
             productos.Owner = this;
             productos.Show();
             this.Hide();

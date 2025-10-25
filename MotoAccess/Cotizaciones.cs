@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace InterfazCotizacion
 {
-    public partial class Cotizaciones : Form
+    public partial class frmCotizaciones : Form
     {
-        public Cotizaciones()
+        public frmCotizaciones()
         {
             InitializeComponent();
         }

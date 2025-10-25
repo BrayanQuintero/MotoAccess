@@ -29,16 +29,16 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Ventas));
-            this.grbBuscarVenta = new System.Windows.Forms.GroupBox();
+            this.gbxBuscarVenta = new System.Windows.Forms.GroupBox();
             this.lblIDVenta = new System.Windows.Forms.Label();
             this.btnBuscarVenta = new System.Windows.Forms.Button();
-            this.txtBuscarVenta = new System.Windows.Forms.TextBox();
-            this.grbInfoProducto = new System.Windows.Forms.GroupBox();
-            this.numericUpDown1 = new System.Windows.Forms.NumericUpDown();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.btnAgregarProductoVenta = new System.Windows.Forms.Button();
+            this.txtIDVenta = new System.Windows.Forms.TextBox();
+            this.gbxInfoProducto = new System.Windows.Forms.GroupBox();
+            this.nudCantidad = new System.Windows.Forms.NumericUpDown();
+            this.txtStock = new System.Windows.Forms.TextBox();
+            this.txtProducto = new System.Windows.Forms.TextBox();
+            this.txtPrecio = new System.Windows.Forms.TextBox();
+            this.btnAgregar = new System.Windows.Forms.Button();
             this.lblCantidad = new System.Windows.Forms.Label();
             this.lblPrecio = new System.Windows.Forms.Label();
             this.lblProducto = new System.Windows.Forms.Label();
@@ -46,12 +46,12 @@
             this.btnBuscarProducto = new System.Windows.Forms.Button();
             this.txtIDProducto = new System.Windows.Forms.TextBox();
             this.lblIDProducto = new System.Windows.Forms.Label();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.btnEliminarProducto = new System.Windows.Forms.Button();
-            this.grbTablaVentas = new System.Windows.Forms.GroupBox();
-            this.grbOp = new System.Windows.Forms.GroupBox();
-            this.btnLimpiarVenta = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
+            this.tblProductos = new System.Windows.Forms.DataGridView();
+            this.btnEliminar = new System.Windows.Forms.Button();
+            this.gbxTablaVentas = new System.Windows.Forms.GroupBox();
+            this.gbxOp = new System.Windows.Forms.GroupBox();
+            this.btnLimpiar = new System.Windows.Forms.Button();
+            this.btnRegistrar = new System.Windows.Forms.Button();
             this.txtCambio = new System.Windows.Forms.TextBox();
             this.lblCambio = new System.Windows.Forms.Label();
             this.txtPagaCon = new System.Windows.Forms.TextBox();
@@ -64,7 +64,7 @@
             this.lblSubtotal = new System.Windows.Forms.Label();
             this.chkDescuento = new System.Windows.Forms.CheckBox();
             this.lblVentas = new System.Windows.Forms.Label();
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.gbxBuscarCotizacion = new System.Windows.Forms.GroupBox();
             this.lblIDCotizacion = new System.Windows.Forms.Label();
             this.btnBuscarCotizacion = new System.Windows.Forms.Button();
             this.txtIDCotizacion = new System.Windows.Forms.TextBox();
@@ -81,28 +81,28 @@
             this.lbllogo = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
             this.lblFecha = new System.Windows.Forms.Label();
-            this.grbBuscarVenta.SuspendLayout();
-            this.grbInfoProducto.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
-            this.grbTablaVentas.SuspendLayout();
-            this.grbOp.SuspendLayout();
-            this.groupBox1.SuspendLayout();
+            this.gbxBuscarVenta.SuspendLayout();
+            this.gbxInfoProducto.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).BeginInit();
+            this.gbxTablaVentas.SuspendLayout();
+            this.gbxOp.SuspendLayout();
+            this.gbxBuscarCotizacion.SuspendLayout();
             this.gbxMenu.SuspendLayout();
             this.SuspendLayout();
             // 
-            // grbBuscarVenta
+            // gbxBuscarVenta
             // 
-            this.grbBuscarVenta.Controls.Add(this.lblIDVenta);
-            this.grbBuscarVenta.Controls.Add(this.btnBuscarVenta);
-            this.grbBuscarVenta.Controls.Add(this.txtBuscarVenta);
-            this.grbBuscarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grbBuscarVenta.Location = new System.Drawing.Point(12, 101);
-            this.grbBuscarVenta.Name = "grbBuscarVenta";
-            this.grbBuscarVenta.Size = new System.Drawing.Size(459, 75);
-            this.grbBuscarVenta.TabIndex = 34;
-            this.grbBuscarVenta.TabStop = false;
-            this.grbBuscarVenta.Text = "Buscar venta";
+            this.gbxBuscarVenta.Controls.Add(this.lblIDVenta);
+            this.gbxBuscarVenta.Controls.Add(this.btnBuscarVenta);
+            this.gbxBuscarVenta.Controls.Add(this.txtIDVenta);
+            this.gbxBuscarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.gbxBuscarVenta.Location = new System.Drawing.Point(12, 101);
+            this.gbxBuscarVenta.Name = "gbxBuscarVenta";
+            this.gbxBuscarVenta.Size = new System.Drawing.Size(459, 75);
+            this.gbxBuscarVenta.TabIndex = 34;
+            this.gbxBuscarVenta.TabStop = false;
+            this.gbxBuscarVenta.Text = "Buscar venta";
             // 
             // lblIDVenta
             // 
@@ -125,110 +125,110 @@
             this.btnBuscarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBuscarVenta.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarVenta.Location = new System.Drawing.Point(352, 32);
+            this.btnBuscarVenta.Location = new System.Drawing.Point(352, 29);
             this.btnBuscarVenta.Name = "btnBuscarVenta";
-            this.btnBuscarVenta.Size = new System.Drawing.Size(92, 30);
+            this.btnBuscarVenta.Size = new System.Drawing.Size(92, 31);
             this.btnBuscarVenta.TabIndex = 37;
             this.btnBuscarVenta.Text = "Buscar";
             this.btnBuscarVenta.UseVisualStyleBackColor = false;
             // 
-            // txtBuscarVenta
+            // txtIDVenta
             // 
-            this.txtBuscarVenta.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.txtIDVenta.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtBuscarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscarVenta.Location = new System.Drawing.Point(144, 31);
-            this.txtBuscarVenta.Multiline = true;
-            this.txtBuscarVenta.Name = "txtBuscarVenta";
-            this.txtBuscarVenta.Size = new System.Drawing.Size(191, 28);
-            this.txtBuscarVenta.TabIndex = 0;
+            this.txtIDVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtIDVenta.Location = new System.Drawing.Point(144, 31);
+            this.txtIDVenta.Multiline = true;
+            this.txtIDVenta.Name = "txtIDVenta";
+            this.txtIDVenta.Size = new System.Drawing.Size(191, 28);
+            this.txtIDVenta.TabIndex = 0;
             // 
-            // grbInfoProducto
+            // gbxInfoProducto
             // 
-            this.grbInfoProducto.BackColor = System.Drawing.SystemColors.Control;
-            this.grbInfoProducto.Controls.Add(this.numericUpDown1);
-            this.grbInfoProducto.Controls.Add(this.textBox4);
-            this.grbInfoProducto.Controls.Add(this.textBox3);
-            this.grbInfoProducto.Controls.Add(this.textBox1);
-            this.grbInfoProducto.Controls.Add(this.btnAgregarProductoVenta);
-            this.grbInfoProducto.Controls.Add(this.lblCantidad);
-            this.grbInfoProducto.Controls.Add(this.lblPrecio);
-            this.grbInfoProducto.Controls.Add(this.lblProducto);
-            this.grbInfoProducto.Controls.Add(this.lblStock);
-            this.grbInfoProducto.Controls.Add(this.btnBuscarProducto);
-            this.grbInfoProducto.Controls.Add(this.txtIDProducto);
-            this.grbInfoProducto.Controls.Add(this.lblIDProducto);
-            this.grbInfoProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grbInfoProducto.Location = new System.Drawing.Point(12, 182);
-            this.grbInfoProducto.Name = "grbInfoProducto";
-            this.grbInfoProducto.Size = new System.Drawing.Size(870, 168);
-            this.grbInfoProducto.TabIndex = 39;
-            this.grbInfoProducto.TabStop = false;
-            this.grbInfoProducto.Text = "Información de Producto";
-            this.grbInfoProducto.Enter += new System.EventHandler(this.groupBox2_Enter);
+            this.gbxInfoProducto.BackColor = System.Drawing.SystemColors.Control;
+            this.gbxInfoProducto.Controls.Add(this.nudCantidad);
+            this.gbxInfoProducto.Controls.Add(this.txtStock);
+            this.gbxInfoProducto.Controls.Add(this.txtProducto);
+            this.gbxInfoProducto.Controls.Add(this.txtPrecio);
+            this.gbxInfoProducto.Controls.Add(this.btnAgregar);
+            this.gbxInfoProducto.Controls.Add(this.lblCantidad);
+            this.gbxInfoProducto.Controls.Add(this.lblPrecio);
+            this.gbxInfoProducto.Controls.Add(this.lblProducto);
+            this.gbxInfoProducto.Controls.Add(this.lblStock);
+            this.gbxInfoProducto.Controls.Add(this.btnBuscarProducto);
+            this.gbxInfoProducto.Controls.Add(this.txtIDProducto);
+            this.gbxInfoProducto.Controls.Add(this.lblIDProducto);
+            this.gbxInfoProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.gbxInfoProducto.Location = new System.Drawing.Point(12, 182);
+            this.gbxInfoProducto.Name = "gbxInfoProducto";
+            this.gbxInfoProducto.Size = new System.Drawing.Size(870, 168);
+            this.gbxInfoProducto.TabIndex = 39;
+            this.gbxInfoProducto.TabStop = false;
+            this.gbxInfoProducto.Text = "Información de Producto";
+            this.gbxInfoProducto.Enter += new System.EventHandler(this.groupBox2_Enter);
             // 
-            // numericUpDown1
+            // nudCantidad
             // 
-            this.numericUpDown1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.numericUpDown1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.numericUpDown1.Location = new System.Drawing.Point(681, 111);
-            this.numericUpDown1.Name = "numericUpDown1";
-            this.numericUpDown1.Size = new System.Drawing.Size(58, 35);
-            this.numericUpDown1.TabIndex = 45;
-            this.numericUpDown1.Value = new decimal(new int[] {
+            this.nudCantidad.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.nudCantidad.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.nudCantidad.Location = new System.Drawing.Point(681, 111);
+            this.nudCantidad.Name = "nudCantidad";
+            this.nudCantidad.Size = new System.Drawing.Size(58, 35);
+            this.nudCantidad.TabIndex = 45;
+            this.nudCantidad.Value = new decimal(new int[] {
             1,
             0,
             0,
             0});
             // 
-            // textBox4
+            // txtStock
             // 
-            this.textBox4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBox4.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(571, 36);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.ReadOnly = true;
-            this.textBox4.Size = new System.Drawing.Size(54, 35);
-            this.textBox4.TabIndex = 44;
+            this.txtStock.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtStock.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtStock.Location = new System.Drawing.Point(571, 36);
+            this.txtStock.Name = "txtStock";
+            this.txtStock.ReadOnly = true;
+            this.txtStock.Size = new System.Drawing.Size(54, 35);
+            this.txtStock.TabIndex = 44;
             // 
-            // textBox3
+            // txtProducto
             // 
-            this.textBox3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.txtProducto.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox3.Location = new System.Drawing.Point(144, 112);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.ReadOnly = true;
-            this.textBox3.Size = new System.Drawing.Size(191, 35);
-            this.textBox3.TabIndex = 43;
+            this.txtProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProducto.Location = new System.Drawing.Point(144, 112);
+            this.txtProducto.Name = "txtProducto";
+            this.txtProducto.ReadOnly = true;
+            this.txtProducto.Size = new System.Drawing.Size(191, 35);
+            this.txtProducto.TabIndex = 43;
             // 
-            // textBox1
+            // txtPrecio
             // 
-            this.textBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(465, 111);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.ReadOnly = true;
-            this.textBox1.Size = new System.Drawing.Size(95, 35);
-            this.textBox1.TabIndex = 41;
+            this.txtPrecio.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtPrecio.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPrecio.Location = new System.Drawing.Point(465, 111);
+            this.txtPrecio.Name = "txtPrecio";
+            this.txtPrecio.ReadOnly = true;
+            this.txtPrecio.Size = new System.Drawing.Size(95, 35);
+            this.txtPrecio.TabIndex = 41;
             // 
-            // btnAgregarProductoVenta
+            // btnAgregar
             // 
-            this.btnAgregarProductoVenta.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAgregarProductoVenta.BackColor = System.Drawing.Color.DarkGreen;
-            this.btnAgregarProductoVenta.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAgregarProductoVenta.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnAgregarProductoVenta.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
-            this.btnAgregarProductoVenta.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-            this.btnAgregarProductoVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAgregarProductoVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAgregarProductoVenta.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnAgregarProductoVenta.Location = new System.Drawing.Point(760, 112);
-            this.btnAgregarProductoVenta.Name = "btnAgregarProductoVenta";
-            this.btnAgregarProductoVenta.Size = new System.Drawing.Size(104, 40);
-            this.btnAgregarProductoVenta.TabIndex = 40;
-            this.btnAgregarProductoVenta.Text = "Agregar";
-            this.btnAgregarProductoVenta.UseVisualStyleBackColor = false;
+            this.btnAgregar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAgregar.BackColor = System.Drawing.Color.DarkGreen;
+            this.btnAgregar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAgregar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnAgregar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
+            this.btnAgregar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAgregar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAgregar.ForeColor = System.Drawing.SystemColors.Control;
+            this.btnAgregar.Location = new System.Drawing.Point(760, 112);
+            this.btnAgregar.Name = "btnAgregar";
+            this.btnAgregar.Size = new System.Drawing.Size(104, 40);
+            this.btnAgregar.TabIndex = 40;
+            this.btnAgregar.Text = "Agregar";
+            this.btnAgregar.UseVisualStyleBackColor = false;
             // 
             // lblCantidad
             // 
@@ -312,109 +312,109 @@
             this.lblIDProducto.TabIndex = 2;
             this.lblIDProducto.Text = "IDProducto";
             // 
-            // dataGridView1
+            // tblProductos
             // 
-            this.dataGridView1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.tblProductos.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dataGridView1.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
-            this.dataGridView1.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(6, 13);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(740, 294);
-            this.dataGridView1.TabIndex = 42;
+            this.tblProductos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.tblProductos.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
+            this.tblProductos.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.tblProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.tblProductos.Location = new System.Drawing.Point(6, 13);
+            this.tblProductos.Name = "tblProductos";
+            this.tblProductos.Size = new System.Drawing.Size(740, 294);
+            this.tblProductos.TabIndex = 42;
             // 
-            // btnEliminarProducto
+            // btnEliminar
             // 
-            this.btnEliminarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnEliminarProducto.BackColor = System.Drawing.Color.Red;
-            this.btnEliminarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEliminarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnEliminarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Firebrick;
-            this.btnEliminarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
-            this.btnEliminarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEliminarProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEliminarProducto.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnEliminarProducto.Location = new System.Drawing.Point(762, 48);
-            this.btnEliminarProducto.Name = "btnEliminarProducto";
-            this.btnEliminarProducto.Size = new System.Drawing.Size(102, 36);
-            this.btnEliminarProducto.TabIndex = 43;
-            this.btnEliminarProducto.Text = "Eliminar";
-            this.btnEliminarProducto.UseVisualStyleBackColor = false;
+            this.btnEliminar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnEliminar.BackColor = System.Drawing.Color.Red;
+            this.btnEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEliminar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnEliminar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Firebrick;
+            this.btnEliminar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEliminar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEliminar.ForeColor = System.Drawing.SystemColors.Control;
+            this.btnEliminar.Location = new System.Drawing.Point(762, 48);
+            this.btnEliminar.Name = "btnEliminar";
+            this.btnEliminar.Size = new System.Drawing.Size(102, 36);
+            this.btnEliminar.TabIndex = 43;
+            this.btnEliminar.Text = "Eliminar";
+            this.btnEliminar.UseVisualStyleBackColor = false;
             // 
-            // grbTablaVentas
+            // gbxTablaVentas
             // 
-            this.grbTablaVentas.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.gbxTablaVentas.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            this.grbTablaVentas.Controls.Add(this.dataGridView1);
-            this.grbTablaVentas.Controls.Add(this.btnEliminarProducto);
-            this.grbTablaVentas.Location = new System.Drawing.Point(12, 356);
-            this.grbTablaVentas.Name = "grbTablaVentas";
-            this.grbTablaVentas.Size = new System.Drawing.Size(870, 313);
-            this.grbTablaVentas.TabIndex = 58;
-            this.grbTablaVentas.TabStop = false;
+            this.gbxTablaVentas.Controls.Add(this.tblProductos);
+            this.gbxTablaVentas.Controls.Add(this.btnEliminar);
+            this.gbxTablaVentas.Location = new System.Drawing.Point(12, 356);
+            this.gbxTablaVentas.Name = "gbxTablaVentas";
+            this.gbxTablaVentas.Size = new System.Drawing.Size(870, 313);
+            this.gbxTablaVentas.TabIndex = 58;
+            this.gbxTablaVentas.TabStop = false;
             // 
-            // grbOp
+            // gbxOp
             // 
-            this.grbOp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.grbOp.Controls.Add(this.btnLimpiarVenta);
-            this.grbOp.Controls.Add(this.button2);
-            this.grbOp.Controls.Add(this.txtCambio);
-            this.grbOp.Controls.Add(this.lblCambio);
-            this.grbOp.Controls.Add(this.txtPagaCon);
-            this.grbOp.Controls.Add(this.lblPagaCon);
-            this.grbOp.Controls.Add(this.txtTotal);
-            this.grbOp.Controls.Add(this.lblTotal);
-            this.grbOp.Controls.Add(this.txtDescuento);
-            this.grbOp.Controls.Add(this.lblDescuento);
-            this.grbOp.Controls.Add(this.txtSubtotal);
-            this.grbOp.Controls.Add(this.lblSubtotal);
-            this.grbOp.Controls.Add(this.chkDescuento);
-            this.grbOp.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.grbOp.Location = new System.Drawing.Point(923, 118);
-            this.grbOp.Name = "grbOp";
-            this.grbOp.Size = new System.Drawing.Size(300, 480);
-            this.grbOp.TabIndex = 59;
-            this.grbOp.TabStop = false;
-            this.grbOp.Enter += new System.EventHandler(this.grbOp_Enter);
+            this.gbxOp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.gbxOp.Controls.Add(this.btnLimpiar);
+            this.gbxOp.Controls.Add(this.btnRegistrar);
+            this.gbxOp.Controls.Add(this.txtCambio);
+            this.gbxOp.Controls.Add(this.lblCambio);
+            this.gbxOp.Controls.Add(this.txtPagaCon);
+            this.gbxOp.Controls.Add(this.lblPagaCon);
+            this.gbxOp.Controls.Add(this.txtTotal);
+            this.gbxOp.Controls.Add(this.lblTotal);
+            this.gbxOp.Controls.Add(this.txtDescuento);
+            this.gbxOp.Controls.Add(this.lblDescuento);
+            this.gbxOp.Controls.Add(this.txtSubtotal);
+            this.gbxOp.Controls.Add(this.lblSubtotal);
+            this.gbxOp.Controls.Add(this.chkDescuento);
+            this.gbxOp.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.gbxOp.Location = new System.Drawing.Point(923, 118);
+            this.gbxOp.Name = "gbxOp";
+            this.gbxOp.Size = new System.Drawing.Size(300, 480);
+            this.gbxOp.TabIndex = 59;
+            this.gbxOp.TabStop = false;
+            this.gbxOp.Enter += new System.EventHandler(this.grbOp_Enter);
             // 
-            // btnLimpiarVenta
+            // btnLimpiar
             // 
-            this.btnLimpiarVenta.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnLimpiarVenta.BackColor = System.Drawing.Color.Gray;
-            this.btnLimpiarVenta.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnLimpiarVenta.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnLimpiarVenta.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
-            this.btnLimpiarVenta.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
-            this.btnLimpiarVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiarVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLimpiarVenta.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnLimpiarVenta.Location = new System.Drawing.Point(171, 404);
-            this.btnLimpiarVenta.Name = "btnLimpiarVenta";
-            this.btnLimpiarVenta.Size = new System.Drawing.Size(121, 46);
-            this.btnLimpiarVenta.TabIndex = 69;
-            this.btnLimpiarVenta.Text = "Limpiar";
-            this.btnLimpiarVenta.UseVisualStyleBackColor = false;
+            this.btnLimpiar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnLimpiar.BackColor = System.Drawing.Color.Gray;
+            this.btnLimpiar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLimpiar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnLimpiar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
+            this.btnLimpiar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
+            this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLimpiar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpiar.ForeColor = System.Drawing.SystemColors.Control;
+            this.btnLimpiar.Location = new System.Drawing.Point(171, 404);
+            this.btnLimpiar.Name = "btnLimpiar";
+            this.btnLimpiar.Size = new System.Drawing.Size(121, 46);
+            this.btnLimpiar.TabIndex = 69;
+            this.btnLimpiar.Text = "Limpiar";
+            this.btnLimpiar.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnRegistrar
             // 
-            this.button2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.button2.BackColor = System.Drawing.Color.Green;
-            this.button2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button2.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.button2.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
-            this.button2.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.ForeColor = System.Drawing.SystemColors.Control;
-            this.button2.Location = new System.Drawing.Point(10, 404);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(121, 46);
-            this.button2.TabIndex = 68;
-            this.button2.Text = "Registrar";
-            this.button2.UseVisualStyleBackColor = false;
+            this.btnRegistrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnRegistrar.BackColor = System.Drawing.Color.Green;
+            this.btnRegistrar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRegistrar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnRegistrar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
+            this.btnRegistrar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRegistrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegistrar.ForeColor = System.Drawing.SystemColors.Control;
+            this.btnRegistrar.Location = new System.Drawing.Point(10, 404);
+            this.btnRegistrar.Name = "btnRegistrar";
+            this.btnRegistrar.Size = new System.Drawing.Size(121, 46);
+            this.btnRegistrar.TabIndex = 68;
+            this.btnRegistrar.Text = "Registrar";
+            this.btnRegistrar.UseVisualStyleBackColor = false;
             // 
             // txtCambio
             // 
@@ -549,25 +549,25 @@
             this.lblVentas.TabIndex = 60;
             this.lblVentas.Text = "Ventas";
             // 
-            // groupBox1
+            // gbxBuscarCotizacion
             // 
-            this.groupBox1.Controls.Add(this.lblIDCotizacion);
-            this.groupBox1.Controls.Add(this.btnBuscarCotizacion);
-            this.groupBox1.Controls.Add(this.txtIDCotizacion);
-            this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.Location = new System.Drawing.Point(477, 101);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(405, 75);
-            this.groupBox1.TabIndex = 39;
-            this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Buscar cotización";
-            this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
+            this.gbxBuscarCotizacion.Controls.Add(this.lblIDCotizacion);
+            this.gbxBuscarCotizacion.Controls.Add(this.btnBuscarCotizacion);
+            this.gbxBuscarCotizacion.Controls.Add(this.txtIDCotizacion);
+            this.gbxBuscarCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.gbxBuscarCotizacion.Location = new System.Drawing.Point(477, 101);
+            this.gbxBuscarCotizacion.Name = "gbxBuscarCotizacion";
+            this.gbxBuscarCotizacion.Size = new System.Drawing.Size(405, 75);
+            this.gbxBuscarCotizacion.TabIndex = 39;
+            this.gbxBuscarCotizacion.TabStop = false;
+            this.gbxBuscarCotizacion.Text = "Buscar cotización";
+            this.gbxBuscarCotizacion.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
             // lblIDCotizacion
             // 
             this.lblIDCotizacion.AutoSize = true;
             this.lblIDCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblIDCotizacion.Location = new System.Drawing.Point(13, 31);
+            this.lblIDCotizacion.Location = new System.Drawing.Point(6, 30);
             this.lblIDCotizacion.Name = "lblIDCotizacion";
             this.lblIDCotizacion.Size = new System.Drawing.Size(148, 29);
             this.lblIDCotizacion.TabIndex = 38;
@@ -584,9 +584,9 @@
             this.btnBuscarCotizacion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscarCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBuscarCotizacion.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarCotizacion.Location = new System.Drawing.Point(316, 29);
+            this.btnBuscarCotizacion.Location = new System.Drawing.Point(299, 29);
             this.btnBuscarCotizacion.Name = "btnBuscarCotizacion";
-            this.btnBuscarCotizacion.Size = new System.Drawing.Size(83, 36);
+            this.btnBuscarCotizacion.Size = new System.Drawing.Size(85, 33);
             this.btnBuscarCotizacion.TabIndex = 37;
             this.btnBuscarCotizacion.Text = "Buscar";
             this.btnBuscarCotizacion.UseVisualStyleBackColor = false;
@@ -596,10 +596,10 @@
             this.txtIDCotizacion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtIDCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIDCotizacion.Location = new System.Drawing.Point(167, 35);
+            this.txtIDCotizacion.Location = new System.Drawing.Point(160, 31);
             this.txtIDCotizacion.Multiline = true;
             this.txtIDCotizacion.Name = "txtIDCotizacion";
-            this.txtIDCotizacion.Size = new System.Drawing.Size(143, 28);
+            this.txtIDCotizacion.Size = new System.Drawing.Size(133, 28);
             this.txtIDCotizacion.TabIndex = 0;
             // 
             // gbxMenu
@@ -793,29 +793,29 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1264, 681);
             this.Controls.Add(this.gbxMenu);
-            this.Controls.Add(this.groupBox1);
+            this.Controls.Add(this.gbxBuscarCotizacion);
             this.Controls.Add(this.lblVentas);
-            this.Controls.Add(this.grbOp);
-            this.Controls.Add(this.grbTablaVentas);
-            this.Controls.Add(this.grbInfoProducto);
-            this.Controls.Add(this.grbBuscarVenta);
+            this.Controls.Add(this.gbxOp);
+            this.Controls.Add(this.gbxTablaVentas);
+            this.Controls.Add(this.gbxInfoProducto);
+            this.Controls.Add(this.gbxBuscarVenta);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Ventas";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Ventas";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Ventas_FormClosing);
-            this.grbBuscarVenta.ResumeLayout(false);
-            this.grbBuscarVenta.PerformLayout();
-            this.grbInfoProducto.ResumeLayout(false);
-            this.grbInfoProducto.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
-            this.grbTablaVentas.ResumeLayout(false);
-            this.grbOp.ResumeLayout(false);
-            this.grbOp.PerformLayout();
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
+            this.gbxBuscarVenta.ResumeLayout(false);
+            this.gbxBuscarVenta.PerformLayout();
+            this.gbxInfoProducto.ResumeLayout(false);
+            this.gbxInfoProducto.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).EndInit();
+            this.gbxTablaVentas.ResumeLayout(false);
+            this.gbxOp.ResumeLayout(false);
+            this.gbxOp.PerformLayout();
+            this.gbxBuscarCotizacion.ResumeLayout(false);
+            this.gbxBuscarCotizacion.PerformLayout();
             this.gbxMenu.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -823,27 +823,27 @@
         }
 
         #endregion
-        private System.Windows.Forms.GroupBox grbBuscarVenta;
-        private System.Windows.Forms.TextBox txtBuscarVenta;
-        private System.Windows.Forms.GroupBox grbInfoProducto;
+        private System.Windows.Forms.GroupBox gbxBuscarVenta;
+        private System.Windows.Forms.TextBox txtIDVenta;
+        private System.Windows.Forms.GroupBox gbxInfoProducto;
         private System.Windows.Forms.Label lblIDProducto;
         private System.Windows.Forms.Button btnBuscarProducto;
         private System.Windows.Forms.TextBox txtIDProducto;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtStock;
+        private System.Windows.Forms.TextBox txtProducto;
+        private System.Windows.Forms.TextBox txtPrecio;
         private System.Windows.Forms.Label lblCantidad;
         private System.Windows.Forms.Label lblPrecio;
         private System.Windows.Forms.Label lblProducto;
         private System.Windows.Forms.Label lblStock;
-        private System.Windows.Forms.NumericUpDown numericUpDown1;
-        private System.Windows.Forms.Button btnAgregarProductoVenta;
+        private System.Windows.Forms.NumericUpDown nudCantidad;
+        private System.Windows.Forms.Button btnAgregar;
         private System.Windows.Forms.Button btnBuscarVenta;
-        private System.Windows.Forms.DataGridView dataGridView1;
-        private System.Windows.Forms.Button btnEliminarProducto;
-        private System.Windows.Forms.GroupBox grbTablaVentas;
-        private System.Windows.Forms.GroupBox grbOp;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.DataGridView tblProductos;
+        private System.Windows.Forms.Button btnEliminar;
+        private System.Windows.Forms.GroupBox gbxTablaVentas;
+        private System.Windows.Forms.GroupBox gbxOp;
+        private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.TextBox txtCambio;
         private System.Windows.Forms.Label lblCambio;
         private System.Windows.Forms.TextBox txtPagaCon;
@@ -857,11 +857,11 @@
         private System.Windows.Forms.CheckBox chkDescuento;
         private System.Windows.Forms.Label lblVentas;
         private System.Windows.Forms.Label lblIDVenta;
-        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox gbxBuscarCotizacion;
         private System.Windows.Forms.Label lblIDCotizacion;
         private System.Windows.Forms.Button btnBuscarCotizacion;
         private System.Windows.Forms.TextBox txtIDCotizacion;
-        private System.Windows.Forms.Button btnLimpiarVenta;
+        private System.Windows.Forms.Button btnLimpiar;
         private System.Windows.Forms.GroupBox gbxMenu;
         private System.Windows.Forms.Label label14;
         private System.Windows.Forms.Label label9;
