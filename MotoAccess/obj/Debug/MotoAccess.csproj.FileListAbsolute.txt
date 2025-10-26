@@ -17,15 +17,8 @@ C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\Moto
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\MotoAccess.pdb
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.AssemblyReference.cache
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Categorias.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.Cotizaciones.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Reportes.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.ReportesVentas.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.Ventas.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\Formulario1.frmLogin.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.MenuPrincipal.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.Productos.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Usuarios.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.Properties.Resources.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.GenerateResource.cache
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.CoreCompileInputs.cache
@@ -48,3 +41,9 @@ E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.frmVentas.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmMenuPrincipal.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.frmProductos.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmUsuarios.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmCategorias.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.frmCotizaciones.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.frmVentas.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmMenuPrincipal.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.frmProductos.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmUsuarios.resources
