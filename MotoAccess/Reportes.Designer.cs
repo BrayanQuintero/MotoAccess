@@ -32,15 +32,9 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Reportes));
             this.tblProductos = new System.Windows.Forms.DataGridView();
-            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.categoriaProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.stockProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.precioProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dtpFechaInicial = new System.Windows.Forms.DateTimePicker();
             this.dtpFechaFinal = new System.Windows.Forms.DateTimePicker();
             this.btnGenerar = new System.Windows.Forms.Button();
-            this.lblGenerarReporte = new System.Windows.Forms.Label();
             this.btnLimpiar = new System.Windows.Forms.Button();
             this.gbxTipoReporte = new System.Windows.Forms.GroupBox();
             this.rbtnProductos = new System.Windows.Forms.RadioButton();
@@ -61,6 +55,12 @@
             this.gbxFechaInicial = new System.Windows.Forms.GroupBox();
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.gbxFechaFinal = new System.Windows.Forms.GroupBox();
+            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.categoriaProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.stockProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.precioProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).BeginInit();
             this.gbxTipoReporte.SuspendLayout();
             this.gbxMenu.SuspendLayout();
@@ -90,7 +90,8 @@
             this.nombreProducto,
             this.categoriaProducto,
             this.stockProducto,
-            this.precioProducto});
+            this.precioProducto,
+            this.FechaRegistro});
             this.tblProductos.Location = new System.Drawing.Point(29, 258);
             this.tblProductos.Name = "tblProductos";
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
@@ -107,42 +108,6 @@
             this.tblProductos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.tblProductos.Size = new System.Drawing.Size(703, 323);
             this.tblProductos.TabIndex = 3;
-            // 
-            // idProducto
-            // 
-            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.idProducto.HeaderText = "Id";
-            this.idProducto.Name = "idProducto";
-            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // nombreProducto
-            // 
-            this.nombreProducto.HeaderText = "Nombre";
-            this.nombreProducto.Name = "nombreProducto";
-            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // categoriaProducto
-            // 
-            this.categoriaProducto.HeaderText = "Categoria";
-            this.categoriaProducto.Name = "categoriaProducto";
-            this.categoriaProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.categoriaProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // stockProducto
-            // 
-            this.stockProducto.HeaderText = "Stock";
-            this.stockProducto.Name = "stockProducto";
-            this.stockProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.stockProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // precioProducto
-            // 
-            this.precioProducto.HeaderText = "Precio";
-            this.precioProducto.Name = "precioProducto";
-            this.precioProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.precioProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             // 
             // dtpFechaInicial
             // 
@@ -181,16 +146,6 @@
             this.btnGenerar.Text = "Generar";
             this.btnGenerar.UseVisualStyleBackColor = false;
             // 
-            // lblGenerarReporte
-            // 
-            this.lblGenerarReporte.AutoSize = true;
-            this.lblGenerarReporte.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblGenerarReporte.Location = new System.Drawing.Point(25, 57);
-            this.lblGenerarReporte.Name = "lblGenerarReporte";
-            this.lblGenerarReporte.Size = new System.Drawing.Size(195, 24);
-            this.lblGenerarReporte.TabIndex = 70;
-            this.lblGenerarReporte.Text = "Generar reporte de:";
-            // 
             // btnLimpiar
             // 
             this.btnLimpiar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
@@ -211,12 +166,12 @@
             this.gbxTipoReporte.Controls.Add(this.rbtnProductos);
             this.gbxTipoReporte.Controls.Add(this.rbtnVentas);
             this.gbxTipoReporte.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.gbxTipoReporte.Location = new System.Drawing.Point(29, 85);
+            this.gbxTipoReporte.Location = new System.Drawing.Point(29, 59);
             this.gbxTipoReporte.Name = "gbxTipoReporte";
             this.gbxTipoReporte.Size = new System.Drawing.Size(300, 77);
             this.gbxTipoReporte.TabIndex = 73;
             this.gbxTipoReporte.TabStop = false;
-            this.gbxTipoReporte.Text = "Tipo de reporte";
+            this.gbxTipoReporte.Text = "Tipo de reporte:";
             // 
             // rbtnProductos
             // 
@@ -450,6 +405,47 @@
             this.gbxFechaFinal.TabStop = false;
             this.gbxFechaFinal.Text = "Fecha de final";
             // 
+            // idProducto
+            // 
+            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.idProducto.HeaderText = "IDProducto";
+            this.idProducto.Name = "idProducto";
+            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // nombreProducto
+            // 
+            this.nombreProducto.HeaderText = "Nombre";
+            this.nombreProducto.Name = "nombreProducto";
+            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // categoriaProducto
+            // 
+            this.categoriaProducto.HeaderText = "Categoria";
+            this.categoriaProducto.Name = "categoriaProducto";
+            this.categoriaProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.categoriaProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // stockProducto
+            // 
+            this.stockProducto.HeaderText = "Stock";
+            this.stockProducto.Name = "stockProducto";
+            this.stockProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.stockProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // precioProducto
+            // 
+            this.precioProducto.HeaderText = "Precio";
+            this.precioProducto.Name = "precioProducto";
+            this.precioProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.precioProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // FechaRegistro
+            // 
+            this.FechaRegistro.HeaderText = "FechaRegistro";
+            this.FechaRegistro.Name = "FechaRegistro";
+            // 
             // Reportes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -460,7 +456,6 @@
             this.Controls.Add(this.gbxTipoReporte);
             this.Controls.Add(this.gbxMenu);
             this.Controls.Add(this.btnLimpiar);
-            this.Controls.Add(this.lblGenerarReporte);
             this.Controls.Add(this.btnGenerar);
             this.Controls.Add(this.tblProductos);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
@@ -473,22 +468,15 @@
             this.gbxFechaInicial.ResumeLayout(false);
             this.gbxFechaFinal.ResumeLayout(false);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
         #endregion
 
         private System.Windows.Forms.DataGridView tblProductos;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn nombreProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn categoriaProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn stockProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn precioProducto;
         private System.Windows.Forms.DateTimePicker dtpFechaInicial;
         private System.Windows.Forms.DateTimePicker dtpFechaFinal;
         private System.Windows.Forms.Button btnGenerar;
-        private System.Windows.Forms.Label lblGenerarReporte;
         private System.Windows.Forms.Button btnLimpiar;
         private System.Windows.Forms.GroupBox gbxTipoReporte;
         private System.Windows.Forms.RadioButton rbtnProductos;
@@ -509,5 +497,11 @@
         private System.Windows.Forms.GroupBox gbxFechaInicial;
         private System.ComponentModel.BackgroundWorker backgroundWorker1;
         private System.Windows.Forms.GroupBox gbxFechaFinal;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idProducto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn nombreProducto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn categoriaProducto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn stockProducto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn precioProducto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn FechaRegistro;
     }
 }

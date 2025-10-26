@@ -62,5 +62,10 @@ namespace InterfazCotizacion
         {
 
         }
+
+        private void tblProductos_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
