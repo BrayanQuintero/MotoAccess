@@ -19,7 +19,15 @@ namespace MotoAccess
 
         private void Form5_Load(object sender, EventArgs e)
         {
-
+            try
+            {
+                var ubicacion = Utilidades.ObtenerUbicacion();
+                lblUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
+            }
+            catch
+            {
+                lblUbicacion.Text = "Ubicación no disponible";
+            }
         }
 
         private void btnAgregar_Click(object sender, EventArgs e)
@@ -64,6 +72,37 @@ namespace MotoAccess
         }
 
         private void lblEmail_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblMenuUsuarios_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            lblFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
+            lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
+        }
+
+        private void lblMenuReportes_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblFecha_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblHora_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblUbicacion_Click(object sender, EventArgs e)
         {
 
         }

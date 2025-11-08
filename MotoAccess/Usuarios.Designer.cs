@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmUsuarios));
@@ -57,6 +58,13 @@
             this.txtBuscarE = new System.Windows.Forms.Label();
             this.txtBuscarUsuario = new System.Windows.Forms.TextBox();
             this.tblUsuarios = new System.Windows.Forms.DataGridView();
+            this.IDUsuario = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Email = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Contraseña = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Rol = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Permisos = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.btnLimpiar = new System.Windows.Forms.Button();
             this.btnRegistrar = new System.Windows.Forms.Button();
@@ -68,18 +76,12 @@
             this.lblMenuCotizaciones = new System.Windows.Forms.Label();
             this.lblMenuVentas = new System.Windows.Forms.Label();
             this.lblMenuInicio = new System.Windows.Forms.Label();
-            this.lblMenuHora = new System.Windows.Forms.Label();
-            this.lblMenuUbicacion = new System.Windows.Forms.Label();
+            this.lblHora = new System.Windows.Forms.Label();
+            this.lblUbicacion = new System.Windows.Forms.Label();
             this.lblMenuLogo = new System.Windows.Forms.Label();
             this.lblMenuFondo = new System.Windows.Forms.Label();
-            this.lblMenuFecha = new System.Windows.Forms.Label();
-            this.IDUsuario = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Email = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Contraseña = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Rol = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Permisos = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.lblFecha = new System.Windows.Forms.Label();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gbxInfo.SuspendLayout();
             this.gbxRoles.SuspendLayout();
             this.grBPermisos.SuspendLayout();
@@ -430,6 +432,41 @@
             this.tblUsuarios.Size = new System.Drawing.Size(750, 132);
             this.tblUsuarios.TabIndex = 26;
             // 
+            // IDUsuario
+            // 
+            this.IDUsuario.HeaderText = "IDUsuario";
+            this.IDUsuario.Name = "IDUsuario";
+            // 
+            // Nombre
+            // 
+            this.Nombre.HeaderText = "Nombre";
+            this.Nombre.Name = "Nombre";
+            // 
+            // Email
+            // 
+            this.Email.HeaderText = "Email";
+            this.Email.Name = "Email";
+            // 
+            // Contraseña
+            // 
+            this.Contraseña.HeaderText = "Contraseña";
+            this.Contraseña.Name = "Contraseña";
+            // 
+            // Rol
+            // 
+            this.Rol.HeaderText = "Rol";
+            this.Rol.Name = "Rol";
+            // 
+            // Permisos
+            // 
+            this.Permisos.HeaderText = "Permisos";
+            this.Permisos.Name = "Permisos";
+            // 
+            // FechaRegistro
+            // 
+            this.FechaRegistro.HeaderText = "FechaRegistro";
+            this.FechaRegistro.Name = "FechaRegistro";
+            // 
             // btnEliminar
             // 
             this.btnEliminar.BackColor = System.Drawing.Color.Red;
@@ -494,11 +531,11 @@
             this.gbxMenu.Controls.Add(this.lblMenuCotizaciones);
             this.gbxMenu.Controls.Add(this.lblMenuVentas);
             this.gbxMenu.Controls.Add(this.lblMenuInicio);
-            this.gbxMenu.Controls.Add(this.lblMenuHora);
-            this.gbxMenu.Controls.Add(this.lblMenuUbicacion);
+            this.gbxMenu.Controls.Add(this.lblHora);
+            this.gbxMenu.Controls.Add(this.lblUbicacion);
             this.gbxMenu.Controls.Add(this.lblMenuLogo);
             this.gbxMenu.Controls.Add(this.lblMenuFondo);
-            this.gbxMenu.Controls.Add(this.lblMenuFecha);
+            this.gbxMenu.Controls.Add(this.lblFecha);
             this.gbxMenu.Location = new System.Drawing.Point(-1, -8);
             this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
             this.gbxMenu.Name = "gbxMenu";
@@ -518,6 +555,7 @@
             this.lblMenuReportes.TabIndex = 87;
             this.lblMenuReportes.Text = "Reportes";
             this.lblMenuReportes.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuReportes.Click += new System.EventHandler(this.lblMenuReportes_Click);
             // 
             // lblMenuUsuarios
             // 
@@ -531,6 +569,7 @@
             this.lblMenuUsuarios.TabIndex = 86;
             this.lblMenuUsuarios.Text = "Usuarios";
             this.lblMenuUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuUsuarios.Click += new System.EventHandler(this.lblMenuUsuarios_Click);
             // 
             // lblMenuCategorias
             // 
@@ -598,33 +637,36 @@
             this.lblMenuInicio.Text = "Inicio";
             this.lblMenuInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblMenuHora
+            // lblHora
             // 
-            this.lblMenuHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuHora.ForeColor = System.Drawing.Color.White;
-            this.lblMenuHora.Location = new System.Drawing.Point(949, 9);
-            this.lblMenuHora.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuHora.Name = "lblMenuHora";
-            this.lblMenuHora.Size = new System.Drawing.Size(99, 21);
-            this.lblMenuHora.TabIndex = 9;
-            this.lblMenuHora.Text = "Hora: 05:56";
-            this.lblMenuHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblHora.AutoSize = true;
+            this.lblHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHora.ForeColor = System.Drawing.Color.White;
+            this.lblHora.Location = new System.Drawing.Point(949, 9);
+            this.lblHora.Margin = new System.Windows.Forms.Padding(0);
+            this.lblHora.Name = "lblHora";
+            this.lblHora.Size = new System.Drawing.Size(48, 20);
+            this.lblHora.TabIndex = 9;
+            this.lblHora.Text = "Hora:";
+            this.lblHora.Click += new System.EventHandler(this.lblHora_Click);
             // 
-            // lblMenuUbicacion
+            // lblUbicacion
             // 
-            this.lblMenuUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblMenuUbicacion.Location = new System.Drawing.Point(771, 30);
-            this.lblMenuUbicacion.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuUbicacion.Name = "lblMenuUbicacion";
-            this.lblMenuUbicacion.Size = new System.Drawing.Size(277, 33);
-            this.lblMenuUbicacion.TabIndex = 8;
-            this.lblMenuUbicacion.Text = "Ubicacion: Navojoa, Sonora";
-            this.lblMenuUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblUbicacion.AutoSize = true;
+            this.lblUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUbicacion.ForeColor = System.Drawing.Color.White;
+            this.lblUbicacion.Location = new System.Drawing.Point(771, 30);
+            this.lblUbicacion.Margin = new System.Windows.Forms.Padding(0);
+            this.lblUbicacion.Name = "lblUbicacion";
+            this.lblUbicacion.Size = new System.Drawing.Size(83, 20);
+            this.lblUbicacion.TabIndex = 8;
+            this.lblUbicacion.Text = "Ubicacion:";
+            this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUbicacion.Click += new System.EventHandler(this.lblUbicacion_Click);
             // 
             // lblMenuLogo
             // 
@@ -653,54 +695,26 @@
             this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblMenuFondo.UseCompatibleTextRendering = true;
             // 
-            // lblMenuFecha
+            // lblFecha
             // 
-            this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFecha.ForeColor = System.Drawing.Color.White;
-            this.lblMenuFecha.Location = new System.Drawing.Point(794, 9);
-            this.lblMenuFecha.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuFecha.Name = "lblMenuFecha";
-            this.lblMenuFecha.Size = new System.Drawing.Size(146, 21);
-            this.lblMenuFecha.TabIndex = 4;
-            this.lblMenuFecha.Text = "Fecha: 01/10/2025";
-            this.lblMenuFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblFecha.AutoSize = true;
+            this.lblFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFecha.ForeColor = System.Drawing.Color.White;
+            this.lblFecha.Location = new System.Drawing.Point(794, 9);
+            this.lblFecha.Margin = new System.Windows.Forms.Padding(0);
+            this.lblFecha.Name = "lblFecha";
+            this.lblFecha.Size = new System.Drawing.Size(58, 20);
+            this.lblFecha.TabIndex = 4;
+            this.lblFecha.Text = "Fecha:";
+            this.lblFecha.Click += new System.EventHandler(this.lblFecha_Click);
             // 
-            // IDUsuario
+            // timer1
             // 
-            this.IDUsuario.HeaderText = "IDUsuario";
-            this.IDUsuario.Name = "IDUsuario";
-            // 
-            // Nombre
-            // 
-            this.Nombre.HeaderText = "Nombre";
-            this.Nombre.Name = "Nombre";
-            // 
-            // Email
-            // 
-            this.Email.HeaderText = "Email";
-            this.Email.Name = "Email";
-            // 
-            // Contraseña
-            // 
-            this.Contraseña.HeaderText = "Contraseña";
-            this.Contraseña.Name = "Contraseña";
-            // 
-            // Rol
-            // 
-            this.Rol.HeaderText = "Rol";
-            this.Rol.Name = "Rol";
-            // 
-            // Permisos
-            // 
-            this.Permisos.HeaderText = "Permisos";
-            this.Permisos.Name = "Permisos";
-            // 
-            // FechaRegistro
-            // 
-            this.FechaRegistro.HeaderText = "FechaRegistro";
-            this.FechaRegistro.Name = "FechaRegistro";
+            this.timer1.Enabled = true;
+            this.timer1.Interval = 1000;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // frmUsuarios
             // 
@@ -732,6 +746,7 @@
             this.gbxBuscar.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tblUsuarios)).EndInit();
             this.gbxMenu.ResumeLayout(false);
+            this.gbxMenu.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -765,11 +780,11 @@
         private System.Windows.Forms.Button btnRegistrar;
         private System.Windows.Forms.DataGridView tblUsuarios;
         private System.Windows.Forms.GroupBox gbxMenu;
-        private System.Windows.Forms.Label lblMenuHora;
-        private System.Windows.Forms.Label lblMenuUbicacion;
+        private System.Windows.Forms.Label lblHora;
+        private System.Windows.Forms.Label lblUbicacion;
         private System.Windows.Forms.Label lblMenuLogo;
         private System.Windows.Forms.Label lblMenuFondo;
-        private System.Windows.Forms.Label lblMenuFecha;
+        private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label txtBuscarE;
         private System.Windows.Forms.Button btnBuscarUsuario;
         private System.Windows.Forms.CheckBox checkBox1;
@@ -787,5 +802,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Rol;
         private System.Windows.Forms.DataGridViewTextBoxColumn Permisos;
         private System.Windows.Forms.DataGridViewTextBoxColumn FechaRegistro;
+        private System.Windows.Forms.Timer timer1;
     }
 }

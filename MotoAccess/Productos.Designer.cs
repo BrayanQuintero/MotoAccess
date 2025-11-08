@@ -28,21 +28,22 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmProductos));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblMenuReportes = new System.Windows.Forms.Label();
             this.lblMenuUsuarios = new System.Windows.Forms.Label();
             this.lblMenuCategorias = new System.Windows.Forms.Label();
-            this.lblMenuHora = new System.Windows.Forms.Label();
-            this.lblMenuUbicacion = new System.Windows.Forms.Label();
+            this.lblHora = new System.Windows.Forms.Label();
+            this.lblUbicacion = new System.Windows.Forms.Label();
             this.lblMenuProductos = new System.Windows.Forms.Label();
             this.lblMenuCotizaciones = new System.Windows.Forms.Label();
             this.lblMenuInicio = new System.Windows.Forms.Label();
             this.lblMenuLogo = new System.Windows.Forms.Label();
             this.lblMenuVentas = new System.Windows.Forms.Label();
-            this.lblMenuFecha = new System.Windows.Forms.Label();
+            this.lblFecha = new System.Windows.Forms.Label();
             this.lblMenuFondo = new System.Windows.Forms.Label();
             this.gbxInformacionProducto = new System.Windows.Forms.GroupBox();
             this.lblCategoria = new System.Windows.Forms.Label();
@@ -60,6 +61,12 @@
             this.lblBuscar = new System.Windows.Forms.Label();
             this.txtBuscar = new System.Windows.Forms.TextBox();
             this.tblProductos = new System.Windows.Forms.DataGridView();
+            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.IDCategoria = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.precioProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.stockProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.gbxBuscarProducto = new System.Windows.Forms.GroupBox();
             this.btnBuscarIDProducto = new System.Windows.Forms.Button();
@@ -67,12 +74,7 @@
             this.btnEliminar = new System.Windows.Forms.Button();
             this.btnRegistrar = new System.Windows.Forms.Button();
             this.lblGestion = new System.Windows.Forms.Label();
-            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.IDCategoria = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.precioProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.stockProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gbxMenu.SuspendLayout();
             this.gbxInformacionProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbxProducto)).BeginInit();
@@ -88,14 +90,14 @@
             this.gbxMenu.Controls.Add(this.lblMenuReportes);
             this.gbxMenu.Controls.Add(this.lblMenuUsuarios);
             this.gbxMenu.Controls.Add(this.lblMenuCategorias);
-            this.gbxMenu.Controls.Add(this.lblMenuHora);
-            this.gbxMenu.Controls.Add(this.lblMenuUbicacion);
+            this.gbxMenu.Controls.Add(this.lblHora);
+            this.gbxMenu.Controls.Add(this.lblUbicacion);
             this.gbxMenu.Controls.Add(this.lblMenuProductos);
             this.gbxMenu.Controls.Add(this.lblMenuCotizaciones);
             this.gbxMenu.Controls.Add(this.lblMenuInicio);
             this.gbxMenu.Controls.Add(this.lblMenuLogo);
             this.gbxMenu.Controls.Add(this.lblMenuVentas);
-            this.gbxMenu.Controls.Add(this.lblMenuFecha);
+            this.gbxMenu.Controls.Add(this.lblFecha);
             this.gbxMenu.Controls.Add(this.lblMenuFondo);
             this.gbxMenu.Location = new System.Drawing.Point(-8, -9);
             this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
@@ -143,33 +145,34 @@
             this.lblMenuCategorias.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblMenuCategorias.Click += new System.EventHandler(this.label8_Click);
             // 
-            // lblMenuHora
+            // lblHora
             // 
-            this.lblMenuHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuHora.ForeColor = System.Drawing.Color.White;
-            this.lblMenuHora.Location = new System.Drawing.Point(955, 9);
-            this.lblMenuHora.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuHora.Name = "lblMenuHora";
-            this.lblMenuHora.Size = new System.Drawing.Size(99, 21);
-            this.lblMenuHora.TabIndex = 9;
-            this.lblMenuHora.Text = "Hora: 05:56";
-            this.lblMenuHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHora.ForeColor = System.Drawing.Color.White;
+            this.lblHora.Location = new System.Drawing.Point(955, 9);
+            this.lblHora.Margin = new System.Windows.Forms.Padding(0);
+            this.lblHora.Name = "lblHora";
+            this.lblHora.Size = new System.Drawing.Size(99, 21);
+            this.lblHora.TabIndex = 9;
+            this.lblHora.Text = "Hora:";
+            this.lblHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblMenuUbicacion
+            // lblUbicacion
             // 
-            this.lblMenuUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblMenuUbicacion.Location = new System.Drawing.Point(777, 30);
-            this.lblMenuUbicacion.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuUbicacion.Name = "lblMenuUbicacion";
-            this.lblMenuUbicacion.Size = new System.Drawing.Size(277, 33);
-            this.lblMenuUbicacion.TabIndex = 8;
-            this.lblMenuUbicacion.Text = "Ubicacion: Navojoa, Sonora";
-            this.lblMenuUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUbicacion.ForeColor = System.Drawing.Color.White;
+            this.lblUbicacion.Location = new System.Drawing.Point(777, 30);
+            this.lblUbicacion.Margin = new System.Windows.Forms.Padding(0);
+            this.lblUbicacion.Name = "lblUbicacion";
+            this.lblUbicacion.Size = new System.Drawing.Size(277, 33);
+            this.lblUbicacion.TabIndex = 8;
+            this.lblUbicacion.Text = "Ubicacion:";
+            this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUbicacion.Click += new System.EventHandler(this.lblMenuUbicacion_Click);
             // 
             // lblMenuProductos
             // 
@@ -238,20 +241,20 @@
             this.lblMenuVentas.Text = "Ventas";
             this.lblMenuVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblMenuFecha
+            // lblFecha
             // 
-            this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFecha.ForeColor = System.Drawing.Color.White;
-            this.lblMenuFecha.Location = new System.Drawing.Point(800, 9);
-            this.lblMenuFecha.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuFecha.Name = "lblMenuFecha";
-            this.lblMenuFecha.Size = new System.Drawing.Size(146, 21);
-            this.lblMenuFecha.TabIndex = 4;
-            this.lblMenuFecha.Text = "Fecha: 01/10/2025";
-            this.lblMenuFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblMenuFecha.Click += new System.EventHandler(this.lblFecha_Click);
+            this.lblFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFecha.ForeColor = System.Drawing.Color.White;
+            this.lblFecha.Location = new System.Drawing.Point(800, 9);
+            this.lblFecha.Margin = new System.Windows.Forms.Padding(0);
+            this.lblFecha.Name = "lblFecha";
+            this.lblFecha.Size = new System.Drawing.Size(146, 21);
+            this.lblFecha.TabIndex = 4;
+            this.lblFecha.Text = "Fecha:";
+            this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblFecha.Click += new System.EventHandler(this.lblFecha_Click);
             // 
             // lblMenuFondo
             // 
@@ -448,14 +451,14 @@
             this.tblProductos.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tblProductos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.ButtonShadow;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.tblProductos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.tblProductos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.tblProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.tblProductos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.idProducto,
@@ -466,14 +469,14 @@
             this.FechaRegistro});
             this.tblProductos.Location = new System.Drawing.Point(12, 417);
             this.tblProductos.Name = "tblProductos";
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.tblProductos.RowHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.tblProductos.RowHeadersDefaultCellStyle = dataGridViewCellStyle4;
             this.tblProductos.RowHeadersVisible = false;
             this.tblProductos.RowHeadersWidth = 60;
             this.tblProductos.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
@@ -481,6 +484,47 @@
             this.tblProductos.Size = new System.Drawing.Size(926, 252);
             this.tblProductos.TabIndex = 2;
             this.tblProductos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            // 
+            // idProducto
+            // 
+            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.idProducto.HeaderText = "IDProducto";
+            this.idProducto.Name = "idProducto";
+            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // nombreProducto
+            // 
+            this.nombreProducto.HeaderText = "Nombre";
+            this.nombreProducto.Name = "nombreProducto";
+            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // IDCategoria
+            // 
+            this.IDCategoria.HeaderText = "IDCategoria";
+            this.IDCategoria.Name = "IDCategoria";
+            this.IDCategoria.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.IDCategoria.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // precioProducto
+            // 
+            this.precioProducto.HeaderText = "Precio";
+            this.precioProducto.Name = "precioProducto";
+            this.precioProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.precioProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // stockProducto
+            // 
+            this.stockProducto.HeaderText = "Stock";
+            this.stockProducto.Name = "stockProducto";
+            this.stockProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.stockProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // FechaRegistro
+            // 
+            this.FechaRegistro.HeaderText = "FechaRegistro";
+            this.FechaRegistro.Name = "FechaRegistro";
             // 
             // backgroundWorker1
             // 
@@ -570,46 +614,11 @@
             this.lblGestion.TabIndex = 32;
             this.lblGestion.Text = "Gestión de productos";
             // 
-            // idProducto
+            // timer1
             // 
-            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.idProducto.HeaderText = "IDProducto";
-            this.idProducto.Name = "idProducto";
-            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // nombreProducto
-            // 
-            this.nombreProducto.HeaderText = "Nombre";
-            this.nombreProducto.Name = "nombreProducto";
-            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // IDCategoria
-            // 
-            this.IDCategoria.HeaderText = "IDCategoria";
-            this.IDCategoria.Name = "IDCategoria";
-            this.IDCategoria.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.IDCategoria.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // precioProducto
-            // 
-            this.precioProducto.HeaderText = "Precio";
-            this.precioProducto.Name = "precioProducto";
-            this.precioProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.precioProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // stockProducto
-            // 
-            this.stockProducto.HeaderText = "Stock";
-            this.stockProducto.Name = "stockProducto";
-            this.stockProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.stockProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // FechaRegistro
-            // 
-            this.FechaRegistro.HeaderText = "FechaRegistro";
-            this.FechaRegistro.Name = "FechaRegistro";
+            this.timer1.Enabled = true;
+            this.timer1.Interval = 1000;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // frmProductos
             // 
@@ -648,7 +657,7 @@
         #endregion
 
         private System.Windows.Forms.GroupBox gbxMenu;
-        private System.Windows.Forms.Label lblMenuFecha;
+        private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label lblMenuFondo;
         private System.Windows.Forms.GroupBox gbxInformacionProducto;
         private System.Windows.Forms.DataGridView tblProductos;
@@ -668,8 +677,8 @@
         private System.Windows.Forms.Button btnEliminar;
         private System.Windows.Forms.Button btnLimpiar;
         private System.Windows.Forms.Label lblMenuLogo;
-        private System.Windows.Forms.Label lblMenuUbicacion;
-        private System.Windows.Forms.Label lblMenuHora;
+        private System.Windows.Forms.Label lblUbicacion;
+        private System.Windows.Forms.Label lblHora;
         private System.Windows.Forms.ComboBox cmbCategoria;
         private System.ComponentModel.BackgroundWorker backgroundWorker1;
         private System.Windows.Forms.GroupBox gbxBuscarProducto;
@@ -689,6 +698,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn precioProducto;
         private System.Windows.Forms.DataGridViewTextBoxColumn stockProducto;
         private System.Windows.Forms.DataGridViewTextBoxColumn FechaRegistro;
+        private System.Windows.Forms.Timer timer1;
     }
 }
 

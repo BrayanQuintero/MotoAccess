@@ -19,7 +19,21 @@ namespace MotoAccess
 
         private void Categorias_Load(object sender, EventArgs e)
         {
+            try
+            {
+                var ubicacion = Utilidades.ObtenerUbicacion();
+                lblUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
+            }
+            catch
+            {
+                lblUbicacion.Text = "Ubicación no disponible";
+            }
+        }
 
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            lblFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
+            lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MotoAccess;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,21 +18,6 @@ namespace InterfazProductos
         {
             InitializeComponent();
 
-            tblProductos.Rows.Add("1","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("2","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("3","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("4","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("5","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("6","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("7","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("8","Prueba","Prueba","Prueba wqkbdkjieqwhldfh kwkjbnerkj","Prueba");
-            tblProductos.Rows.Add("9","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("10","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("11","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("12","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("13","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("14","Prueba","Prueba","Prueba","Prueba");
-            tblProductos.Rows.Add("15","Prueba","Prueba","Prueba","Prueba");
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -46,7 +32,15 @@ namespace InterfazProductos
 
         private void Productos_Load(object sender, EventArgs e)
         {
-
+            try
+            {
+                var ubicacion = Utilidades.ObtenerUbicacion();
+                lblUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
+            }
+            catch
+            {
+                lblUbicacion.Text = "Ubicación no disponible";
+            }
         }
 
         private void lblFecha_Click(object sender, EventArgs e)
@@ -138,6 +132,17 @@ namespace InterfazProductos
         private void btnBuscarIDProducto_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void lblMenuUbicacion_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            lblFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
+            lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
     }
 }
