@@ -35,11 +35,6 @@ namespace MotoAccess
 
         }
 
-        private void rdbVendedor_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
         private void lblInicio_Click(object sender, EventArgs e)
         {
             this.Owner.Show();
@@ -103,6 +98,71 @@ namespace MotoAccess
         }
 
         private void lblUbicacion_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtNombre_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtEmail_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtContraseña_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rdbAlmacenista_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rdbEncargadoCaja_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rdbGerente_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBuscarUsuario_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkProductos_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkUsuarios_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkCotizaciones_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkCategorias_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkReportes_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkVentas_CheckedChanged(object sender, EventArgs e)
         {
 
         }

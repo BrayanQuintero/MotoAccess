@@ -35,12 +35,12 @@
             this.lblTotalUsuarios = new System.Windows.Forms.Label();
             this.gbxInfo = new System.Windows.Forms.GroupBox();
             this.gbxRoles = new System.Windows.Forms.GroupBox();
-            this.rbtnEncargadoCaja = new System.Windows.Forms.RadioButton();
-            this.rbtnGerente = new System.Windows.Forms.RadioButton();
-            this.rbtnAlmacenista = new System.Windows.Forms.RadioButton();
+            this.rdbEncargadoCaja = new System.Windows.Forms.RadioButton();
+            this.rdbGerente = new System.Windows.Forms.RadioButton();
+            this.rdbAlmacenista = new System.Windows.Forms.RadioButton();
             this.lblNombre = new System.Windows.Forms.Label();
             this.grBPermisos = new System.Windows.Forms.GroupBox();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.chkReportes = new System.Windows.Forms.CheckBox();
             this.chkUsuarios = new System.Windows.Forms.CheckBox();
             this.lblPermisos = new System.Windows.Forms.Label();
             this.chkVentas = new System.Windows.Forms.CheckBox();
@@ -123,9 +123,9 @@
             // 
             this.gbxRoles.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.gbxRoles.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.gbxRoles.Controls.Add(this.rbtnEncargadoCaja);
-            this.gbxRoles.Controls.Add(this.rbtnGerente);
-            this.gbxRoles.Controls.Add(this.rbtnAlmacenista);
+            this.gbxRoles.Controls.Add(this.rdbEncargadoCaja);
+            this.gbxRoles.Controls.Add(this.rdbGerente);
+            this.gbxRoles.Controls.Add(this.rdbAlmacenista);
             this.gbxRoles.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.gbxRoles.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbxRoles.Location = new System.Drawing.Point(23, 187);
@@ -136,42 +136,44 @@
             this.gbxRoles.Text = "Roles";
             this.gbxRoles.UseCompatibleTextRendering = true;
             // 
-            // rbtnEncargadoCaja
+            // rdbEncargadoCaja
             // 
-            this.rbtnEncargadoCaja.AutoSize = true;
-            this.rbtnEncargadoCaja.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbtnEncargadoCaja.Location = new System.Drawing.Point(16, 60);
-            this.rbtnEncargadoCaja.Name = "rbtnEncargadoCaja";
-            this.rbtnEncargadoCaja.Size = new System.Drawing.Size(140, 20);
-            this.rbtnEncargadoCaja.TabIndex = 21;
-            this.rbtnEncargadoCaja.TabStop = true;
-            this.rbtnEncargadoCaja.Text = "Encargado de caja";
-            this.rbtnEncargadoCaja.UseVisualStyleBackColor = true;
+            this.rdbEncargadoCaja.AutoSize = true;
+            this.rdbEncargadoCaja.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdbEncargadoCaja.Location = new System.Drawing.Point(16, 60);
+            this.rdbEncargadoCaja.Name = "rdbEncargadoCaja";
+            this.rdbEncargadoCaja.Size = new System.Drawing.Size(140, 20);
+            this.rdbEncargadoCaja.TabIndex = 21;
+            this.rdbEncargadoCaja.TabStop = true;
+            this.rdbEncargadoCaja.Text = "Encargado de caja";
+            this.rdbEncargadoCaja.UseVisualStyleBackColor = true;
+            this.rdbEncargadoCaja.CheckedChanged += new System.EventHandler(this.rdbEncargadoCaja_CheckedChanged);
             // 
-            // rbtnGerente
+            // rdbGerente
             // 
-            this.rbtnGerente.AutoSize = true;
-            this.rbtnGerente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbtnGerente.Location = new System.Drawing.Point(16, 25);
-            this.rbtnGerente.Name = "rbtnGerente";
-            this.rbtnGerente.Size = new System.Drawing.Size(73, 20);
-            this.rbtnGerente.TabIndex = 22;
-            this.rbtnGerente.TabStop = true;
-            this.rbtnGerente.Text = "Gerente";
-            this.rbtnGerente.UseVisualStyleBackColor = true;
-            this.rbtnGerente.CheckedChanged += new System.EventHandler(this.rdbVendedor_CheckedChanged);
+            this.rdbGerente.AutoSize = true;
+            this.rdbGerente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdbGerente.Location = new System.Drawing.Point(16, 25);
+            this.rdbGerente.Name = "rdbGerente";
+            this.rdbGerente.Size = new System.Drawing.Size(73, 20);
+            this.rdbGerente.TabIndex = 22;
+            this.rdbGerente.TabStop = true;
+            this.rdbGerente.Text = "Gerente";
+            this.rdbGerente.UseVisualStyleBackColor = true;
+            this.rdbGerente.CheckedChanged += new System.EventHandler(this.rdbGerente_CheckedChanged);
             // 
-            // rbtnAlmacenista
+            // rdbAlmacenista
             // 
-            this.rbtnAlmacenista.AutoSize = true;
-            this.rbtnAlmacenista.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbtnAlmacenista.Location = new System.Drawing.Point(16, 43);
-            this.rbtnAlmacenista.Name = "rbtnAlmacenista";
-            this.rbtnAlmacenista.Size = new System.Drawing.Size(99, 20);
-            this.rbtnAlmacenista.TabIndex = 23;
-            this.rbtnAlmacenista.TabStop = true;
-            this.rbtnAlmacenista.Text = "Almacenista";
-            this.rbtnAlmacenista.UseVisualStyleBackColor = true;
+            this.rdbAlmacenista.AutoSize = true;
+            this.rdbAlmacenista.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdbAlmacenista.Location = new System.Drawing.Point(16, 43);
+            this.rdbAlmacenista.Name = "rdbAlmacenista";
+            this.rdbAlmacenista.Size = new System.Drawing.Size(99, 20);
+            this.rdbAlmacenista.TabIndex = 23;
+            this.rdbAlmacenista.TabStop = true;
+            this.rdbAlmacenista.Text = "Almacenista";
+            this.rdbAlmacenista.UseVisualStyleBackColor = true;
+            this.rdbAlmacenista.CheckedChanged += new System.EventHandler(this.rdbAlmacenista_CheckedChanged);
             // 
             // lblNombre
             // 
@@ -189,7 +191,7 @@
             // 
             this.grBPermisos.Anchor = System.Windows.Forms.AnchorStyles.Right;
             this.grBPermisos.BackColor = System.Drawing.SystemColors.GradientActiveCaption;
-            this.grBPermisos.Controls.Add(this.checkBox1);
+            this.grBPermisos.Controls.Add(this.chkReportes);
             this.grBPermisos.Controls.Add(this.chkUsuarios);
             this.grBPermisos.Controls.Add(this.lblPermisos);
             this.grBPermisos.Controls.Add(this.chkVentas);
@@ -205,16 +207,17 @@
             this.grBPermisos.UseCompatibleTextRendering = true;
             this.grBPermisos.Enter += new System.EventHandler(this.grBPermisos_Enter);
             // 
-            // checkBox1
+            // chkReportes
             // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox1.Location = new System.Drawing.Point(9, 42);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(82, 20);
-            this.checkBox1.TabIndex = 21;
-            this.checkBox1.Text = "Reportes";
-            this.checkBox1.UseVisualStyleBackColor = true;
+            this.chkReportes.AutoSize = true;
+            this.chkReportes.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkReportes.Location = new System.Drawing.Point(9, 42);
+            this.chkReportes.Name = "chkReportes";
+            this.chkReportes.Size = new System.Drawing.Size(82, 20);
+            this.chkReportes.TabIndex = 21;
+            this.chkReportes.Text = "Reportes";
+            this.chkReportes.UseVisualStyleBackColor = true;
+            this.chkReportes.CheckedChanged += new System.EventHandler(this.chkReportes_CheckedChanged);
             // 
             // chkUsuarios
             // 
@@ -226,6 +229,7 @@
             this.chkUsuarios.TabIndex = 20;
             this.chkUsuarios.Text = "Gestion de Usuarios";
             this.chkUsuarios.UseVisualStyleBackColor = true;
+            this.chkUsuarios.CheckedChanged += new System.EventHandler(this.chkUsuarios_CheckedChanged);
             // 
             // lblPermisos
             // 
@@ -247,6 +251,7 @@
             this.chkVentas.TabIndex = 14;
             this.chkVentas.Text = "Ventas";
             this.chkVentas.UseVisualStyleBackColor = true;
+            this.chkVentas.CheckedChanged += new System.EventHandler(this.chkVentas_CheckedChanged);
             // 
             // chkProductos
             // 
@@ -258,6 +263,7 @@
             this.chkProductos.TabIndex = 15;
             this.chkProductos.Text = "Gestion de Productos";
             this.chkProductos.UseVisualStyleBackColor = true;
+            this.chkProductos.CheckedChanged += new System.EventHandler(this.chkProductos_CheckedChanged);
             // 
             // chkCategorias
             // 
@@ -269,6 +275,7 @@
             this.chkCategorias.TabIndex = 17;
             this.chkCategorias.Text = "Categorías";
             this.chkCategorias.UseVisualStyleBackColor = true;
+            this.chkCategorias.CheckedChanged += new System.EventHandler(this.chkCategorias_CheckedChanged);
             // 
             // chkCotizaciones
             // 
@@ -280,6 +287,7 @@
             this.chkCotizaciones.TabIndex = 19;
             this.chkCotizaciones.Text = "Cotizaciones";
             this.chkCotizaciones.UseVisualStyleBackColor = true;
+            this.chkCotizaciones.CheckedChanged += new System.EventHandler(this.chkCotizaciones_CheckedChanged);
             // 
             // txtNombre
             // 
@@ -289,6 +297,7 @@
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(261, 35);
             this.txtNombre.TabIndex = 25;
+            this.txtNombre.TextChanged += new System.EventHandler(this.txtNombre_TextChanged);
             // 
             // lblContraseña
             // 
@@ -324,6 +333,7 @@
             this.txtContraseña.Size = new System.Drawing.Size(171, 35);
             this.txtContraseña.TabIndex = 2;
             this.txtContraseña.UseSystemPasswordChar = true;
+            this.txtContraseña.TextChanged += new System.EventHandler(this.txtContraseña_TextChanged);
             // 
             // txtEmail
             // 
@@ -333,6 +343,7 @@
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(261, 35);
             this.txtEmail.TabIndex = 1;
+            this.txtEmail.TextChanged += new System.EventHandler(this.txtEmail_TextChanged);
             // 
             // lblGestion
             // 
@@ -374,6 +385,7 @@
             this.btnBuscarUsuario.TabIndex = 39;
             this.btnBuscarUsuario.Text = "Buscar";
             this.btnBuscarUsuario.UseVisualStyleBackColor = false;
+            this.btnBuscarUsuario.Click += new System.EventHandler(this.btnBuscarUsuario_Click);
             // 
             // txtBuscarE
             // 
@@ -763,9 +775,9 @@
         private System.Windows.Forms.CheckBox chkCategorias;
         private System.Windows.Forms.CheckBox chkCotizaciones;
         private System.Windows.Forms.GroupBox gbxRoles;
-        private System.Windows.Forms.RadioButton rbtnEncargadoCaja;
-        private System.Windows.Forms.RadioButton rbtnGerente;
-        private System.Windows.Forms.RadioButton rbtnAlmacenista;
+        private System.Windows.Forms.RadioButton rdbEncargadoCaja;
+        private System.Windows.Forms.RadioButton rdbGerente;
+        private System.Windows.Forms.RadioButton rdbAlmacenista;
         private System.Windows.Forms.Label lblNombre;
         private System.Windows.Forms.TextBox txtNombre;
         private System.Windows.Forms.Label lblContraseña;
@@ -787,7 +799,7 @@
         private System.Windows.Forms.Label lblFecha;
         private System.Windows.Forms.Label txtBuscarE;
         private System.Windows.Forms.Button btnBuscarUsuario;
-        private System.Windows.Forms.CheckBox checkBox1;
+        private System.Windows.Forms.CheckBox chkReportes;
         private System.Windows.Forms.Label lblMenuReportes;
         private System.Windows.Forms.Label lblMenuUsuarios;
         private System.Windows.Forms.Label lblMenuCategorias;
