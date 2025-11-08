@@ -49,6 +49,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="clases\clsUsuarios.cs" />
+    <Compile Include="entidades\Usuarios.cs" />
     <Compile Include="Utilidades.cs" />
     <Compile Include="formularios\Cotizaciones.cs">
       <SubType>Form</SubType>
@@ -172,8 +174,6 @@
   <ItemGroup>
     <None Include="Resources\motosonora1.png" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="entidades\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
