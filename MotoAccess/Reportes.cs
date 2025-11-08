@@ -17,43 +17,25 @@ namespace MotoAccess
             InitializeComponent();
         }
 
-        private void monthCalendar1_DateChanged(object sender, DateRangeEventArgs e)
-        {
-
-        }
-
-        private void label12_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dateTimePicker2_ValueChanged(object sender, EventArgs e)
-        {
-
-        }
 
         private void Reportes_Load(object sender, EventArgs e)
         {
             try
             {
                 var ubicacion = Utilidades.ObtenerUbicacion();
-                lblUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
+                lblMenuUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
             }
             catch
             {
-                lblUbicacion.Text = "Ubicación no disponible";
+                lblMenuUbicacion.Text = "Ubicación no disponible";
             }
         }
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-            lblFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
-            lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
+            lblMenuFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
+            lblMenuHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
 
-        private void lblUbicacion_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

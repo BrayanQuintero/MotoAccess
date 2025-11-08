@@ -22,18 +22,18 @@ namespace MotoAccess
             try
             {
                 var ubicacion = Utilidades.ObtenerUbicacion();
-                lblUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
+                lblMenuUbicacion.Text = $"Ubicación: {ubicacion.city}, {ubicacion.regionName}";
             }
             catch
             {
-                lblUbicacion.Text = "Ubicación no disponible";
+                lblMenuUbicacion.Text = "Ubicación no disponible";
             }
         }
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-            lblFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
-            lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
+            lblMenuFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
+            lblMenuHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
     }
 }
