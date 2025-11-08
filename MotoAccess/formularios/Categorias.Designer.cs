@@ -291,6 +291,9 @@
             this.lblMenuInicio.TabIndex = 73;
             this.lblMenuInicio.Text = "Inicio";
             this.lblMenuInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuInicio.Click += new System.EventHandler(this.lblMenuInicio_Click);
+            this.lblMenuInicio.MouseEnter += new System.EventHandler(this.lblMenuInicio_MouseEnter);
+            this.lblMenuInicio.MouseLeave += new System.EventHandler(this.lblMenuInicio_MouseLeave);
             // 
             // lblMenuVentas
             // 
@@ -304,6 +307,9 @@
             this.lblMenuVentas.TabIndex = 69;
             this.lblMenuVentas.Text = "Ventas";
             this.lblMenuVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuVentas.Click += new System.EventHandler(this.lblMenuVentas_Click);
+            this.lblMenuVentas.MouseEnter += new System.EventHandler(this.lblMenuVentas_MouseEnter);
+            this.lblMenuVentas.MouseLeave += new System.EventHandler(this.lblMenuVentas_MouseLeave);
             // 
             // lblMenuCotizaciones
             // 
@@ -317,6 +323,9 @@
             this.lblMenuCotizaciones.TabIndex = 72;
             this.lblMenuCotizaciones.Text = "Cotizaciones";
             this.lblMenuCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCotizaciones.Click += new System.EventHandler(this.lblMenuCotizaciones_Click);
+            this.lblMenuCotizaciones.MouseEnter += new System.EventHandler(this.lblMenuCotizaciones_MouseEnter);
+            this.lblMenuCotizaciones.MouseLeave += new System.EventHandler(this.lblMenuCotizaciones_MouseLeave);
             // 
             // lblMenuProductos
             // 
@@ -330,6 +339,9 @@
             this.lblMenuProductos.TabIndex = 70;
             this.lblMenuProductos.Text = "Productos";
             this.lblMenuProductos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuProductos.Click += new System.EventHandler(this.lblMenuProductos_Click);
+            this.lblMenuProductos.MouseEnter += new System.EventHandler(this.lblMenuProductos_MouseEnter);
+            this.lblMenuProductos.MouseLeave += new System.EventHandler(this.lblMenuProductos_MouseLeave);
             // 
             // lblMenuCategorias
             // 
@@ -355,6 +367,9 @@
             this.lblMenuUsuarios.TabIndex = 71;
             this.lblMenuUsuarios.Text = "Usuarios";
             this.lblMenuUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuUsuarios.Click += new System.EventHandler(this.lblMenuUsuarios_Click);
+            this.lblMenuUsuarios.MouseEnter += new System.EventHandler(this.lblMenuUsuarios_MouseEnter);
+            this.lblMenuUsuarios.MouseLeave += new System.EventHandler(this.lblMenuUsuarios_MouseLeave);
             // 
             // lblMenuReportes
             // 
@@ -367,6 +382,9 @@
             this.lblMenuReportes.TabIndex = 75;
             this.lblMenuReportes.Text = "Reportes";
             this.lblMenuReportes.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuReportes.Click += new System.EventHandler(this.lblMenuReportes_Click);
+            this.lblMenuReportes.MouseEnter += new System.EventHandler(this.lblMenuReportes_MouseEnter);
+            this.lblMenuReportes.MouseLeave += new System.EventHandler(this.lblMenuReportes_MouseLeave);
             // 
             // lblMenuFecha
             // 
@@ -458,6 +476,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmCategorias";
             this.Text = "MotoAccess";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.Categorias_Load);
             this.gbxBuscarCategoria.ResumeLayout(false);
             this.gbxBuscarCategoria.PerformLayout();

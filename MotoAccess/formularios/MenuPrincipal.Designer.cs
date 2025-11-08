@@ -70,7 +70,6 @@
             this.lblBienv.TabIndex = 8;
             this.lblBienv.Text = "BIENVENIDO";
             this.lblBienv.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lblBienv.Click += new System.EventHandler(this.lblBienv_Click);
             // 
             // btnUsuarios
             // 
@@ -170,6 +169,7 @@
             this.btnReportes.TabIndex = 22;
             this.btnReportes.Text = "Reportes";
             this.btnReportes.UseVisualStyleBackColor = false;
+            this.btnReportes.Click += new System.EventHandler(this.btnReportes_Click);
             // 
             // btnCategorias
             // 
@@ -188,6 +188,7 @@
             this.btnCategorias.TabIndex = 21;
             this.btnCategorias.Text = "Categorias";
             this.btnCategorias.UseVisualStyleBackColor = false;
+            this.btnCategorias.Click += new System.EventHandler(this.btnCotizaciones_Click);
             // 
             // btnCerrarSesion
             // 
@@ -237,7 +238,6 @@
             this.lblNombreUsuario.TabIndex = 4;
             this.lblNombreUsuario.Text = "Usuario";
             this.lblNombreUsuario.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblNombreUsuario.Click += new System.EventHandler(this.lblUsuario_Click);
             // 
             // pbxUsuario
             // 
@@ -307,7 +307,6 @@
             this.lblFecha.TabIndex = 4;
             this.lblFecha.Text = "Fecha:";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFecha.Click += new System.EventHandler(this.lblFecha_Click);
             // 
             // lblHora
             // 
@@ -336,7 +335,6 @@
             this.lblUbicacion.TabIndex = 8;
             this.lblUbicacion.Text = "Ubicacion:";
             this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblUbicacion.Click += new System.EventHandler(this.lblUbicacion_Click);
             // 
             // lblMenuLogo
             // 
@@ -397,6 +395,7 @@
             this.Name = "frmMenuPrincipal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MotoAccess";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MenuPrincipal_FormClosing);
             this.Load += new System.EventHandler(this.MenuPrincipal_Load);
             this.gbxMenuVertical.ResumeLayout(false);

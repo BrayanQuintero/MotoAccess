@@ -20,7 +20,7 @@ namespace MotoAccess
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmVentas());
+            Application.Run(new frmLogin());
             
         }
     }

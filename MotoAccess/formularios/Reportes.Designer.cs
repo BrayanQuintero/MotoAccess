@@ -1,6 +1,6 @@
 ﻿namespace MotoAccess
 {
-    partial class Reportes
+    partial class frmReportes
     {
         /// <summary>
         /// Required designer variable.
@@ -31,7 +31,7 @@
             this.components = new System.ComponentModel.Container();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Reportes));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmReportes));
             this.tblProductos = new System.Windows.Forms.DataGridView();
             this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -265,6 +265,9 @@
             this.lblMenuVentas.TabIndex = 69;
             this.lblMenuVentas.Text = "Ventas";
             this.lblMenuVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuVentas.Click += new System.EventHandler(this.lblMenuVentas_Click);
+            this.lblMenuVentas.MouseEnter += new System.EventHandler(this.lblMenuVentas_MouseEnter);
+            this.lblMenuVentas.MouseLeave += new System.EventHandler(this.lblMenuVentas_MouseLeave);
             // 
             // lblMenuLogo
             // 
@@ -306,6 +309,9 @@
             this.lblMenuInicio.TabIndex = 73;
             this.lblMenuInicio.Text = "Inicio";
             this.lblMenuInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuInicio.Click += new System.EventHandler(this.lblMenuInicio_Click);
+            this.lblMenuInicio.MouseEnter += new System.EventHandler(this.lblMenuInicio_MouseEnter);
+            this.lblMenuInicio.MouseLeave += new System.EventHandler(this.lblMenuInicio_MouseLeave);
             // 
             // lblMenuCotizaciones
             // 
@@ -319,6 +325,9 @@
             this.lblMenuCotizaciones.TabIndex = 72;
             this.lblMenuCotizaciones.Text = "Cotizaciones";
             this.lblMenuCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCotizaciones.Click += new System.EventHandler(this.lblMenuCotizaciones_Click);
+            this.lblMenuCotizaciones.MouseEnter += new System.EventHandler(this.lblMenuCotizaciones_MouseEnter);
+            this.lblMenuCotizaciones.MouseLeave += new System.EventHandler(this.lblMenuCotizaciones_MouseLeave);
             // 
             // lblMenuProductos
             // 
@@ -332,6 +341,9 @@
             this.lblMenuProductos.TabIndex = 70;
             this.lblMenuProductos.Text = "Productos";
             this.lblMenuProductos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuProductos.Click += new System.EventHandler(this.lblMenuProductos_Click);
+            this.lblMenuProductos.MouseEnter += new System.EventHandler(this.lblMenuProductos_MouseEnter);
+            this.lblMenuProductos.MouseLeave += new System.EventHandler(this.lblMenuProductos_MouseLeave);
             // 
             // lblMenuUbicacion
             // 
@@ -373,6 +385,9 @@
             this.lblMenuCategorias.TabIndex = 74;
             this.lblMenuCategorias.Text = "Categorías";
             this.lblMenuCategorias.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCategorias.Click += new System.EventHandler(this.lblMenuCategorias_Click);
+            this.lblMenuCategorias.MouseEnter += new System.EventHandler(this.lblMenuCategorias_MouseEnter);
+            this.lblMenuCategorias.MouseLeave += new System.EventHandler(this.lblMenuCategorias_MouseLeave);
             // 
             // lblMenuUsuarios
             // 
@@ -385,6 +400,9 @@
             this.lblMenuUsuarios.TabIndex = 71;
             this.lblMenuUsuarios.Text = "Usuarios";
             this.lblMenuUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuUsuarios.Click += new System.EventHandler(this.lblMenuUsuarios_Click);
+            this.lblMenuUsuarios.MouseEnter += new System.EventHandler(this.lblMenuUsuarios_MouseEnter);
+            this.lblMenuUsuarios.MouseLeave += new System.EventHandler(this.lblMenuUsuarios_MouseLeave);
             // 
             // lblMenuReportes
             // 
@@ -452,7 +470,7 @@
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
-            // Reportes
+            // frmReportes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -465,8 +483,10 @@
             this.Controls.Add(this.btnGenerar);
             this.Controls.Add(this.tblProductos);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Name = "Reportes";
+            this.Name = "frmReportes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Reportes";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.Reportes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).EndInit();
             this.gbxTipoReporte.ResumeLayout(false);
