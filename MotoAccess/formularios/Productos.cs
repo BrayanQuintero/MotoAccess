@@ -117,7 +117,7 @@ namespace InterfazProductos
 
         private void lblMenuInicio_Click(object sender, EventArgs e)
         {
-            frmMenuPrincipal menu = new frmMenuPrincipal();
+            frmMenuPrincipal menu = new frmMenuPrincipal(Sesion.usuarioActual);
             menu.Show();
             this.Close();
         }

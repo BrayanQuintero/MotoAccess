@@ -4,16 +4,37 @@ using Formulario1;
 using InterfazCotizacion;
 using InterfazProductos;
 using InterfazVenta;
+using MotoAccess.entidades;
 
 namespace MotoAccess
 {
     public partial class frmMenuPrincipal : Form
     {
-        public frmMenuPrincipal()
+        public frmMenuPrincipal(Usuarios usuarioActual)
         {
             InitializeComponent();
+            this.lblNombreUsuario.Text = Sesion.usuarioActual.nombre;
+            mostrarPorRoles();
         }
 
+        private void mostrarPorRoles() {
+            switch (Sesion.usuarioActual.rol) {
+                case "Gerente": 
+                    break;
+                case "Almacenista":
+                    this.btnReportes.Visible = false;
+                    this.btnVentas.Visible = false;
+                    this.btnCotizaciones.Visible = false;
+                    this.btnUsuarios.Visible = false;
+                    break;
+                case "Encargado de caja":
+                    this.btnProductos.Visible = false;
+                    this.btnCategorias.Visible = false;
+                    this.btnUsuarios.Visible = false;
+                    this.btnReportes.Visible = false;
+                    break;
+            }
+        }
         private void MenuPrincipal_Load(object sender, EventArgs e)
         {
             try

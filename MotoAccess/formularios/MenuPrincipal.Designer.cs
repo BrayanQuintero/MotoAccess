@@ -137,13 +137,13 @@
             this.gbxMenuVertical.Controls.Add(this.btnUsuarios);
             this.gbxMenuVertical.Controls.Add(this.btnCategorias);
             this.gbxMenuVertical.Controls.Add(this.btnCerrarSesion);
-            this.gbxMenuVertical.Controls.Add(this.lblFondo);
             this.gbxMenuVertical.Controls.Add(this.lblNombreUsuario);
             this.gbxMenuVertical.Controls.Add(this.pbxUsuario);
             this.gbxMenuVertical.Controls.Add(this.lblFondoUsuario);
             this.gbxMenuVertical.Controls.Add(this.btnCotizaciones);
             this.gbxMenuVertical.Controls.Add(this.btnVentas);
             this.gbxMenuVertical.Controls.Add(this.btnProductos);
+            this.gbxMenuVertical.Controls.Add(this.lblFondo);
             this.gbxMenuVertical.Location = new System.Drawing.Point(0, 57);
             this.gbxMenuVertical.Margin = new System.Windows.Forms.Padding(0);
             this.gbxMenuVertical.Name = "gbxMenuVertical";
@@ -219,9 +219,9 @@
             this.lblFondo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.lblFondo.Font = new System.Drawing.Font("Microsoft Tai Le", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFondo.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.lblFondo.Location = new System.Drawing.Point(-3, 378);
+            this.lblFondo.Location = new System.Drawing.Point(0, 0);
             this.lblFondo.Name = "lblFondo";
-            this.lblFondo.Size = new System.Drawing.Size(98, 259);
+            this.lblFondo.Size = new System.Drawing.Size(98, 538);
             this.lblFondo.TabIndex = 19;
             this.lblFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
