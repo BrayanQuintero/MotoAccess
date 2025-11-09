@@ -108,3 +108,12 @@ E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2Da
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.pdb
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
