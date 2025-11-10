@@ -8,34 +8,29 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using MotoAccess;
+using MotoAccess.clases;
+using MotoAccess.entidades;
 //using Logica;
 
 namespace Formulario1
 {
     public partial class frmLogin : Form
     {
-        //private Logica.Login login;
+        clsUsuarios usuariosManager;
         List<TextBox> listTextBox;
+        private TextBoxEvent textBoxEvent;
+        private Usuarios usuario;
         public frmLogin()
         {
             InitializeComponent();
+            usuariosManager = new clsUsuarios();
+            textBoxEvent = new TextBoxEvent();
             listTextBox = new List<TextBox>();
             listTextBox.Add(txtEmail);
             listTextBox.Add(txtContraseña);
             object[] imagenes = { pbxLogo };
-        //    login = new Logica.Login(listTextBox, imagenes);
             txtContraseña.Font = new Font("Microsoft Sans Serif", 16);
             txtEmail.Font = new Font("Microsoft Sans Serif", 16);
-
-        }
-
-        private void grbDatos_Enter(object sender, EventArgs e)
-        {
-
-        }
-
-        private void frmLogin_Load(object sender, EventArgs e)
-        {
 
         }
 
@@ -58,20 +53,6 @@ namespace Formulario1
 
         }
 
-        private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
-        {
-
-        }
-
-        /*
-        private void btnIniciar_Click(object sender, EventArgs e)
-        {
-            if (login.iniciarSesion()) {
-                login.entrar(listTextBox);
-            }
-        }
-        */
-
         private void txtEmail_TextChanged(object sender, EventArgs e)
         {
             if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals(string.Empty))
@@ -80,56 +61,17 @@ namespace Formulario1
                 lineaEmail.BackColor = Color.Black;
 
             }
- /*           else if (!login.libraries.textBoxEvent.comprobarFormatoEmail(txtEmail.Text) || txtEmail.Text.Equals("Correo no encontrado"))
-            {
-                txtEmail.ForeColor = Color.Red;
-                txtEmail.Font = new Font("Microsoft Sans Serif", 16);
-                lineaEmail.BackColor = Color.Red;
-            }*/
-            else { 
+            else 
+            { 
                 txtEmail.ForeColor = Color.DarkGreen;
                 txtEmail.Font = new Font("Microsoft Sans Serif", 16);
                 lineaEmail.BackColor = Color.DarkGreen;            
             }
         }
 
-        private void pbxUsuario_Click(object sender, EventArgs e)
-        {
-        }
-
-        private void txtContraseña_KeyPress(object sender, KeyPressEventArgs e)
-        {
-        //    login.libraries.textBoxEvent.textKeyPress(e);
-        }
-
-        private void gbxImg_Enter(object sender, EventArgs e)
-        {
-
-        }
-
         private void lblSalir_MouseClick(object sender, MouseEventArgs e)
         {
             this.Close();
-        }
-
-        /*
-        private void lblSalir_MouseEnter(object sender, EventArgs e)
-        {
-            this.Cursor = Cursors.Hand;
-            this.lblSalir.BackColor = Color.FromArgb(255, 49, 49);
-            this.lblSalir.ForeColor = Color.FromArgb(250, 249, 248);
-        }
-
-        private void lblSalir_MouseLeave(object sender, EventArgs e)
-        {
-            this.Cursor = Cursors.Default;
-            this.lblSalir.BackColor = Color.FromArgb(250, 249, 248);
-            this.lblSalir.ForeColor = Color.FromArgb(255, 49, 49);
-        }*/
-
-        private void lblBienvenida_Click(object sender, EventArgs e)
-        {
-
         }
 
         private void txtEmail_Leave(object sender, EventArgs e)
@@ -178,26 +120,51 @@ namespace Formulario1
 
         private void btnIniciar_Click(object sender, EventArgs e)
         {
-            frmMenuPrincipal menuPrincipal = new frmMenuPrincipal();
-            menuPrincipal.Show();
-            this.Hide();
-        }
-
-        /*
-        private void lblRegistrarse_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
-        {
-            Registrar registrar = new Registrar();
-            registrar.Show();
-            this.Hide();
+            if (iniciarSesion(txtEmail.Text, txtContraseña.Text)) {
+                Sesion.usuarioActual = usuario;
+                MessageBox.Show($"Bienvenido {usuario.nombre}", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                frmMenuPrincipal menuPrincipal = new frmMenuPrincipal(usuario);
+                menuPrincipal.Show();
+                this.Hide();
+            }
 
         }
-        */
 
-        /*
-        private void lblSalir_Click(object sender, EventArgs e)
+        private void frmLogin_FormClosing(object sender, FormClosingEventArgs e)
         {
             Application.Exit();
         }
-        */
+
+
+
+        private bool iniciarSesion(String email, String contraseña) {
+            usuario = usuariosManager.buscarUsuarioPorEmail(email);
+
+            if (usuario == null) {
+                MessageBox.Show("Email incorrecto","Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+
+            if (contraseña.Equals(usuario.contraseña)) {
+                return true;
+            }
+            MessageBox.Show("Contraseña incorrecta", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            return false;
+        }
+
+        
+
+        private bool emailValido() {
+            if (textBoxEvent.comprobarFormatoEmail(txtEmail.Text) || txtEmail.Text.Equals("Correo no encontrado"))
+            {
+                txtEmail.ForeColor = Color.Red;
+                txtEmail.Font = new Font("Microsoft Sans Serif", 16);
+                lineaEmail.BackColor = Color.Red;
+            }
+            return true;
+        }
+
+
+
     }
 }

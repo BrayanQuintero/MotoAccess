@@ -58,3 +58,4 @@ TestResults/
 
 # Archivos de configuración secretos (si los tienes)
 secrets.json
+/MotoAccess/obj/Debug/DesignTimeResolveAssemblyReferences.cache

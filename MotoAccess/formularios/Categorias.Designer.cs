@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmCategorias));
@@ -42,6 +43,9 @@
             this.lblNombreCategoria = new System.Windows.Forms.Label();
             this.txtNombreCategoria = new System.Windows.Forms.TextBox();
             this.tblCategorias = new System.Windows.Forms.DataGridView();
+            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.fechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblMenuInicio = new System.Windows.Forms.Label();
             this.lblMenuVentas = new System.Windows.Forms.Label();
@@ -55,9 +59,7 @@
             this.lblMenuHora = new System.Windows.Forms.Label();
             this.lblMenuLogo = new System.Windows.Forms.Label();
             this.lblMenuFondo = new System.Windows.Forms.Label();
-            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.fechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gbxBuscarCategoria.SuspendLayout();
             this.gbxInformacionProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tblCategorias)).BeginInit();
@@ -229,6 +231,28 @@
             this.tblCategorias.Size = new System.Drawing.Size(575, 252);
             this.tblCategorias.TabIndex = 73;
             // 
+            // idProducto
+            // 
+            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.idProducto.HeaderText = "IDCategoria";
+            this.idProducto.Name = "idProducto";
+            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // nombreProducto
+            // 
+            this.nombreProducto.HeaderText = "Nombre";
+            this.nombreProducto.Name = "nombreProducto";
+            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
+            // fechaRegistro
+            // 
+            this.fechaRegistro.HeaderText = "FechaRegistro";
+            this.fechaRegistro.Name = "fechaRegistro";
+            this.fechaRegistro.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.fechaRegistro.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            // 
             // gbxMenu
             // 
             this.gbxMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
@@ -267,6 +291,9 @@
             this.lblMenuInicio.TabIndex = 73;
             this.lblMenuInicio.Text = "Inicio";
             this.lblMenuInicio.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuInicio.Click += new System.EventHandler(this.lblMenuInicio_Click);
+            this.lblMenuInicio.MouseEnter += new System.EventHandler(this.lblMenuInicio_MouseEnter);
+            this.lblMenuInicio.MouseLeave += new System.EventHandler(this.lblMenuInicio_MouseLeave);
             // 
             // lblMenuVentas
             // 
@@ -280,6 +307,9 @@
             this.lblMenuVentas.TabIndex = 69;
             this.lblMenuVentas.Text = "Ventas";
             this.lblMenuVentas.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuVentas.Click += new System.EventHandler(this.lblMenuVentas_Click);
+            this.lblMenuVentas.MouseEnter += new System.EventHandler(this.lblMenuVentas_MouseEnter);
+            this.lblMenuVentas.MouseLeave += new System.EventHandler(this.lblMenuVentas_MouseLeave);
             // 
             // lblMenuCotizaciones
             // 
@@ -293,6 +323,9 @@
             this.lblMenuCotizaciones.TabIndex = 72;
             this.lblMenuCotizaciones.Text = "Cotizaciones";
             this.lblMenuCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCotizaciones.Click += new System.EventHandler(this.lblMenuCotizaciones_Click);
+            this.lblMenuCotizaciones.MouseEnter += new System.EventHandler(this.lblMenuCotizaciones_MouseEnter);
+            this.lblMenuCotizaciones.MouseLeave += new System.EventHandler(this.lblMenuCotizaciones_MouseLeave);
             // 
             // lblMenuProductos
             // 
@@ -306,6 +339,9 @@
             this.lblMenuProductos.TabIndex = 70;
             this.lblMenuProductos.Text = "Productos";
             this.lblMenuProductos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuProductos.Click += new System.EventHandler(this.lblMenuProductos_Click);
+            this.lblMenuProductos.MouseEnter += new System.EventHandler(this.lblMenuProductos_MouseEnter);
+            this.lblMenuProductos.MouseLeave += new System.EventHandler(this.lblMenuProductos_MouseLeave);
             // 
             // lblMenuCategorias
             // 
@@ -331,6 +367,9 @@
             this.lblMenuUsuarios.TabIndex = 71;
             this.lblMenuUsuarios.Text = "Usuarios";
             this.lblMenuUsuarios.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuUsuarios.Click += new System.EventHandler(this.lblMenuUsuarios_Click);
+            this.lblMenuUsuarios.MouseEnter += new System.EventHandler(this.lblMenuUsuarios_MouseEnter);
+            this.lblMenuUsuarios.MouseLeave += new System.EventHandler(this.lblMenuUsuarios_MouseLeave);
             // 
             // lblMenuReportes
             // 
@@ -343,6 +382,9 @@
             this.lblMenuReportes.TabIndex = 75;
             this.lblMenuReportes.Text = "Reportes";
             this.lblMenuReportes.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuReportes.Click += new System.EventHandler(this.lblMenuReportes_Click);
+            this.lblMenuReportes.MouseEnter += new System.EventHandler(this.lblMenuReportes_MouseEnter);
+            this.lblMenuReportes.MouseLeave += new System.EventHandler(this.lblMenuReportes_MouseLeave);
             // 
             // lblMenuFecha
             // 
@@ -355,7 +397,7 @@
             this.lblMenuFecha.Name = "lblMenuFecha";
             this.lblMenuFecha.Size = new System.Drawing.Size(146, 21);
             this.lblMenuFecha.TabIndex = 4;
-            this.lblMenuFecha.Text = "Fecha: 01/10/2025";
+            this.lblMenuFecha.Text = "Fecha: ";
             this.lblMenuFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblMenuUbicacion
@@ -369,7 +411,7 @@
             this.lblMenuUbicacion.Name = "lblMenuUbicacion";
             this.lblMenuUbicacion.Size = new System.Drawing.Size(277, 36);
             this.lblMenuUbicacion.TabIndex = 8;
-            this.lblMenuUbicacion.Text = "Ubicacion: Navojoa, Sonora";
+            this.lblMenuUbicacion.Text = "Ubicacion:";
             this.lblMenuUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblMenuHora
@@ -383,7 +425,7 @@
             this.lblMenuHora.Name = "lblMenuHora";
             this.lblMenuHora.Size = new System.Drawing.Size(99, 21);
             this.lblMenuHora.TabIndex = 9;
-            this.lblMenuHora.Text = "Hora: 05:56";
+            this.lblMenuHora.Text = "Hora:";
             this.lblMenuHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblMenuLogo
@@ -413,27 +455,11 @@
             this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblMenuFondo.UseCompatibleTextRendering = true;
             // 
-            // idProducto
+            // timer1
             // 
-            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.idProducto.HeaderText = "IDCategoria";
-            this.idProducto.Name = "idProducto";
-            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // nombreProducto
-            // 
-            this.nombreProducto.HeaderText = "Nombre";
-            this.nombreProducto.Name = "nombreProducto";
-            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
-            // 
-            // fechaRegistro
-            // 
-            this.fechaRegistro.HeaderText = "FechaRegistro";
-            this.fechaRegistro.Name = "fechaRegistro";
-            this.fechaRegistro.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.fechaRegistro.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.timer1.Enabled = true;
+            this.timer1.Interval = 1000;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // frmCategorias
             // 
@@ -450,6 +476,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmCategorias";
             this.Text = "MotoAccess";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.Categorias_Load);
             this.gbxBuscarCategoria.ResumeLayout(false);
             this.gbxBuscarCategoria.PerformLayout();
@@ -489,5 +516,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn idProducto;
         private System.Windows.Forms.DataGridViewTextBoxColumn nombreProducto;
         private System.Windows.Forms.DataGridViewTextBoxColumn fechaRegistro;
+        private System.Windows.Forms.Timer timer1;
     }
 }
