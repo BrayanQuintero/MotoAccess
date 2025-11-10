@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 using Formulario1;
 using InterfazCotizacion;
@@ -10,7 +11,7 @@ namespace MotoAccess
 {
     public partial class frmMenuPrincipal : Form
     {
-        public frmMenuPrincipal(Usuarios usuarioActual)
+        public frmMenuPrincipal()
         {
             InitializeComponent();
             this.lblNombreUsuario.Text = Sesion.usuarioActual.nombre;
@@ -26,6 +27,8 @@ namespace MotoAccess
                     this.btnVentas.Visible = false;
                     this.btnCotizaciones.Visible = false;
                     this.btnUsuarios.Visible = false;
+                    this.btnProductos.Location = new Point(0, 99);
+                    this.btnCategorias.Location = new Point(0, 163);
                     break;
                 case "Encargado de caja":
                     this.btnProductos.Visible = false;
@@ -35,6 +38,7 @@ namespace MotoAccess
                     break;
             }
         }
+
         private void MenuPrincipal_Load(object sender, EventArgs e)
         {
             try

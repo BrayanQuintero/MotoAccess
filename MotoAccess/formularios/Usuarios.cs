@@ -36,6 +36,8 @@ namespace MotoAccess
             IntPtr hMenu = GetSystemMenu(this.Handle, false);
             RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);  // Esto desactiva la X
 
+            mostrarPorRoles();
+
             // Inicializar listas
             listTextBox = new List<TextBox> { txtNombre, txtEmail, txtContraseña };
             listLabel = new List<Label> { lblNombre, lblEmail, lblContraseña, lblPermisos, lblTotalUsuarios };
@@ -56,6 +58,29 @@ namespace MotoAccess
                 if (rbtnEncargadoCaja.Checked) usuariosManager.RolSeleccionado("Encargado de caja"); };
 
             textBoxEvent = new TextBoxEvent();
+        }
+
+        private void mostrarPorRoles()
+        {
+            switch (Sesion.usuarioActual.rol)
+            {
+                case "Gerente":
+                    break;
+                case "Almacenista":
+                    this.lblMenuReportes.Visible = false;
+                    this.lblMenuVentas.Visible = false;
+                    this.lblMenuCotizaciones.Visible = false;
+                    this.lblMenuUsuarios.Visible = false;
+                    this.lblMenuProductos.Location = new Point(96, 8);
+                    this.lblMenuCategorias.Location = new Point(207, 9);
+                    break;
+                case "Encargado de caja":
+                    this.lblMenuProductos.Visible = false;
+                    this.lblMenuCategorias.Visible = false;
+                    this.lblMenuUsuarios.Visible = false;
+                    this.lblMenuReportes.Visible = false;
+                    break;
+            }
         }
 
         private bool EsNombreValido(string nombre)
@@ -157,7 +182,7 @@ namespace MotoAccess
 
         private void lblMenuInicio_Click(object sender, EventArgs e)
         {
-            frmMenuPrincipal menu = new frmMenuPrincipal(Sesion.usuarioActual);
+            frmMenuPrincipal menu = new frmMenuPrincipal();
             menu.Show();
             this.Close();
         }

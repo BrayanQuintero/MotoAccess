@@ -27,7 +27,32 @@ namespace InterfazProductos
             // Desactivar la X (cerrar)
             IntPtr hMenu = GetSystemMenu(this.Handle, false);
             RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);  // Esto desactiva la X
+            mostrarPorRoles();
         }
+
+        private void mostrarPorRoles()
+        {
+            switch (Sesion.usuarioActual.rol)
+            {
+                case "Gerente":
+                    break;
+                case "Almacenista":
+                    this.lblMenuReportes.Visible = false;
+                    this.lblMenuVentas.Visible = false;
+                    this.lblMenuCotizaciones.Visible = false;
+                    this.lblMenuUsuarios.Visible = false;
+                    this.lblMenuProductos.Location = new Point(96, 8);
+                    this.lblMenuCategorias.Location = new Point(207, 9);
+                    break;
+                case "Encargado de caja":
+                    this.lblMenuProductos.Visible = false;
+                    this.lblMenuCategorias.Visible = false;
+                    this.lblMenuUsuarios.Visible = false;
+                    this.lblMenuReportes.Visible = false;
+                    break;
+            }
+        }
+
         private void mouseEnterMenu(Label label)
         {
             label.BackColor = Color.FromArgb(64, 64, 64);
@@ -117,7 +142,7 @@ namespace InterfazProductos
 
         private void lblMenuInicio_Click(object sender, EventArgs e)
         {
-            frmMenuPrincipal menu = new frmMenuPrincipal(Sesion.usuarioActual);
+            frmMenuPrincipal menu = new frmMenuPrincipal();
             menu.Show();
             this.Close();
         }

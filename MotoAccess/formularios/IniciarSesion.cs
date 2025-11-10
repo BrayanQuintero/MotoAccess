@@ -123,7 +123,7 @@ namespace Formulario1
             if (iniciarSesion(txtEmail.Text, txtContraseña.Text)) {
                 Sesion.usuarioActual = usuario;
                 MessageBox.Show($"Bienvenido {usuario.nombre}", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                frmMenuPrincipal menuPrincipal = new frmMenuPrincipal(usuario);
+                frmMenuPrincipal menuPrincipal = new frmMenuPrincipal();
                 menuPrincipal.Show();
                 this.Hide();
             }
