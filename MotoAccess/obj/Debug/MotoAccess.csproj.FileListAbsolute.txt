@@ -117,3 +117,12 @@ C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.xml
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.pdb
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml

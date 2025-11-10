@@ -72,7 +72,6 @@
             this.txtContraseña.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txtContraseña.TextChanged += new System.EventHandler(this.txtContraseña_TextChanged);
             this.txtContraseña.Enter += new System.EventHandler(this.txtContraseña_Enter);
-            this.txtContraseña.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtContraseña_KeyPress);
             this.txtContraseña.Leave += new System.EventHandler(this.txtContraseña_Leave);
             // 
             // btnIniciar
@@ -106,7 +105,6 @@
             this.gbxInfo.Size = new System.Drawing.Size(386, 476);
             this.gbxInfo.TabIndex = 7;
             this.gbxInfo.TabStop = false;
-            this.gbxInfo.Enter += new System.EventHandler(this.gbxImg_Enter);
             // 
             // lineaContra
             // 
@@ -133,7 +131,6 @@
             this.lblBienvenida.Size = new System.Drawing.Size(351, 37);
             this.lblBienvenida.TabIndex = 1;
             this.lblBienvenida.Text = "¡Bienvenido de nuevo!";
-            this.lblBienvenida.Click += new System.EventHandler(this.lblBienvenida_Click);
             // 
             // pbxLogo
             // 
@@ -147,7 +144,6 @@
             this.pbxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbxLogo.TabIndex = 0;
             this.pbxLogo.TabStop = false;
-            this.pbxLogo.Click += new System.EventHandler(this.pbxUsuario_Click);
             // 
             // frmLogin
             // 
@@ -166,7 +162,6 @@
             this.Text = "Login";
             this.Activated += new System.EventHandler(this.frmLogin_Activated);
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frmLogin_FormClosing);
-            this.Load += new System.EventHandler(this.frmLogin_Load);
             this.gbxInfo.ResumeLayout(false);
             this.gbxInfo.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).EndInit();

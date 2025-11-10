@@ -1,9 +1,11 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 using Formulario1;
 using InterfazCotizacion;
 using InterfazProductos;
 using InterfazVenta;
+using MotoAccess.entidades;
 
 namespace MotoAccess
 {
@@ -12,6 +14,29 @@ namespace MotoAccess
         public frmMenuPrincipal()
         {
             InitializeComponent();
+            this.lblNombreUsuario.Text = Sesion.usuarioActual.nombre;
+            mostrarPorRoles();
+        }
+
+        private void mostrarPorRoles() {
+            switch (Sesion.usuarioActual.rol) {
+                case "Gerente": 
+                    break;
+                case "Almacenista":
+                    this.btnReportes.Visible = false;
+                    this.btnVentas.Visible = false;
+                    this.btnCotizaciones.Visible = false;
+                    this.btnUsuarios.Visible = false;
+                    this.btnProductos.Location = new Point(0, 99);
+                    this.btnCategorias.Location = new Point(0, 163);
+                    break;
+                case "Encargado de caja":
+                    this.btnProductos.Visible = false;
+                    this.btnCategorias.Visible = false;
+                    this.btnUsuarios.Visible = false;
+                    this.btnReportes.Visible = false;
+                    break;
+            }
         }
 
         private void MenuPrincipal_Load(object sender, EventArgs e)

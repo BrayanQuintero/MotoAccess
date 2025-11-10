@@ -58,6 +58,13 @@
             this.txtBuscarE = new System.Windows.Forms.Label();
             this.txtBuscarUsuario = new System.Windows.Forms.TextBox();
             this.tblUsuarios = new System.Windows.Forms.DataGridView();
+            this.IDUsuario = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Email = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Contraseña = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Rol = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Permisos = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.btnLimpiar = new System.Windows.Forms.Button();
             this.btnRegistrar = new System.Windows.Forms.Button();
@@ -75,13 +82,6 @@
             this.lblMenuFondo = new System.Windows.Forms.Label();
             this.lblMenuFecha = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
-            this.IDUsuario = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Email = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Contraseña = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Rol = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Permisos = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.FechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.gbxInfo.SuspendLayout();
             this.gbxRoles.SuspendLayout();
             this.grBPermisos.SuspendLayout();
@@ -443,6 +443,48 @@
             this.tblUsuarios.Size = new System.Drawing.Size(750, 132);
             this.tblUsuarios.TabIndex = 26;
             // 
+            // IDUsuario
+            // 
+            this.IDUsuario.DataPropertyName = "IDUsuario";
+            this.IDUsuario.HeaderText = "IDUsuario";
+            this.IDUsuario.Name = "IDUsuario";
+            // 
+            // Nombre
+            // 
+            this.Nombre.DataPropertyName = "Nombre";
+            this.Nombre.HeaderText = "Nombre";
+            this.Nombre.Name = "Nombre";
+            // 
+            // Email
+            // 
+            this.Email.DataPropertyName = "Email";
+            this.Email.HeaderText = "Email";
+            this.Email.Name = "Email";
+            // 
+            // Contraseña
+            // 
+            this.Contraseña.DataPropertyName = "Contraseña";
+            this.Contraseña.HeaderText = "Contraseña";
+            this.Contraseña.Name = "Contraseña";
+            // 
+            // Rol
+            // 
+            this.Rol.DataPropertyName = "Rol";
+            this.Rol.HeaderText = "Rol";
+            this.Rol.Name = "Rol";
+            // 
+            // Permisos
+            // 
+            this.Permisos.DataPropertyName = "Permisos";
+            this.Permisos.HeaderText = "Permisos";
+            this.Permisos.Name = "Permisos";
+            // 
+            // FechaRegistro
+            // 
+            this.FechaRegistro.DataPropertyName = "FechaRegistro";
+            this.FechaRegistro.HeaderText = "FechaRegistro";
+            this.FechaRegistro.Name = "FechaRegistro";
+            // 
             // btnEliminar
             // 
             this.btnEliminar.BackColor = System.Drawing.Color.Red;
@@ -512,8 +554,8 @@
             this.gbxMenu.Controls.Add(this.lblMenuHora);
             this.gbxMenu.Controls.Add(this.lblMenuUbicacion);
             this.gbxMenu.Controls.Add(this.lblMenuLogo);
-            this.gbxMenu.Controls.Add(this.lblMenuFondo);
             this.gbxMenu.Controls.Add(this.lblMenuFecha);
+            this.gbxMenu.Controls.Add(this.lblMenuFondo);
             this.gbxMenu.Location = new System.Drawing.Point(-1, -8);
             this.gbxMenu.Margin = new System.Windows.Forms.Padding(0);
             this.gbxMenu.Name = "gbxMenu";
@@ -680,10 +722,10 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFondo.Location = new System.Drawing.Point(673, 39);
+            this.lblMenuFondo.Location = new System.Drawing.Point(0, 0);
             this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuFondo.Name = "lblMenuFondo";
-            this.lblMenuFondo.Size = new System.Drawing.Size(410, 57);
+            this.lblMenuFondo.Size = new System.Drawing.Size(1270, 63);
             this.lblMenuFondo.TabIndex = 5;
             this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblMenuFondo.UseCompatibleTextRendering = true;
@@ -707,48 +749,6 @@
             this.timer1.Enabled = true;
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
-            // 
-            // IDUsuario
-            // 
-            this.IDUsuario.DataPropertyName = "IDUsuario";
-            this.IDUsuario.HeaderText = "IDUsuario";
-            this.IDUsuario.Name = "IDUsuario";
-            // 
-            // Nombre
-            // 
-            this.Nombre.DataPropertyName = "Nombre";
-            this.Nombre.HeaderText = "Nombre";
-            this.Nombre.Name = "Nombre";
-            // 
-            // Email
-            // 
-            this.Email.DataPropertyName = "Email";
-            this.Email.HeaderText = "Email";
-            this.Email.Name = "Email";
-            // 
-            // Contraseña
-            // 
-            this.Contraseña.DataPropertyName = "Contraseña";
-            this.Contraseña.HeaderText = "Contraseña";
-            this.Contraseña.Name = "Contraseña";
-            // 
-            // Rol
-            // 
-            this.Rol.DataPropertyName = "Rol";
-            this.Rol.HeaderText = "Rol";
-            this.Rol.Name = "Rol";
-            // 
-            // Permisos
-            // 
-            this.Permisos.DataPropertyName = "Permisos";
-            this.Permisos.HeaderText = "Permisos";
-            this.Permisos.Name = "Permisos";
-            // 
-            // FechaRegistro
-            // 
-            this.FechaRegistro.DataPropertyName = "FechaRegistro";
-            this.FechaRegistro.HeaderText = "FechaRegistro";
-            this.FechaRegistro.Name = "FechaRegistro";
             // 
             // frmUsuarios
             // 

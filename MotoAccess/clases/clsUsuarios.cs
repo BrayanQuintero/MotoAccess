@@ -22,6 +22,7 @@ namespace MotoAccess.clases
         private string accion = "insert";
         private int idUsuarioActual = 0;
 
+        public clsUsuarios() { }
         public clsUsuarios(List<TextBox> listTextBox, List<Label> listLabel,
                            DataGridView dataGridView, List<RadioButton> listRadio,
                            List<CheckBox> listCheckBox, TextBox txtBuscarId, Button btnRegistrar)
@@ -404,6 +405,13 @@ namespace MotoAccess.clases
                         if (check.Text == "Ventas" || check.Text == "Cotizaciones")
                             check.Checked = true;
                     break;
+            }
+        }
+
+        public Usuarios buscarUsuarioPorEmail(String email) {
+            using (var db = new Conexion()) {
+                Usuarios usuario = db._Usuario.FirstOrDefault(u => u.email.Equals(email));
+                return usuario;
             }
         }
 

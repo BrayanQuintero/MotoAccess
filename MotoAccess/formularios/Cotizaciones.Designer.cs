@@ -799,10 +799,10 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFondo.Location = new System.Drawing.Point(758, 9);
+            this.lblMenuFondo.Location = new System.Drawing.Point(0, 9);
             this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuFondo.Name = "lblMenuFondo";
-            this.lblMenuFondo.Size = new System.Drawing.Size(12, 57);
+            this.lblMenuFondo.Size = new System.Drawing.Size(1267, 57);
             this.lblMenuFondo.TabIndex = 5;
             this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblMenuFondo.UseCompatibleTextRendering = true;
