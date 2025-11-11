@@ -22,14 +22,7 @@ namespace MotoAccess
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Usuarios usuarioTemp = new Usuarios();
-            usuarioTemp.nombre = "Gerente";
-            usuarioTemp.email = "gerente@gmail.com";
-            usuarioTemp.contraseña = "1234";
-            usuarioTemp.rol = "Gerente";
-            Sesion.usuarioActual = usuarioTemp;
-
-            Application.Run(new frmUsuarios());
+            Application.Run(new frmLogin());
             
         }
     }

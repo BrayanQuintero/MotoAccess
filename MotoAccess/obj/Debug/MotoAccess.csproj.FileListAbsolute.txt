@@ -86,11 +86,43 @@ E:\escritorio\MotoAccess2\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2D
 E:\escritorio\MotoAccess2\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess2\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
 E:\escritorio\MotoAccess2\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.pdb
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.dll
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.pdb
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
+C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2Date
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe.config
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\MotoAccess.pdb
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.pdb
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.AssemblyReference.cache
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmCategorias.resources
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.frmCotizaciones.resources
@@ -106,36 +138,3 @@ E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.CoreC
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2Date
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 E:\escritorio\MotoAccess\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.dll
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.pdb
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\linq2db.xml
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
-C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.dll
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.pdb
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\linq2db.xml
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
-E:\escritorio\MotoAccess\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
->>>>>>> 850af658766227d7f022b140e374def10e9e64ab
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.dll
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.dll
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.dll
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.pdb
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\linq2db.xml
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\Newtonsoft.Json.xml
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\bin\Debug\System.Threading.Tasks.Extensions.xml
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmReportes.resources
-C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2Date

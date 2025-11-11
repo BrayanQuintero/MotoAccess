@@ -31,6 +31,7 @@ namespace MotoAccess.clases
             dataGridView.AutoGenerateColumns = false;
             Buscar(""); // Cargar datos al iniciar
         }
+        public clsCategorias() { }
 
         public void Accion(string tipo)
         {
@@ -217,6 +218,16 @@ namespace MotoAccess.clases
             txtBuscarId.Clear();
             btnRegistrar.Text = "Registrar";
             btnRegistrar.BackColor = Color.DarkGreen;
+        }
+
+        public List<Categorias> buscar()
+        {
+            List<Categorias> categorias = new List<Categorias>();
+            using (var db = new Conexion())
+            {
+                categorias = db._Categoria.ToList();
+            }
+            return categorias;
         }
     }
 }
