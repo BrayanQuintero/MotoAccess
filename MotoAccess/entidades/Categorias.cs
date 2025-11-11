@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace MotoAccess.entidades
 {
-    public class Categoria
+    public class Categorias
     {
         [PrimaryKey, Identity]
         public int IDCategoria { set; get; }

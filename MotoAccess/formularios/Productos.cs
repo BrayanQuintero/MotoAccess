@@ -203,5 +203,10 @@ namespace InterfazProductos
             lblMenuFecha.Text = $"Fecha: {Utilidades.ObtenerFechaActual()}";
             lblMenuHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
+
+        private void cmbCategoria_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

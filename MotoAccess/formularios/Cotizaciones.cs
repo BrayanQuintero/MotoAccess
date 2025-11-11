@@ -199,5 +199,10 @@ namespace InterfazCotizacion
                 lblMenuUbicacion.Text = "Ubicación no disponible";
             }
         }
+
+        private void btnBuscarCotizacion_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

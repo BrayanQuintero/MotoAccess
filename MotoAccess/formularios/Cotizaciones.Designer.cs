@@ -145,6 +145,7 @@
             this.btnBuscarCotizacion.TabIndex = 37;
             this.btnBuscarCotizacion.Text = "Buscar";
             this.btnBuscarCotizacion.UseVisualStyleBackColor = false;
+            this.btnBuscarCotizacion.Click += new System.EventHandler(this.btnBuscarCotizacion_Click);
             // 
             // txtBuscarCotizacion
             // 

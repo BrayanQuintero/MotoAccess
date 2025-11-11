@@ -14,7 +14,7 @@ namespace MotoAccess
 {
 	public partial class frmCategorias : Form
 	{
-		private clsCategoria categoria;
+		private clsCategorias categoria;
 		private List<TextBox> listTextBox;
 		private List<Label> ListLabel;
 		private TextBoxEvent textBoxEvent;
@@ -42,7 +42,7 @@ namespace MotoAccess
 			ListLabel = new List<Label> { lblNombreCategoria };
 
 			//Iniciar categoria
-			categoria = new clsCategoria(listTextBox, ListLabel, tblCategorias, txtBuscarCategoria
+			categoria = new clsCategorias(listTextBox, ListLabel, tblCategorias, txtBuscarCategoria
 				, btnGuardar);
 
 
@@ -231,22 +231,44 @@ namespace MotoAccess
 
 		private void btnGuardar_Click(object sender, EventArgs e)
 		{
-			//Validar nombre antes de registar o modificar
-			if (!EsNombreValido(txtNombreCategoria.Text))
-			{
-				return;
-			}
+            if (string.IsNullOrWhiteSpace(txtNombreCategoria.Text))
+            {
+                MessageBox.Show("Debe ingresar un nombre de categoría.", "Advertencia",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
 
-			if (btnGuardar.Text == "Registrar")
-			{
-				categoria.Accion("registrar");
-			}
-			else
-			{
-				categoria.Accion("modificar");
-			}
+            if (btnGuardar.Text == "Registrar")
+                categoria.Accion("registrar");
+            else
+                categoria.Accion("modificar");
 
 
-		}
-	}
+        }
+
+        private void btnEliminar_Click(object sender, EventArgs e)
+        {
+            categoria.Accion("eliminar");
+        }
+
+        private void btnBuscar_Click(object sender, EventArgs e)
+        {
+            categoria.Accion("buscar");
+        }
+
+        private void btnCancelar_Click(object sender, EventArgs e)
+        {
+            categoria.Accion("limpiar");
+        }
+
+        private void txtNombreCategoria_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblMenuCategorias_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
 }

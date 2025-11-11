@@ -70,9 +70,9 @@ namespace MotoAccess
 
         private void btnCotizaciones_Click(object sender, EventArgs e)
         {
-            frmCotizaciones cotizaciones = new frmCotizaciones();
-            cotizaciones.Owner = this;
-            cotizaciones.Show();
+            frmCategorias categorias = new frmCategorias();
+            categorias.Owner = this;
+            categorias.Show();
             this.Hide();
         }
 
