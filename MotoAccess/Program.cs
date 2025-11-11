@@ -8,6 +8,7 @@ using Formulario1;
 using InterfazCotizacion;
 using InterfazProductos;
 using InterfazVenta;
+using MotoAccess.entidades;
 
 namespace MotoAccess
 {
@@ -21,7 +22,14 @@ namespace MotoAccess
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmLogin());
+            Usuarios usuarioTemp = new Usuarios();
+            usuarioTemp.nombre = "Gerente";
+            usuarioTemp.email = "gerente@gmail.com";
+            usuarioTemp.contraseña = "1234";
+            usuarioTemp.rol = "Gerente";
+            Sesion.usuarioActual = usuarioTemp;
+
+            Application.Run(new frmUsuarios());
             
         }
     }

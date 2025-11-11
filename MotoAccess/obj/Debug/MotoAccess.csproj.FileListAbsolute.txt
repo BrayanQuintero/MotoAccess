@@ -41,14 +41,12 @@ E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.frmVentas.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmMenuPrincipal.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.frmProductos.resources
 E:\escritorio\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmUsuarios.resources
-<<<<<<< HEAD
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmCategorias.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazCotizacion.frmCotizaciones.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazVenta.frmVentas.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmMenuPrincipal.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\InterfazProductos.frmProductos.resources
 C:\Users\Deyve\Documents\UES 5TO SEMESTRE\Ingenieria en software\MotoAccess\MotoAccess\obj\Debug\MotoAccess.frmUsuarios.resources
-=======
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\MotoAccess.exe.config
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\MotoAccess.exe
 C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\MotoAccess.pdb
