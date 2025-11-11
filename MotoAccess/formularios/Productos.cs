@@ -29,6 +29,7 @@ namespace InterfazProductos
         private clsCategorias categoriasManager;
         private UploadImage uploadImage;
         private int idBtnBuscar = -1024;
+        private TextBoxEvent textBoxEvent;
 
         public frmProductos()
         {
@@ -43,6 +44,7 @@ namespace InterfazProductos
             cargarCategorias();
             llenarTabla();
 
+            textBoxEvent = new TextBoxEvent();
         }
 
         private void mostrarPorRoles()
@@ -412,6 +414,41 @@ namespace InterfazProductos
             }
             limpiar();
             llenarTabla();
+        }
+
+        private void txtStock_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtStock_KeyPress(object sender, KeyPressEventArgs e)
+        {
+           textBoxEvent.numberKeyPress(e);
+        }
+
+        private void txtPrecio_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtPrecio_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            textBoxEvent.numberKeyPress(e);
+        }
+
+        private void txtBuscar_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            textBoxEvent.numberKeyPress(e);
+        }
+
+        private void txtIDProducto_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            textBoxEvent.numberKeyPress(e);
+        }
+
+        private void txtBuscar_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

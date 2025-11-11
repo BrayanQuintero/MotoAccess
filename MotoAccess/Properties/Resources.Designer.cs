@@ -113,6 +113,16 @@ namespace MotoAccess.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap llanta {
+            get {
+                object obj = ResourceManager.GetObject("llanta", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap logo_horizontal_transparente {
             get {
                 object obj = ResourceManager.GetObject("logo-horizontal-transparente", resourceCulture);

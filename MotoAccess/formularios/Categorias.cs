@@ -45,8 +45,8 @@ namespace MotoAccess
 			categoria = new clsCategorias(listTextBox, ListLabel, tblCategorias, txtBuscarCategoria
 				, btnGuardar);
 
-
-		}
+            textBoxEvent = new TextBoxEvent();
+        }
 
 		private void mostrarPorRoles()
 		{
@@ -269,6 +269,21 @@ namespace MotoAccess
         private void lblMenuCategorias_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void txtBuscarCategoria_KeyPress(object sender, KeyPressEventArgs e)
+        {
+			textBoxEvent.numberKeyPress(e);
+        }
+
+        private void txtBuscarCategoria_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtNombreCategoria_KeyPress(object sender, KeyPressEventArgs e)
+        {
+			textBoxEvent.textKeyPress(e);
         }
     }
 }

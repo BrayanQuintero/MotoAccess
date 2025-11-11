@@ -67,6 +67,25 @@ namespace MotoAccess
 
         }
 
+
+        public void numberKeyPress(KeyPressEventArgs e)
+        {
+            //Condicion que solo nos permite ingresar datos de tipo numericos
+            if (char.IsDigit(e.KeyChar)) { e.Handled = false; }
+            //Condicion que no permite saltos de linea al teclear ENTER
+            else if (e.KeyChar == Convert.ToChar(Keys.Enter)) { e.Handled = true; }
+            //Condicion que no permiute ingresar datos de tipo texto
+            else if (char.IsLetter(e.KeyChar)) { e.Handled = true; }
+
+            //Condicion para utilizar el backspace (tecla de borrar)
+            else if (char.IsControl(e.KeyChar)) { e.Handled = false; }
+
+            //Condicion que nos permite utilizar la tecla de espacio
+            else if (char.IsSeparator(e.KeyChar)) { e.Handled = true; }
+            else { e.Handled = true; }
+        }
+
+
         public void passwordKeyPress(KeyPressEventArgs e)
         {
             // Bloquear ENTER
