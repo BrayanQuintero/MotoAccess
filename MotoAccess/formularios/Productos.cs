@@ -319,15 +319,17 @@ namespace InterfazProductos
 
         private void llenarTabla() {
             tblProductos.Columns.Clear();
-            tblProductos.DataSource = productosManager.buscar();
+            List<Productos> productos = productosManager.buscar();
+            tblProductos.DataSource = productos;
             if (tblProductos.Columns.Contains("Foto"))
             {
                 tblProductos.Columns["Foto"].Visible = false;
             }
+            /*
             if (tblProductos.Columns.Contains("categoria"))
             {
-                tblProductos.Columns["categoria"].Visible = false;
             }
+            */
         }
 
         private void cargarCategorias() { 
@@ -447,6 +449,11 @@ namespace InterfazProductos
         }
 
         private void txtBuscar_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblMenuProductos_Click(object sender, EventArgs e)
         {
 
         }

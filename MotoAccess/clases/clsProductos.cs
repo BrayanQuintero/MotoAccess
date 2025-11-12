@@ -23,7 +23,8 @@ namespace MotoAccess.clases
         public List<Productos> buscar() {
             List <Productos> productos = new List<Productos>();
             using (var db = new Conexion()) {
-                productos = db._Productos.ToList();
+                productos = db._Productos.LoadWith(p => p.categoria)
+                    .ToList();
             }
             return productos;
         }
