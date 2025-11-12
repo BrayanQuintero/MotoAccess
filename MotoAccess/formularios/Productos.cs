@@ -7,6 +7,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Linq;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
@@ -232,7 +233,8 @@ namespace InterfazProductos
             if (!validarNumeros()) { return; }
 
             var foto = uploadImage.ImageToByte(this.pbxProducto.Image);
-            Productos producto = new Productos {
+            Productos producto = new Productos
+            {
                 IDProducto = int.Parse(this.txtIDProducto.Text),
                 Nombre = this.txtNombre.Text,
                 IDCategoria = (int)this.cmbCategoria.SelectedValue,
@@ -242,24 +244,70 @@ namespace InterfazProductos
                 Foto = foto
             };
 
-            if (this.btnRegistrar.Text.Equals("Registrar")) {
-                if (productosManager.registrar(producto)) {
-                    MessageBox.Show("Datos registrados exitosamente", "Éxito",
+            if (this.btnRegistrar.Text.Equals("Registrar"))
+            {
+                if (productosManager.registrar(producto))
+                {
+                    MessageBox.Show("Producto registrado", "Éxito",
                                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                     llenarTabla();
-                } else {
-                    MessageBox.Show("Error al registrar el producto", "Error",
-                                        MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
-            } else if (this.btnRegistrar.Text.Equals("Modificar")) {
+                else
+                {
+                    MessageBox.Show("Error al registrar el producto", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            else if (this.btnRegistrar.Text.Equals("Modificar"))
+            {
+                // Buscar el producto original en base de datos
+                var productoOriginal = productosManager.buscar(idBtnBuscar);
+                if (productoOriginal == null)
+                {
+                    MessageBox.Show("No se encontró el producto para modificar.", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
+
+                // Verificar si hay cambios
+                bool hayCambios =
+                    producto.Nombre != productoOriginal.Nombre ||
+                    producto.IDCategoria != productoOriginal.IDCategoria ||
+                    producto.Precio != productoOriginal.Precio ||
+                    producto.Stock != productoOriginal.Stock ||
+                    !foto.SequenceEqual(productoOriginal.Foto ?? new byte[0]); // comparar imagen
+
+                if (!hayCambios)
+                {
+                    limpiar();
+                    return;
+                }
+
+                // Confirmar antes de modificar
+                DialogResult confirm = MessageBox.Show(
+                    "¿Desea modificar este producto?",
+                    "Confirmar modificación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question
+                );
+
+                if (confirm != DialogResult.Yes)
+                {
+                    limpiar();
+                    return;
+                }
+
                 producto.IDProducto = idBtnBuscar;
-                if (productosManager.modificar(producto)) {
-                    MessageBox.Show("Datos registrados exitosamente", "Éxito",
+                if (productosManager.modificar(producto))
+                {
+                    MessageBox.Show("Datos modificados exitosamente", "Éxito",
                                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                     llenarTabla();
-                } else {
-                    MessageBox.Show("Error al registrar el producto", "Error",
-                                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+                else
+                {
+                    MessageBox.Show("Error al modificar el producto", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
 
@@ -373,7 +421,7 @@ namespace InterfazProductos
 
             Productos producto = productosManager.buscar(IDProducto);
             if (producto == null) {
-                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Producto inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
             idBtnBuscar = IDProducto;
@@ -403,12 +451,12 @@ namespace InterfazProductos
             }
 
             DialogResult resultado = MessageBox.Show(
-                "¿Desea eliminar el producto?", "Confirmar",
+                "¿Desea eliminar este producto?", "Confirmar",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (resultado == DialogResult.Yes) {
                 if (productosManager.eliminar(idBtnBuscar)) {
-                    MessageBox.Show("Producto eliminado correctamente", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show("Datos eliminados exitosamente", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else {
                     MessageBox.Show("Error al eliminar el producto", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);

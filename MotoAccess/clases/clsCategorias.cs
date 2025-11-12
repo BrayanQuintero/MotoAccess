@@ -81,18 +81,19 @@ namespace MotoAccess.clases
                         return;
                     }
 
-                    if (!modificar) // Insertar
+                    if (!modificar)
                     {
+                        // Registrar directamente
                         db.Insert(new Categorias
                         {
                             Nombre = nombre,
                             FechaRegistro = DateTime.Now
                         });
 
-                        MessageBox.Show("Categoría registrada correctamente.", "Éxito",
+                        MessageBox.Show("Categoría registrada.", "Éxito",
                             MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
-                    else // Actualizar
+                    else
                     {
                         var categoria = db._Categoria.FirstOrDefault(c => c.IDCategoria == idCategoriaActual);
                         if (categoria == null)
@@ -102,10 +103,22 @@ namespace MotoAccess.clases
                             return;
                         }
 
+                        // Si no hay cambios, limpiar y salir
+                        if (categoria.Nombre == nombre)
+                        {
+                            Limpiar();
+                            return;
+                        }
+
+                        // Confirmar antes de modificar
+                        if (MessageBox.Show("¿Desea modificar esta categoría?", "Confirmar modificación",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+                            return;
+
                         categoria.Nombre = nombre;
                         db.Update(categoria);
 
-                        MessageBox.Show("Categoría modificada correctamente.", "Éxito",
+                        MessageBox.Show("Datos modificados exitosamente.", "Éxito",
                             MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
 
@@ -119,6 +132,7 @@ namespace MotoAccess.clases
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
 
         private void EliminarCategoria()
         {
@@ -140,7 +154,7 @@ namespace MotoAccess.clases
                     db._Categoria.Where(c => c.IDCategoria == idCategoriaActual).Delete();
                 }
 
-                MessageBox.Show("Categoría eliminada correctamente.", "Éxito",
+                MessageBox.Show("Datos eliminados exitosamente.", "Éxito",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 Limpiar();
@@ -191,7 +205,7 @@ namespace MotoAccess.clases
 
                     if (categoria == null)
                     {
-                        MessageBox.Show("Categoría no encontrada.", "Información",
+                        MessageBox.Show("Categoría inexistente.", "Información",
                             MessageBoxButtons.OK, MessageBoxIcon.Information);
                         return;
                     }

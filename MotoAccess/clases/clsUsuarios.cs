@@ -110,7 +110,7 @@ namespace MotoAccess.clases
                             FechaRegistro = DateTime.Now
                         });
 
-                        MessageBox.Show("Usuario registrado correctamente",
+                        MessageBox.Show("Usuario registrado",
                             "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
                     else // UPDATE
@@ -118,7 +118,7 @@ namespace MotoAccess.clases
                         var usuario = db._Usuario.FirstOrDefault(u => u.idusuario == idUsuarioActual);
                         if (usuario == null)
                         {
-                            MessageBox.Show("Usuario no encontrado para actualizar",
+                            MessageBox.Show("Usuario inexistente",
                                 "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                             return;
                         }
@@ -133,15 +133,13 @@ namespace MotoAccess.clases
 
                         if (sinCambios)
                         {
-                            MessageBox.Show("No se detectaron cambios en los datos del usuario.",
-                                "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             Limpiar();
                             return;
                         }
 
                         // 🔹 Mostrar mensaje de confirmación antes de modificar
                         var confirmacion = MessageBox.Show(
-                            "¿Deseas modificar el usuario?",
+                            "¿Desea modificar el usuario?",
                             "Confirmar modificación",
                             MessageBoxButtons.YesNo,
                             MessageBoxIcon.Question
@@ -288,7 +286,7 @@ namespace MotoAccess.clases
                     var usuario = db._Usuario.FirstOrDefault(u => u.idusuario == id);
                     if (usuario == null)
                     {
-                        MessageBox.Show("Usuario no encontrado", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("Usuario inexistente", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         return;
                     }
 
@@ -338,7 +336,7 @@ namespace MotoAccess.clases
                 return;
             }
 
-            if (MessageBox.Show("Desea eliminar el usuario?", "Confirmar",
+            if (MessageBox.Show("¿Desea eliminar el usuario?", "Confirmar",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
                 try

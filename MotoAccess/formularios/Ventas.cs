@@ -199,5 +199,9 @@ namespace InterfazVenta
             lblMenuHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
 
+        private void lblMenuVentas_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
