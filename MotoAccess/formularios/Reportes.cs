@@ -203,5 +203,10 @@ namespace MotoAccess
                 e.Cancel = true;  // Cancela el cierre si no fue por la "X" (es decir, por código)
             }
         }
+
+        private void lblMenuReportes_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

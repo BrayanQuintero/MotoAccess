@@ -498,5 +498,10 @@ namespace InterfazProductos
         {
 
         }
+
+        private void lblMenuProductos_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
