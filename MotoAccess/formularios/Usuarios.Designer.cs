@@ -79,8 +79,8 @@
             this.lblMenuHora = new System.Windows.Forms.Label();
             this.lblMenuUbicacion = new System.Windows.Forms.Label();
             this.lblMenuLogo = new System.Windows.Forms.Label();
-            this.lblMenuFondo = new System.Windows.Forms.Label();
             this.lblMenuFecha = new System.Windows.Forms.Label();
+            this.lblMenuFondo = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gbxInfo.SuspendLayout();
             this.gbxRoles.SuspendLayout();
@@ -289,7 +289,7 @@
             // txtNombre
             // 
             this.txtNombre.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNombre.Location = new System.Drawing.Point(183, 36);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(261, 35);
@@ -324,7 +324,7 @@
             // txtContraseña
             // 
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtContraseña.Location = new System.Drawing.Point(183, 139);
             this.txtContraseña.Name = "txtContraseña";
             this.txtContraseña.Size = new System.Drawing.Size(171, 35);
@@ -336,7 +336,7 @@
             // txtEmail
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtEmail.Location = new System.Drawing.Point(183, 86);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(261, 35);
@@ -716,20 +716,6 @@
             this.lblMenuLogo.TabIndex = 0;
             this.lblMenuLogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblMenuFondo
-            // 
-            this.lblMenuFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFondo.Location = new System.Drawing.Point(0, 0);
-            this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuFondo.Name = "lblMenuFondo";
-            this.lblMenuFondo.Size = new System.Drawing.Size(1270, 63);
-            this.lblMenuFondo.TabIndex = 5;
-            this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblMenuFondo.UseCompatibleTextRendering = true;
-            // 
             // lblMenuFecha
             // 
             this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -743,6 +729,20 @@
             this.lblMenuFecha.Size = new System.Drawing.Size(58, 20);
             this.lblMenuFecha.TabIndex = 4;
             this.lblMenuFecha.Text = "Fecha:";
+            // 
+            // lblMenuFondo
+            // 
+            this.lblMenuFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuFondo.Location = new System.Drawing.Point(0, 0);
+            this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuFondo.Name = "lblMenuFondo";
+            this.lblMenuFondo.Size = new System.Drawing.Size(1270, 63);
+            this.lblMenuFondo.TabIndex = 5;
+            this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuFondo.UseCompatibleTextRendering = true;
             // 
             // timer1
             // 
