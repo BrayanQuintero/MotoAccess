@@ -79,8 +79,8 @@
             this.lblMenuHora = new System.Windows.Forms.Label();
             this.lblMenuUbicacion = new System.Windows.Forms.Label();
             this.lblMenuLogo = new System.Windows.Forms.Label();
-            this.lblMenuFondo = new System.Windows.Forms.Label();
             this.lblMenuFecha = new System.Windows.Forms.Label();
+            this.lblMenuFondo = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gbxInfo.SuspendLayout();
             this.gbxRoles.SuspendLayout();
@@ -442,6 +442,7 @@
             this.tblUsuarios.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.tblUsuarios.Size = new System.Drawing.Size(750, 132);
             this.tblUsuarios.TabIndex = 26;
+            this.tblUsuarios.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.tblUsuarios_CellContentClick);
             // 
             // IDUsuario
             // 
@@ -716,20 +717,6 @@
             this.lblMenuLogo.TabIndex = 0;
             this.lblMenuLogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblMenuFondo
-            // 
-            this.lblMenuFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
-            this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMenuFondo.Location = new System.Drawing.Point(0, 0);
-            this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
-            this.lblMenuFondo.Name = "lblMenuFondo";
-            this.lblMenuFondo.Size = new System.Drawing.Size(1270, 63);
-            this.lblMenuFondo.TabIndex = 5;
-            this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblMenuFondo.UseCompatibleTextRendering = true;
-            // 
             // lblMenuFecha
             // 
             this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -743,6 +730,20 @@
             this.lblMenuFecha.Size = new System.Drawing.Size(58, 20);
             this.lblMenuFecha.TabIndex = 4;
             this.lblMenuFecha.Text = "Fecha:";
+            // 
+            // lblMenuFondo
+            // 
+            this.lblMenuFondo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuFondo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.lblMenuFondo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMenuFondo.Location = new System.Drawing.Point(0, 0);
+            this.lblMenuFondo.Margin = new System.Windows.Forms.Padding(0);
+            this.lblMenuFondo.Name = "lblMenuFondo";
+            this.lblMenuFondo.Size = new System.Drawing.Size(1270, 63);
+            this.lblMenuFondo.TabIndex = 5;
+            this.lblMenuFondo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuFondo.UseCompatibleTextRendering = true;
             // 
             // timer1
             // 

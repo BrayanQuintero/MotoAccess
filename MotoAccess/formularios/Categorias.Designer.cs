@@ -102,10 +102,10 @@
             this.txtBuscarCategoria.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtBuscarCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 30);
+            this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 25);
             this.txtBuscarCategoria.Multiline = true;
             this.txtBuscarCategoria.Name = "txtBuscarCategoria";
-            this.txtBuscarCategoria.Size = new System.Drawing.Size(183, 23);
+            this.txtBuscarCategoria.Size = new System.Drawing.Size(183, 35);
             this.txtBuscarCategoria.TabIndex = 0;
             // 
             // lblIDCategoria
@@ -191,7 +191,7 @@
             this.txtNombreCategoria.Location = new System.Drawing.Point(157, 51);
             this.txtNombreCategoria.Multiline = true;
             this.txtNombreCategoria.Name = "txtNombreCategoria";
-            this.txtNombreCategoria.Size = new System.Drawing.Size(210, 23);
+            this.txtNombreCategoria.Size = new System.Drawing.Size(210, 35);
             this.txtNombreCategoria.TabIndex = 5;
             // 
             // tblCategorias

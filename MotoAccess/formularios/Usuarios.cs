@@ -318,5 +318,10 @@ namespace MotoAccess
         {
 
         }
+
+        private void tblUsuarios_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

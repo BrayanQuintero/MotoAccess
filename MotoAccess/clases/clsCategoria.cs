@@ -82,9 +82,9 @@ namespace MotoAccess.clases
                     var datos = ObtenerDatosFormulario();
 
                     // Verificar si el categoria ya existe
-                    var CategoriaExistente = db._.FirstOrDefault(u => u.nombre == datos.nombre);
+                    var CategoriaExistente = db._Categoria.FirstOrDefault(u => u.nombre == datos.nombre);
 
-                    if (CategoriaExistente != null && CategoriaExistente.idusuario != idCategoriaActual)
+                    if (CategoriaExistente != null && CategoriaExistente.IDCategoria != idCategoriaActual)
                     {
                         MessageBox.Show("La categoria ya existe", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         listTextBox[1].Focus();
