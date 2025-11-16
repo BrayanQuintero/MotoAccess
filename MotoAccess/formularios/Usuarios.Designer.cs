@@ -147,6 +147,7 @@
             this.rbtnEncargadoCaja.TabStop = true;
             this.rbtnEncargadoCaja.Text = "Encargado de caja";
             this.rbtnEncargadoCaja.UseVisualStyleBackColor = true;
+            this.rbtnEncargadoCaja.CheckedChanged += new System.EventHandler(this.rbtnEncargadoCaja_CheckedChanged);
             // 
             // rbtnGerente
             // 
@@ -159,6 +160,7 @@
             this.rbtnGerente.TabStop = true;
             this.rbtnGerente.Text = "Gerente";
             this.rbtnGerente.UseVisualStyleBackColor = true;
+            this.rbtnGerente.CheckedChanged += new System.EventHandler(this.rbtnGerente_CheckedChanged);
             // 
             // rbtnAlmacenista
             // 
@@ -171,6 +173,7 @@
             this.rbtnAlmacenista.TabStop = true;
             this.rbtnAlmacenista.Text = "Almacenista";
             this.rbtnAlmacenista.UseVisualStyleBackColor = true;
+            this.rbtnAlmacenista.CheckedChanged += new System.EventHandler(this.rbtnAlmacenista_CheckedChanged);
             // 
             // lblNombre
             // 

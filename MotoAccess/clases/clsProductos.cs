@@ -37,9 +37,23 @@ namespace MotoAccess.clases
             return true;
         }
         public bool modificar(Productos producto) {
-            if (buscar(producto.IDProducto) == null) { return false; }
 
-            using (var db = new Conexion()) {
+            if (buscar(producto.IDProducto) == null)
+            {
+                return false;
+            }
+
+            using (var db = new Conexion())
+            {
+                // 🔧 CORRECCIÓN: Mantener la fecha original del producto
+                var productoExistente = db._Productos
+                    .FirstOrDefault(p => p.IDProducto == producto.IDProducto);
+
+                if (productoExistente != null)
+                {
+                    producto.FechaRegistro = productoExistente.FechaRegistro;
+                }
+
                 db.Update(producto);
             }
             return true;
