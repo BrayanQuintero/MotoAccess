@@ -45,7 +45,7 @@ namespace MotoAccess.clases
 
             using (var db = new Conexion())
             {
-                // 🔧 CORRECCIÓN: Mantener la fecha original del producto
+                //CORRECCIÓN: Mantener la fecha original del producto
                 var productoExistente = db._Productos
                     .FirstOrDefault(p => p.IDProducto == producto.IDProducto);
 

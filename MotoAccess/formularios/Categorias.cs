@@ -7,6 +7,7 @@ using InterfazCotizacion;
 using InterfazProductos;
 using InterfazVenta;
 using MotoAccess.clases;
+using MotoAccess.entidades;
 
 
 
@@ -14,13 +15,13 @@ namespace MotoAccess
 {
 	public partial class frmCategorias : Form
 	{
-		private clsCategorias categoria;
-		private List<TextBox> listTextBox;
-		private List<Label> ListLabel;
-		private TextBoxEvent textBoxEvent;
+        private clsCategorias categoriasManager;
+        private TextBoxEvent textBoxEvent;
+        private int idBtnBuscar = -1024;
+        private DateTime fechaOriginal;
 
-		// Importar la API de Windows para modificar los botones
-		[DllImport("user32.dll")]
+        // Importar la API de Windows para modificar los botones
+        [DllImport("user32.dll")]
 		private static extern IntPtr GetSystemMenu(IntPtr hWnd, bool bRevert);
 
 		[DllImport("user32.dll")]
@@ -35,17 +36,11 @@ namespace MotoAccess
 			// Desactivar la X (cerrar)
 			IntPtr hMenu = GetSystemMenu(this.Handle, false);
 			RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);  // Esto desactiva la X
-			mostrarPorRoles();
+            mostrarPorRoles();
 
-			//inicializar lista
-			listTextBox = new List<TextBox> { txtNombreCategoria };
-			ListLabel = new List<Label> { lblNombreCategoria };
-
-			//Iniciar categoria
-			categoria = new clsCategorias(listTextBox, ListLabel, tblCategorias, txtBuscarCategoria
-				, btnGuardar);
-
+            categoriasManager = new clsCategorias();
             textBoxEvent = new TextBoxEvent();
+            cargarCategorias();
         }
 
 		private void mostrarPorRoles()
@@ -72,17 +67,60 @@ namespace MotoAccess
 			}
 		}
 
-		private bool EsNombreValido(string nombre)
-		{
-			//quitar espacios al inicio y final
-			nombre = nombre.Trim();
+        private bool validarDatos()
+        {
+            // Solo validar campos esenciales para guardar
+            if (this.txtNombreCategoria.Text.Trim().Equals(String.Empty))
+            {
+                MessageBox.Show("El campo Nombre está vacío", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
 
-			//validar que solo tenga letras y, opcionalmente tenga un solo espacio entre palabras
-			return System.Text.RegularExpressions.Regex.IsMatch(
-				nombre, @"^([A-Za-zÁÉÍÓÚáéíóúÑñ]+(?: [A-Za-zÁÉÍÓÚáéíóúÑñ]+)*)$"
-				);
-		}
-		private void mouseEnterMenu(Label label)
+            if (!EsNombreValido(this.txtNombreCategoria.Text))
+            {
+                MessageBox.Show("El nombre solo debe contener letras y un espacio entre palabras", "Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+
+            return true;
+        }
+
+        private bool EsNombreValido(string nombre)
+        {
+            nombre = nombre.Trim();
+            return System.Text.RegularExpressions.Regex.IsMatch(
+                nombre, @"^([A-Za-zÁÉÍÓÚáéíóúÑñ]+(?: [A-Za-zÁÉÍÓÚáéíóúÑñ]+)*)$"
+            );
+        }
+
+        private bool validarNumeros()
+        {
+
+            // Solo validar el campo de búsqueda cuando se use para buscar
+            if (!string.IsNullOrEmpty(txtBuscarCategoria.Text) &&
+                !int.TryParse(this.txtBuscarCategoria.Text, out int numero))
+            {
+                MessageBox.Show("El campo ID de búsqueda no es un número válido", "Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+
+            return true;
+        }
+
+        private void cargarCategorias()
+        {
+            // Si tienes un DataGridView para mostrar categorías
+            if (tblCategorias != null)
+            {
+                tblCategorias.Columns.Clear();
+                List<Categorias> categorias = categoriasManager.Buscar();
+                tblCategorias.DataSource = categorias;
+            }
+        }
+
+        private void mouseEnterMenu(Label label)
 		{
 			label.BackColor = Color.FromArgb(64, 64, 64);
 			label.ForeColor = Color.White;
@@ -95,7 +133,8 @@ namespace MotoAccess
 			Cursor = Cursors.Default;
 		}
 
-		private void frmCategorias_FormClosing(object sender, FormClosingEventArgs e)
+
+        private void frmCategorias_FormClosing(object sender, FormClosingEventArgs e)
 		{
 			if (e.CloseReason == CloseReason.UserClosing)
 			{
@@ -230,35 +269,156 @@ namespace MotoAccess
 		}
 
 		private void btnGuardar_Click(object sender, EventArgs e)
-		{
-            if (string.IsNullOrWhiteSpace(txtNombreCategoria.Text))
+        {
+            if (!validarDatos()) { return; }
+
+            Categorias categoria = new Categorias
             {
-                MessageBox.Show("Debe ingresar un nombre de categoría.", "Advertencia",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
+                // Para registrar, el ID se genera automáticamente en la base de datos
+                // No necesitamos ID para registrar, solo para modificar
+                Nombre = this.txtNombreCategoria.Text.Trim(),
+                FechaRegistro = DateTime.Now
+            };
+
+            if (this.btnGuardar.Text.Equals("Registrar"))
+            {
+                if (categoriasManager.Registrar(categoria))
+                {
+                    MessageBox.Show("Categoría registrada", "Éxito",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    cargarCategorias();
+                }
+                else
+                {
+                    MessageBox.Show("La categoría ya existe", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            else if (this.btnGuardar.Text.Equals("Modificar"))
+            {
+                // Buscar la categoría original en base de datos
+                var categoriaOriginal = categoriasManager.Buscar(idBtnBuscar);
+                if (categoriaOriginal == null)
+                {
+                    MessageBox.Show("No se encontró la categoría para modificar.", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
+
+                // Verificar si hay cambios (similar a productos)
+                bool hayCambios = categoria.Nombre != categoriaOriginal.Nombre;
+
+                if (!hayCambios)
+                {
+                    limpiar();
+                    return;
+                }
+
+                // Confirmar antes de modificar (similar a productos)
+                DialogResult confirm = MessageBox.Show(
+                    "¿Desea modificar esta categoría?",
+                    "Confirmar modificación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question
+                );
+
+                if (confirm != DialogResult.Yes)
+                {
+                    limpiar();
+                    return;
+                }
+
+                categoria.IDCategoria = idBtnBuscar;
+                categoria.FechaRegistro = fechaOriginal; // Mantener fecha original
+
+                if (categoriasManager.Modificar(categoria))
+                {
+                    MessageBox.Show("Datos modificados exitosamente", "Éxito",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    cargarCategorias();
+                }
+                else
+                {
+                    MessageBox.Show("La categoría ya existe", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
             }
 
-            if (btnGuardar.Text == "Registrar")
-                categoria.Accion("registrar");
-            else
-                categoria.Accion("modificar");
-
-
+            limpiar();
+            cargarCategorias();
         }
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            categoria.Accion("eliminar");
+            if (this.idBtnBuscar == -1024)
+            {
+                MessageBox.Show("Ingresa el ID de la categoría", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            DialogResult resultado = MessageBox.Show(
+                "¿Desea eliminar esta categoría?", "Confirmar",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+            if (resultado == DialogResult.Yes)
+            {
+                // CAMBIO: Usar Eliminar en lugar de eliminar
+                if (categoriasManager.Eliminar(idBtnBuscar))
+                {
+                    MessageBox.Show("Datos eliminados exitosamente", "Éxito",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                else
+                {
+                    MessageBox.Show("Error al eliminar la categoría", "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            limpiar();
+            cargarCategorias();
         }
 
         private void btnBuscar_Click(object sender, EventArgs e)
         {
-            categoria.Accion("buscar");
+            if (!validarNumeros()) { return; }
+
+            int IDCategoria;
+            if (!int.TryParse(this.txtBuscarCategoria.Text, out IDCategoria))
+            {
+                MessageBox.Show("El campo ID no es un número", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            Categorias categoria = categoriasManager.Buscar(IDCategoria);
+            if (categoria == null)
+            {
+                MessageBox.Show("Categoría inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            idBtnBuscar = IDCategoria;
+            fechaOriginal = categoria.FechaRegistro;
+
+            // Llenar solo el campo de nombre (el ID ya está en txtBuscarCategoria)
+            this.txtNombreCategoria.Text = categoria.Nombre;
+            this.btnGuardar.BackColor = Color.Orange;
+            this.btnGuardar.Text = "Modificar";
+        }
+
+        private void limpiar()
+        {
+            this.txtBuscarCategoria.Text = String.Empty;
+            this.txtNombreCategoria.Text = String.Empty;
+
+            this.btnGuardar.BackColor = Color.Green;
+            this.btnGuardar.Text = "Registrar";
+
+            this.idBtnBuscar = -1024;
         }
 
         private void btnCancelar_Click(object sender, EventArgs e)
         {
-            categoria.Accion("limpiar");
+           limpiar();
         }
 
         private void txtNombreCategoria_TextChanged(object sender, EventArgs e)
