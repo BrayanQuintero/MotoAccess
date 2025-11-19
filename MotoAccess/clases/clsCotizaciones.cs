@@ -10,7 +10,7 @@ namespace MotoAccess.clases
 {
     public class clsCotizaciones
     {
-        public Cotizaciones buscar(int IDCotizacion)
+     /*   public Cotizaciones buscar(int IDCotizacion)
         {
             Cotizaciones cotizacion = new Cotizaciones();
             using (var db = new Conexion())
@@ -252,6 +252,6 @@ namespace MotoAccess.clases
                     }
                 }
             }
-        }
+        } */
     }
 }

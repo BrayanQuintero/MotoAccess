@@ -108,6 +108,7 @@
             this.btnCotizaciones.Text = "Cotizaciones";
             this.btnCotizaciones.UseVisualStyleBackColor = false;
             this.btnCotizaciones.Click += new System.EventHandler(this.btnCotizaciones_Click);
+            this.btnCotizaciones.MouseClick += new System.Windows.Forms.MouseEventHandler(this.btnCotizaciones_MouseClick);
             // 
             // btnProductos
             // 
@@ -189,6 +190,7 @@
             this.btnCategorias.Text = "Categorias";
             this.btnCategorias.UseVisualStyleBackColor = false;
             this.btnCategorias.Click += new System.EventHandler(this.btnCotizaciones_Click);
+            this.btnCategorias.MouseClick += new System.Windows.Forms.MouseEventHandler(this.btnCategorias_MouseClick);
             // 
             // btnCerrarSesion
             // 

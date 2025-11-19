@@ -10,7 +10,7 @@ namespace MotoAccess.clases
 {
     public class clsVentas
     {
-        public Ventas buscar(int IDVenta)
+      /*  public Ventas buscar(int IDVenta)
         {
             Ventas venta = new Ventas();
             using (var db = new Conexion())
@@ -169,6 +169,6 @@ namespace MotoAccess.clases
                     .ToList();
             }
             return detalles;
-        }
+        } */
     }
 }
