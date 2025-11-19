@@ -109,5 +109,20 @@ namespace MotoAccess
             lblHora.Text = $"Hora: {Utilidades.ObtenerHoraActual()}";
         }
 
+        private void btnCategorias_MouseClick(object sender, MouseEventArgs e)
+        {
+            frmCategorias categorias = new frmCategorias();
+            categorias.Owner = this;
+            categorias.Show();
+            this.Hide();
+        }
+
+        private void btnCotizaciones_MouseClick(object sender, MouseEventArgs e)
+        {
+            frmCotizaciones cotizaciones = new frmCotizaciones();
+            cotizaciones.Owner = this;
+            cotizaciones.Show();
+            this.Hide();
+        }
     }
 }

@@ -135,8 +135,6 @@ namespace Formulario1
             Application.Exit();
         }
 
-
-
         private bool iniciarSesion(String email, String contraseña) {
             usuario = usuariosManager.buscarUsuarioPorEmail(email);
 
@@ -151,20 +149,5 @@ namespace Formulario1
             MessageBox.Show("Contraseña incorrecta", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return false;
         }
-
-        
-
-        private bool emailValido() {
-            if (textBoxEvent.comprobarFormatoEmail(txtEmail.Text) || txtEmail.Text.Equals("Correo no encontrado"))
-            {
-                txtEmail.ForeColor = Color.Red;
-                txtEmail.Font = new Font("Microsoft Sans Serif", 16);
-                lineaEmail.BackColor = Color.Red;
-            }
-            return true;
-        }
-
-
-
     }
 }

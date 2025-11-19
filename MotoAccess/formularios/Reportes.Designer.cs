@@ -416,6 +416,7 @@
             this.lblMenuReportes.TabIndex = 75;
             this.lblMenuReportes.Text = "Reportes";
             this.lblMenuReportes.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuReportes.Click += new System.EventHandler(this.lblMenuReportes_Click);
             // 
             // gbxMenu
             // 

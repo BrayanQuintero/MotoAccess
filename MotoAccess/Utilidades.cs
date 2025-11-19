@@ -12,8 +12,9 @@ using System.Windows.Forms;
 
 namespace MotoAccess
 {
-    public static class Utilidades
+    public static class Utilidades  //DIVISION DE CODIGO EN REGIONES
     {
+   #region FECHA,HORA Y UBICACION
         public static string ObtenerFechaActual()
         {
             return DateTime.Now.ToString("dd/MM/yyyy");
@@ -41,9 +42,9 @@ namespace MotoAccess
             }
         }
     }
+    #endregion
 
-
-
+   #region NOMBRES
     public class TextBoxEvent
     {
         public void textKeyPress(KeyPressEventArgs e)
@@ -66,8 +67,9 @@ namespace MotoAccess
             }
 
         }
+        #endregion
 
-
+   #region NUMEROS ENTEROS
         public void numberKeyPress(KeyPressEventArgs e)
         {
             //Condicion que solo nos permite ingresar datos de tipo numericos
@@ -85,7 +87,59 @@ namespace MotoAccess
             else { e.Handled = true; }
         }
 
+        #endregion
 
+   #region NUMEROS DECIMALES
+        public void decimalKeyPress(TextBox textBox,KeyPressEventArgs e)
+        {
+            // Permitir teclas de control (backspace, suprimir, etc.)
+            if (char.IsControl(e.KeyChar))
+            {
+                e.Handled = false;
+                return;
+            }
+
+            // Permitir dígitos
+            if (char.IsDigit(e.KeyChar))
+            {
+                // Si ya hay un punto decimal, verificar los decimales
+                if (textBox.Text.Contains("."))
+                {
+                    int indexDecimal = textBox.Text.IndexOf(".");
+                    int decimales = textBox.Text.Length - indexDecimal - 1;
+
+                    // Si el cursor está después del punto y ya hay 2 decimales → bloquear
+                    if (textBox.SelectionStart > indexDecimal && decimales >= 2)
+                    {
+                        e.Handled = true;
+                        return;
+                    }
+                }
+
+                e.Handled = false;
+                return;
+            }
+
+            // Permitir un solo punto decimal
+            if (e.KeyChar == '.')
+            {
+                if (textBox.Text.Contains("."))
+                {
+                    e.Handled = true; // Ya hay un punto, no permitir otro
+                }
+                else
+                {
+                    e.Handled = false;
+                }
+                return;
+            }
+
+            // Bloquear cualquier otro carácter
+            e.Handled = true;
+        }
+        #endregion
+
+   #region CONTRASEÑAS
         public void passwordKeyPress(KeyPressEventArgs e)
         {
             // Bloquear ENTER
@@ -118,8 +172,9 @@ namespace MotoAccess
                 e.Handled = true;
             }
         }
+        #endregion
 
-
+   #region EMAILS
         public bool comprobarFormatoEmail(string email)
         {
             if (string.IsNullOrWhiteSpace(email)) return false;
@@ -131,7 +186,9 @@ namespace MotoAccess
 
 
     }
+    #endregion
 
+   #region AÑADIR IMAGENES
     public class UploadImage
     {
         private OpenFileDialog fd = new OpenFileDialog();
@@ -162,7 +219,6 @@ namespace MotoAccess
             return returnImage;
         }
     }
-
-
+    #endregion
 
 }

@@ -204,5 +204,10 @@ namespace InterfazCotizacion
         {
 
         }
+
+        private void lblMenuCotizaciones_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

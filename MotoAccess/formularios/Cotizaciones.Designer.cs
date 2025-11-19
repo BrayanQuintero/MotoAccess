@@ -675,6 +675,7 @@
             this.lblMenuCotizaciones.TabIndex = 72;
             this.lblMenuCotizaciones.Text = "Cotizaciones";
             this.lblMenuCotizaciones.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCotizaciones.Click += new System.EventHandler(this.lblMenuCotizaciones_Click);
             // 
             // lblMenuProductos
             // 
