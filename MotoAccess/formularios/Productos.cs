@@ -381,7 +381,7 @@ namespace InterfazProductos
         }
 
         private void cargarCategorias() { 
-            List<Categorias> categorias = categoriasManager.buscar();
+            List<Categorias> categorias = categoriasManager.Buscar();
 
             this.cmbCategoria.DataSource = categorias;
             this.cmbCategoria.DisplayMember = "Nombre";

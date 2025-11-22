@@ -78,12 +78,18 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="clases\clsCategorias.cs" />
+    <Compile Include="clases\clsCotizaciones.cs" />
     <Compile Include="clases\clsProductos.cs" />
     <Compile Include="clases\clsUsuarios.cs" />
+    <Compile Include="clases\clsVentas.cs" />
     <Compile Include="entidades\Categorias.cs" />
     <Compile Include="entidades\Conexion.cs" />
+    <Compile Include="entidades\Cotizaciones.cs" />
+    <Compile Include="entidades\DetallesCotizacion.cs" />
+    <Compile Include="entidades\DetallesVentas.cs" />
     <Compile Include="entidades\Productos.cs" />
     <Compile Include="entidades\Usuarios.cs" />
+    <Compile Include="entidades\Ventas.cs" />
     <Compile Include="Sesion.cs" />
     <Compile Include="Utilidades.cs" />
     <Compile Include="formularios\Cotizaciones.cs">
