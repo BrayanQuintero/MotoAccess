@@ -43,8 +43,8 @@
             this.lblNombreCategoria = new System.Windows.Forms.Label();
             this.txtNombreCategoria = new System.Windows.Forms.TextBox();
             this.tblCategorias = new System.Windows.Forms.DataGridView();
-            this.idProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.nombreProducto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.idcategoria = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.fechaRegistro = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.gbxMenu = new System.Windows.Forms.GroupBox();
             this.lblMenuInicio = new System.Windows.Forms.Label();
@@ -96,17 +96,25 @@
             this.btnBuscar.TabIndex = 38;
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.UseVisualStyleBackColor = false;
+            this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
             // 
             // txtBuscarCategoria
             // 
             this.txtBuscarCategoria.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+<<<<<<< HEAD
             this.txtBuscarCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 25);
+=======
+            this.txtBuscarCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 30);
+>>>>>>> 94d0ac8455d46f6d6ec3d38f9b6de5e2ddc68895
             this.txtBuscarCategoria.Multiline = true;
             this.txtBuscarCategoria.Name = "txtBuscarCategoria";
             this.txtBuscarCategoria.Size = new System.Drawing.Size(183, 35);
             this.txtBuscarCategoria.TabIndex = 0;
+            this.txtBuscarCategoria.TextChanged += new System.EventHandler(this.txtBuscarCategoria_TextChanged);
+            this.txtBuscarCategoria.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtBuscarCategoria_KeyPress);
             // 
             // lblIDCategoria
             // 
@@ -121,6 +129,7 @@
             // btnCancelar
             // 
             this.btnCancelar.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.btnCancelar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnCancelar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -131,10 +140,12 @@
             this.btnCancelar.TabIndex = 71;
             this.btnCancelar.Text = "Limpiar";
             this.btnCancelar.UseVisualStyleBackColor = false;
+            this.btnCancelar.Click += new System.EventHandler(this.btnCancelar_Click);
             // 
             // btnEliminar
             // 
             this.btnEliminar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
+            this.btnEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnEliminar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEliminar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -145,10 +156,12 @@
             this.btnEliminar.TabIndex = 70;
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = false;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
             // 
             // btnGuardar
             // 
             this.btnGuardar.BackColor = System.Drawing.Color.DarkGreen;
+            this.btnGuardar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnGuardar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -176,7 +189,7 @@
             // lblNombreCategoria
             // 
             this.lblNombreCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombreCategoria.Location = new System.Drawing.Point(43, 51);
+            this.lblNombreCategoria.Location = new System.Drawing.Point(43, 43);
             this.lblNombreCategoria.Name = "lblNombreCategoria";
             this.lblNombreCategoria.Size = new System.Drawing.Size(108, 23);
             this.lblNombreCategoria.TabIndex = 10;
@@ -187,12 +200,14 @@
             // 
             this.txtNombreCategoria.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtNombreCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNombreCategoria.Location = new System.Drawing.Point(157, 51);
+            this.txtNombreCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNombreCategoria.Location = new System.Drawing.Point(157, 39);
             this.txtNombreCategoria.Multiline = true;
             this.txtNombreCategoria.Name = "txtNombreCategoria";
             this.txtNombreCategoria.Size = new System.Drawing.Size(210, 35);
             this.txtNombreCategoria.TabIndex = 5;
+            this.txtNombreCategoria.TextChanged += new System.EventHandler(this.txtNombreCategoria_TextChanged);
+            this.txtNombreCategoria.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtNombreCategoria_KeyPress);
             // 
             // tblCategorias
             // 
@@ -212,8 +227,8 @@
             this.tblCategorias.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.tblCategorias.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.tblCategorias.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.idProducto,
-            this.nombreProducto,
+            this.idcategoria,
+            this.nombre,
             this.fechaRegistro});
             this.tblCategorias.Location = new System.Drawing.Point(0, 291);
             this.tblCategorias.Name = "tblCategorias";
@@ -232,23 +247,26 @@
             this.tblCategorias.Size = new System.Drawing.Size(575, 252);
             this.tblCategorias.TabIndex = 73;
             // 
-            // idProducto
+            // idcategoria
             // 
-            this.idProducto.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.idProducto.HeaderText = "IDCategoria";
-            this.idProducto.Name = "idProducto";
-            this.idProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.idProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.idcategoria.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.idcategoria.DataPropertyName = "IDCategoria";
+            this.idcategoria.HeaderText = "IDCategoria";
+            this.idcategoria.Name = "idcategoria";
+            this.idcategoria.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.idcategoria.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             // 
-            // nombreProducto
+            // nombre
             // 
-            this.nombreProducto.HeaderText = "Nombre";
-            this.nombreProducto.Name = "nombreProducto";
-            this.nombreProducto.Resizable = System.Windows.Forms.DataGridViewTriState.False;
-            this.nombreProducto.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+            this.nombre.DataPropertyName = "Nombre";
+            this.nombre.HeaderText = "Nombre";
+            this.nombre.Name = "nombre";
+            this.nombre.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            this.nombre.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             // 
             // fechaRegistro
             // 
+            this.fechaRegistro.DataPropertyName = "FechaRegistro";
             this.fechaRegistro.HeaderText = "FechaRegistro";
             this.fechaRegistro.Name = "fechaRegistro";
             this.fechaRegistro.Resizable = System.Windows.Forms.DataGridViewTriState.False;
@@ -356,6 +374,7 @@
             this.lblMenuCategorias.TabIndex = 74;
             this.lblMenuCategorias.Text = "Categorías";
             this.lblMenuCategorias.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblMenuCategorias.Click += new System.EventHandler(this.lblMenuCategorias_Click);
             // 
             // lblMenuUsuarios
             // 
@@ -514,9 +533,9 @@
         private System.Windows.Forms.Label lblMenuLogo;
         private System.Windows.Forms.Label lblMenuVentas;
         private System.Windows.Forms.Label lblMenuFecha;
-        private System.Windows.Forms.DataGridViewTextBoxColumn idProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn nombreProducto;
-        private System.Windows.Forms.DataGridViewTextBoxColumn fechaRegistro;
         private System.Windows.Forms.Timer timer1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn idcategoria;
+        private System.Windows.Forms.DataGridViewTextBoxColumn nombre;
+        private System.Windows.Forms.DataGridViewTextBoxColumn fechaRegistro;
     }
 }

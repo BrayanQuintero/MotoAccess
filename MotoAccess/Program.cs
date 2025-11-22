@@ -8,6 +8,7 @@ using Formulario1;
 using InterfazCotizacion;
 using InterfazProductos;
 using InterfazVenta;
+using MotoAccess.entidades;
 
 namespace MotoAccess
 {

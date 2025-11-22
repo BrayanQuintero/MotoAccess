@@ -147,6 +147,7 @@
             this.rbtnEncargadoCaja.TabStop = true;
             this.rbtnEncargadoCaja.Text = "Encargado de caja";
             this.rbtnEncargadoCaja.UseVisualStyleBackColor = true;
+            this.rbtnEncargadoCaja.CheckedChanged += new System.EventHandler(this.rbtnEncargadoCaja_CheckedChanged);
             // 
             // rbtnGerente
             // 
@@ -159,6 +160,7 @@
             this.rbtnGerente.TabStop = true;
             this.rbtnGerente.Text = "Gerente";
             this.rbtnGerente.UseVisualStyleBackColor = true;
+            this.rbtnGerente.CheckedChanged += new System.EventHandler(this.rbtnGerente_CheckedChanged);
             // 
             // rbtnAlmacenista
             // 
@@ -171,6 +173,7 @@
             this.rbtnAlmacenista.TabStop = true;
             this.rbtnAlmacenista.Text = "Almacenista";
             this.rbtnAlmacenista.UseVisualStyleBackColor = true;
+            this.rbtnAlmacenista.CheckedChanged += new System.EventHandler(this.rbtnAlmacenista_CheckedChanged);
             // 
             // lblNombre
             // 
@@ -289,7 +292,7 @@
             // txtNombre
             // 
             this.txtNombre.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNombre.Location = new System.Drawing.Point(183, 36);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(261, 35);
@@ -324,7 +327,7 @@
             // txtContraseña
             // 
             this.txtContraseña.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtContraseña.Location = new System.Drawing.Point(183, 139);
             this.txtContraseña.Name = "txtContraseña";
             this.txtContraseña.Size = new System.Drawing.Size(171, 35);
@@ -336,7 +339,7 @@
             // txtEmail
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtEmail.Location = new System.Drawing.Point(183, 86);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(261, 35);
