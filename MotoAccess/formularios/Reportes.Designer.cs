@@ -160,6 +160,7 @@
             this.dtpFechaInicial.Name = "dtpFechaInicial";
             this.dtpFechaInicial.Size = new System.Drawing.Size(304, 26);
             this.dtpFechaInicial.TabIndex = 5;
+            this.dtpFechaInicial.ValueChanged += new System.EventHandler(this.dtpFechaInicial_ValueChanged);
             // 
             // dtpFechaFinal
             // 

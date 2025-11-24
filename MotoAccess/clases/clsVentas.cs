@@ -10,31 +10,24 @@ namespace MotoAccess.clases
 {
     public class clsVentas
     {
-      /*  public Ventas buscar(int IDVenta)
+        public Ventas Buscar(int IDVenta)
         {
-            Ventas venta = new Ventas();
             using (var db = new Conexion())
             {
-                venta = db._Ventas
-                    .LoadWith(v => v.DetallesVentas)
-                    .FirstOrDefault(v => v.idventa == IDVenta);
+                return db._Ventas
+                    .FirstOrDefault(v => v.IDVenta == IDVenta);
             }
-            return venta;
         }
 
-        public List<Ventas> buscar()
+        public List<Ventas> Buscar()
         {
-            List<Ventas> ventas = new List<Ventas>();
             using (var db = new Conexion())
             {
-                ventas = db._Ventas
-                    .LoadWith(v => v.DetallesVentas)
-                    .ToList();
+                return db._Ventas.ToList();
             }
-            return ventas;
         }
 
-        public bool registrar(Ventas venta, List<DetallesVentas> detalles)
+        public bool Registrar(Ventas venta, List<DetallesVentas> detalles)
         {
             using (var db = new Conexion())
             {
@@ -42,23 +35,26 @@ namespace MotoAccess.clases
                 {
                     try
                     {
-                        // 1. INSERTAR VENTA
-                        venta.idventa = db.InsertWithInt32Identity(venta);
+                        // 1. INSERTAR VENTA (corregido)
+                        venta.IDVenta = Convert.ToInt32(db.InsertWithIdentity(venta));
 
                         // 2. INSERTAR DETALLES Y ACTUALIZAR STOCK
                         foreach (var detalle in detalles)
                         {
-                            detalle.idventa = venta.idventa;
-                            db.Insert(detalle);
+                            detalle.IDVenta = venta.IDVenta;
 
-                            // ACTUALIZAR STOCK DEL PRODUCTO
+                            // VERIFICAR Y ACTUALIZAR STOCK DEL PRODUCTO
                             var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
                             if (producto != null)
                             {
-                                if (producto.Stock >= detalle.cantidad)
+                                if (producto.Stock >= detalle.Cantidad)
                                 {
-                                    producto.Stock -= detalle.cantidad;
+                                    // ACTUALIZAR STOCK
+                                    producto.Stock -= detalle.Cantidad;
                                     db.Update(producto);
+
+                                    // INSERTAR DETALLE
+                                    db.Insert(detalle);
                                 }
                                 else
                                 {
@@ -66,21 +62,27 @@ namespace MotoAccess.clases
                                     return false; // Stock insuficiente
                                 }
                             }
+                            else
+                            {
+                                transaction.Rollback();
+                                return false; // Producto no encontrado
+                            }
                         }
 
                         transaction.Commit();
                         return true;
                     }
-                    catch (Exception)
+                    catch (Exception ex)
                     {
                         transaction.Rollback();
+                        Console.WriteLine($"Error al registrar venta: {ex.Message}");
                         return false;
                     }
                 }
             }
         }
 
-        public bool modificar(Ventas venta, List<DetallesVentas> nuevosDetalles)
+        public bool Modificar(Ventas venta, List<DetallesVentas> nuevosDetalles)
         {
             using (var db = new Conexion())
             {
@@ -88,52 +90,56 @@ namespace MotoAccess.clases
                 {
                     try
                     {
-                        // 1. OBTENER VENTA EXISTENTE Y DETALLES ORIGINALES
-                        var ventaExistente = db._Ventas.FirstOrDefault(v => v.idventa == venta.idventa);
+                        // 1. OBTENER VENTA EXISTENTE
+                        var ventaExistente = db._Ventas.FirstOrDefault(v => v.IDVenta == venta.IDVenta);
                         if (ventaExistente == null)
                         {
                             transaction.Rollback();
                             return false;
                         }
 
+                        // 2. OBTENER DETALLES ORIGINALES
                         var detallesOriginales = db._DetallesVentas
-                            .Where(d => d.idventa == venta.idventa)
+                            .Where(d => d.IDVenta == venta.IDVenta)
                             .ToList();
 
-                        // 2. REVERTIR STOCK DE DETALLES ORIGINALES
+                        // 3. REVERTIR STOCK DE DETALLES ORIGINALES
                         foreach (var detalleOriginal in detallesOriginales)
                         {
                             var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalleOriginal.IDProducto);
                             if (producto != null)
                             {
-                                producto.Stock += detalleOriginal.cantidad;
+                                producto.Stock += detalleOriginal.Cantidad;
                                 db.Update(producto);
                             }
                         }
 
-                        // 3. ELIMINAR DETALLES ORIGINALES
+                        // 4. ELIMINAR DETALLES ORIGINALES
                         db._DetallesVentas
-                            .Where(d => d.idventa == venta.idventa)
+                            .Where(d => d.IDVenta == venta.IDVenta)
                             .Delete();
 
-                        // 4. ACTUALIZAR VENTA
-                        venta.Fecha = ventaExistente.Fecha; // Mantener fecha original
+                        // 5. ACTUALIZAR VENTA (mantener fecha original)
+                        venta.Fecha = ventaExistente.Fecha;
                         db.Update(venta);
 
-                        // 5. INSERTAR NUEVOS DETALLES Y ACTUALIZAR STOCK
+                        // 6. INSERTAR NUEVOS DETALLES Y ACTUALIZAR STOCK
                         foreach (var detalle in nuevosDetalles)
                         {
-                            detalle.idventa = venta.idventa;
-                            db.Insert(detalle);
+                            detalle.IDVenta = venta.IDVenta;
 
-                            // ACTUALIZAR STOCK DEL PRODUCTO
+                            // VERIFICAR Y ACTUALIZAR STOCK DEL PRODUCTO
                             var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
                             if (producto != null)
                             {
-                                if (producto.Stock >= detalle.cantidad)
+                                if (producto.Stock >= detalle.Cantidad)
                                 {
-                                    producto.Stock -= detalle.cantidad;
+                                    // ACTUALIZAR STOCK
+                                    producto.Stock -= detalle.Cantidad;
                                     db.Update(producto);
+
+                                    // INSERTAR DETALLE
+                                    db.Insert(detalle);
                                 }
                                 else
                                 {
@@ -141,34 +147,138 @@ namespace MotoAccess.clases
                                     return false; // Stock insuficiente
                                 }
                             }
+                            else
+                            {
+                                transaction.Rollback();
+                                return false; // Producto no encontrado
+                            }
                         }
 
                         transaction.Commit();
                         return true;
                     }
-                    catch (Exception)
+                    catch (Exception ex)
                     {
                         transaction.Rollback();
+                        Console.WriteLine($"Error al modificar venta: {ex.Message}");
                         return false;
                     }
                 }
             }
         }
 
-        // MÉTODO ELIMINAR REMOVIDO - LAS VENTAS NO SE ELIMINAN
-
         // MÉTODO PARA OBTENER DETALLES DE UNA VENTA
-        public List<DetallesVentas> obtenerDetalles(int IDVenta)
+        public List<DetallesVentas> ObtenerDetalles(int IDVenta)
         {
-            List<DetallesVentas> detalles = new List<DetallesVentas>();
             using (var db = new Conexion())
             {
-                detalles = db._DetallesVentas
-                    .LoadWith(d => d.idproducto)
-                    .Where(d => d.idventa == IDVenta)
+                return db._DetallesVentas
+                    .Where(d => d.IDVenta == IDVenta)
                     .ToList();
             }
-            return detalles;
-        } */
+        }
+
+        // MÉTODO PARA CONVERTIR COTIZACIÓN EN VENTA
+        public bool ConvertirCotizacionEnVenta(int IDCotizacion)
+        {
+            using (var db = new Conexion())
+            {
+                using (var transaction = db.BeginTransaction())
+                {
+                    try
+                    {
+                        Console.WriteLine($"=== CONVIRTIENDO COTIZACIÓN {IDCotizacion} ===");
+
+                        // 1. OBTENER COTIZACIÓN
+                        var cotizacion = db._Cotizaciones.FirstOrDefault(c => c.IDCotizacion == IDCotizacion);
+                        Console.WriteLine($"Cotización encontrada: {cotizacion != null}");
+
+                        if (cotizacion == null)
+                        {
+                            Console.WriteLine("❌ Cotización no existe");
+                            transaction.Rollback();
+                            return false;
+                        }
+
+                        // 2. OBTENER DETALLES
+                        var detallesCotizacion = db._DetallesCotizacion
+                            .Where(d => d.IDCotizacion == IDCotizacion)
+                            .ToList();
+                        Console.WriteLine($"Detalles encontrados: {detallesCotizacion.Count}");
+
+                        if (detallesCotizacion.Count == 0)
+                        {
+                            Console.WriteLine("❌ No hay detalles en la cotización");
+                            transaction.Rollback();
+                            return false;
+                        }
+
+                        // 3. CREAR VENTA
+                        var venta = new Ventas
+                        {
+                            Total = cotizacion.Total,
+                            Fecha = DateTime.Now,
+                            IDCotizacion = IDCotizacion
+                        };
+                        Console.WriteLine($"Creando venta con total: {venta.Total}");
+
+                        // 4. INSERTAR VENTA
+                        venta.IDVenta = Convert.ToInt32(db.InsertWithIdentity(venta));
+                        Console.WriteLine($"Venta creada ID: {venta.IDVenta}");
+
+                        // 5. CONVERTIR DETALLES
+                        foreach (var detalleCot in detallesCotizacion)
+                        {
+                            var detalleVenta = new DetallesVentas
+                            {
+                                IDVenta = venta.IDVenta,
+                                IDProducto = detalleCot.IDProducto,
+                                Cantidad = detalleCot.Cantidad
+                            };
+
+                            var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalleCot.IDProducto);
+                            Console.WriteLine($"Producto {detalleCot.IDProducto} - Stock: {producto?.Stock}, Cantidad: {detalleCot.Cantidad}");
+
+                            if (producto != null && producto.Stock >= detalleCot.Cantidad)
+                            {
+                                producto.Stock -= detalleCot.Cantidad;
+                                db.Update(producto);
+                                db.Insert(detalleVenta);
+                                Console.WriteLine($"Detalle convertido");
+                            }
+                            else
+                            {
+                                Console.WriteLine($"❌ Stock insuficiente para producto {detalleCot.IDProducto}");
+                                transaction.Rollback();
+                                return false;
+                            }
+                        }
+
+                        // 6. ELIMINAR DETALLES COTIZACIÓN
+                        var detallesEliminados = db._DetallesCotizacion
+                            .Where(d => d.IDCotizacion == IDCotizacion)
+                            .Delete();
+                        Console.WriteLine($"Detalles eliminados: {detallesEliminados}");
+
+                        // 7. ELIMINAR COTIZACIÓN
+                        var cotizacionEliminada = db._Cotizaciones
+                            .Where(c => c.IDCotizacion == IDCotizacion)
+                            .Delete();
+                        Console.WriteLine($"Cotización eliminada: {cotizacionEliminada}");
+
+                        transaction.Commit();
+                        Console.WriteLine("CONVERSIÓN EXITOSA");
+                        return true;
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"ERROR: {ex.Message}");
+                        Console.WriteLine($"StackTrace: {ex.StackTrace}");
+                        transaction.Rollback();
+                        return false;
+                    }
+                }
+            }
+        }
     }
 }

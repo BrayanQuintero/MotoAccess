@@ -15,7 +15,8 @@ namespace MotoAccess.clases
             using (var db = new Conexion())
             {
                 return db._Cotizaciones
-                    .FirstOrDefault(c => c.IDCotizacion == IDCotizacion);
+                    .FirstOrDefault(c => c.IDCotizacion == IDCotizacion
+                                      && c.Estado != "Pagada");
             }
         }
 
@@ -23,7 +24,10 @@ namespace MotoAccess.clases
         {
             using (var db = new Conexion())
             {
-                return db._Cotizaciones.ToList();
+                // Solo mostrar cotizaciones que NO estén "Pagadas"
+                return db._Cotizaciones
+                    .Where(c => c.Estado != "Pagada")
+                    .ToList();
             }
         }
 
@@ -127,29 +131,29 @@ namespace MotoAccess.clases
         {
             using (var db = new Conexion())
             {
-                using (var transaction = db.BeginTransaction())
+                try
                 {
-                    try
-                    {
-                        // 1. ELIMINAR DETALLES (CASCADE)
-                        db._DetallesCotizacion
-                            .Where(d => d.IDCotizacion == IDCotizacion)
-                            .Delete();
+                    // 1. Eliminar detalles
+                    var detallesEliminados = db._DetallesCotizacion
+                        .Where(d => d.IDCotizacion == IDCotizacion)
+                        .Delete();
 
-                        // 2. ELIMINAR COTIZACIÓN
-                        db._Cotizaciones
-                            .Where(c => c.IDCotizacion == IDCotizacion)
-                            .Delete();
+                    // 2. Eliminar cotización y CAPTURAR resultado
+                    var cotizacionesEliminadas = db._Cotizaciones
+                        .Where(c => c.IDCotizacion == IDCotizacion)
+                        .Delete();
 
-                        transaction.Commit();
-                        return true;
-                    }
-                    catch (Exception ex)
-                    {
-                        transaction.Rollback();
-                        Console.WriteLine($"Error al eliminar cotización: {ex.Message}");
-                        return false;
-                    }
+                    // 3. Solo retornar true si realmente se eliminó AL MENOS UNA cotización
+                    bool resultado = cotizacionesEliminadas > 0;
+
+                    Console.WriteLine($"Eliminación - Detalles: {detallesEliminados}, Cotizaciones: {cotizacionesEliminadas}, Resultado: {resultado}");
+
+                    return resultado;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error al eliminar: {ex.Message}");
+                    return false;
                 }
             }
         }

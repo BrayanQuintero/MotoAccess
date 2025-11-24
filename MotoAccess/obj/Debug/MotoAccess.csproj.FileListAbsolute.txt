@@ -167,3 +167,7 @@ C:\Users\laura\OneDrive\Documentos\UES\SEMESTRE 5\Ingeniería de Software\Elemen
 C:\Users\laura\OneDrive\Documentos\UES\SEMESTRE 5\Ingeniería de Software\Elemento 3\proyecto\MotoAccess\MotoAccess\obj\Debug\MotoAccess.csproj.Up2Date
 C:\Users\laura\OneDrive\Documentos\UES\SEMESTRE 5\Ingeniería de Software\Elemento 3\proyecto\MotoAccess\MotoAccess\obj\Debug\MotoAccess.exe
 C:\Users\laura\OneDrive\Documentos\UES\SEMESTRE 5\Ingeniería de Software\Elemento 3\proyecto\MotoAccess\MotoAccess\obj\Debug\MotoAccess.pdb
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\itextsharp.dll
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\USER\Downloads\PROYECTO_IS\MotoAccess\bin\Debug\itextsharp.xml

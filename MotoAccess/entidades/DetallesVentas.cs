@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LinqToDB.Mapping;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,8 +9,10 @@ namespace MotoAccess.entidades
 {
     public class DetallesVentas
     {
-        public int idventa { get; set; }      
-        public int idproducto { get; set; }   
-        public int cantidad { get; set; }
+        [PrimaryKey(1)]
+        public int IDVenta { get; set; }
+        [PrimaryKey(2)]
+        public int IDProducto { get; set; }   
+        public int Cantidad { get; set; }
     }
 }

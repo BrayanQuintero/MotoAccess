@@ -49,7 +49,7 @@
             this.btnBuscarProducto = new System.Windows.Forms.Button();
             this.txtIDProducto = new System.Windows.Forms.TextBox();
             this.lblIDProducto = new System.Windows.Forms.Label();
-            this.tblProductos = new System.Windows.Forms.DataGridView();
+            this.tblVentas = new System.Windows.Forms.DataGridView();
             this.IDVenta = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Total = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Fecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -92,7 +92,7 @@
             this.gbxBuscarVenta.SuspendLayout();
             this.gbxInfoProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblVentas)).BeginInit();
             this.gbxTablaVentas.SuspendLayout();
             this.gbxOp.SuspendLayout();
             this.gbxBuscarCotizacion.SuspendLayout();
@@ -151,6 +151,7 @@
             this.txtIDVenta.Name = "txtIDVenta";
             this.txtIDVenta.Size = new System.Drawing.Size(191, 28);
             this.txtIDVenta.TabIndex = 0;
+            this.txtIDVenta.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtIDVenta_KeyPress);
             // 
             // gbxInfoProducto
             // 
@@ -188,6 +189,7 @@
             0,
             0,
             0});
+            this.nudCantidad.ValueChanged += new System.EventHandler(this.nudCantidad_ValueChanged);
             // 
             // txtStock
             // 
@@ -311,6 +313,7 @@
             this.txtIDProducto.Name = "txtIDProducto";
             this.txtIDProducto.Size = new System.Drawing.Size(191, 27);
             this.txtIDProducto.TabIndex = 3;
+            this.txtIDProducto.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtIDProducto_KeyPress);
             // 
             // lblIDProducto
             // 
@@ -322,13 +325,13 @@
             this.lblIDProducto.TabIndex = 2;
             this.lblIDProducto.Text = "IDProducto";
             // 
-            // tblProductos
+            // tblVentas
             // 
-            this.tblProductos.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.tblVentas.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.tblProductos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.tblProductos.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
+            this.tblVentas.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.tblVentas.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
@@ -336,9 +339,9 @@
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.tblProductos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            this.tblProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.tblProductos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.tblVentas.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.tblVentas.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.tblVentas.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.IDVenta,
             this.Total,
             this.Fecha,
@@ -350,12 +353,12 @@
             dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.tblProductos.DefaultCellStyle = dataGridViewCellStyle2;
-            this.tblProductos.Location = new System.Drawing.Point(6, 13);
-            this.tblProductos.Name = "tblProductos";
-            this.tblProductos.RowHeadersVisible = false;
-            this.tblProductos.Size = new System.Drawing.Size(740, 294);
-            this.tblProductos.TabIndex = 42;
+            this.tblVentas.DefaultCellStyle = dataGridViewCellStyle2;
+            this.tblVentas.Location = new System.Drawing.Point(6, 13);
+            this.tblVentas.Name = "tblVentas";
+            this.tblVentas.RowHeadersVisible = false;
+            this.tblVentas.Size = new System.Drawing.Size(740, 294);
+            this.tblVentas.TabIndex = 42;
             // 
             // IDVenta
             // 
@@ -400,7 +403,7 @@
             // 
             this.gbxTablaVentas.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            this.gbxTablaVentas.Controls.Add(this.tblProductos);
+            this.gbxTablaVentas.Controls.Add(this.tblVentas);
             this.gbxTablaVentas.Controls.Add(this.btnEliminar);
             this.gbxTablaVentas.Location = new System.Drawing.Point(12, 356);
             this.gbxTablaVentas.Name = "gbxTablaVentas";
@@ -500,6 +503,8 @@
             this.txtPagaCon.Name = "txtPagaCon";
             this.txtPagaCon.Size = new System.Drawing.Size(161, 35);
             this.txtPagaCon.TabIndex = 65;
+            this.txtPagaCon.TextChanged += new System.EventHandler(this.txtPagaCon_TextChanged);
+            this.txtPagaCon.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtPagaCon_KeyPress);
             // 
             // lblPagaCon
             // 
@@ -654,6 +659,7 @@
             this.txtIDCotizacion.Name = "txtIDCotizacion";
             this.txtIDCotizacion.Size = new System.Drawing.Size(133, 28);
             this.txtIDCotizacion.TabIndex = 0;
+            this.txtIDCotizacion.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtIDCotizacion_KeyPress);
             // 
             // gbxMenu
             // 
@@ -890,7 +896,7 @@
             this.gbxInfoProducto.ResumeLayout(false);
             this.gbxInfoProducto.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblVentas)).EndInit();
             this.gbxTablaVentas.ResumeLayout(false);
             this.gbxOp.ResumeLayout(false);
             this.gbxOp.PerformLayout();
@@ -919,7 +925,7 @@
         private System.Windows.Forms.NumericUpDown nudCantidad;
         private System.Windows.Forms.Button btnAgregar;
         private System.Windows.Forms.Button btnBuscarVenta;
-        private System.Windows.Forms.DataGridView tblProductos;
+        private System.Windows.Forms.DataGridView tblVentas;
         private System.Windows.Forms.Button btnEliminar;
         private System.Windows.Forms.GroupBox gbxTablaVentas;
         private System.Windows.Forms.GroupBox gbxOp;

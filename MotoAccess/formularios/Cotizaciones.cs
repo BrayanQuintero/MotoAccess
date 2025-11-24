@@ -395,7 +395,22 @@ namespace InterfazCotizacion
 
         private void btnEliminarProducto_Click(object sender, EventArgs e)
         {
-
+            if (tblCotizaciones.CurrentRow != null && tblCotizaciones.DataSource == tablaDetalles)
+            {
+                // Verificar que la fila seleccionada tenga datos
+                if (tblCotizaciones.CurrentRow.Cells["IDProducto"].Value != null)
+                {
+                    int idProducto = Convert.ToInt32(tblCotizaciones.CurrentRow.Cells["IDProducto"].Value);
+                    detallesCotizacion.RemoveAll(d => d.IDProducto == idProducto);
+                    CargarDetallesEnDataGridView();
+                    CalcularTotales();
+                }
+            }
+            else
+            {
+                MessageBox.Show("Seleccione un producto de la lista para eliminar", "Advertencia",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
         }
 
         private void btnRegistrar_Click(object sender, EventArgs e)
@@ -508,23 +523,21 @@ namespace InterfazCotizacion
 
         private void CargarCotizaciones()
         {
-            // Configurar DataGridView para mostrar cotizaciones
-            tblCotizaciones.DataSource = null; // IMPORTANTE: Liberar el DataSource primero
-            tblCotizaciones.Columns.Clear();
 
-            // Agregar columnas para cotizaciones
+            // FORZAR recarga completa
+            tblCotizaciones.DataSource = null;
+            tblCotizaciones.Rows.Clear();
+            tblCotizaciones.Refresh();
+
+            // Agregar columnas
+            tblCotizaciones.Columns.Clear();
             tblCotizaciones.Columns.Add("IDCotizacion", "ID Cotización");
             tblCotizaciones.Columns.Add("Fecha", "Fecha");
             tblCotizaciones.Columns.Add("Total", "Total");
             tblCotizaciones.Columns.Add("Estado", "Estado");
 
+            // Cargar datos NUEVOS desde la base de datos
             var cotizaciones = managerCotizaciones.Buscar();
-
-            // Limpiar filas de forma segura
-            if (tblCotizaciones.Rows.Count > 0)
-            {
-                tblCotizaciones.Rows.Clear();
-            }
 
             foreach (var cotizacion in cotizaciones)
             {
@@ -535,6 +548,9 @@ namespace InterfazCotizacion
                     cotizacion.Estado
                 );
             }
+
+            // Forzar actualización visual
+            tblCotizaciones.Refresh();
         }
 
         private void CalcularTotales()
@@ -584,6 +600,7 @@ namespace InterfazCotizacion
             txtCambio.Text = 0.ToString("C2", new CultureInfo("es-MX"));
             chkDescuento.Checked = false;
             btnRegistrar.Text = "Registrar";
+            btnRegistrar.BackColor = Color.Green;
 
             // Volver a vista de cotizaciones
             CargarCotizaciones(); // Esto ahora funcionará correctamente
