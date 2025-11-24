@@ -11,7 +11,7 @@ namespace MotoAccess.entidades
 {
     public class Conexion : DataConnection
     {
-        public Conexion() : base("Brayan") { }
+        public Conexion() : base("Laura") { }
 
         public ITable<Usuarios> _Usuario { get { return this.GetTable<Usuarios>(); } }
         public ITable<Categorias> _Categoria { get { return this.GetTable<Categorias>(); } }
