@@ -133,15 +133,15 @@
             this.btnBuscarCotizacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnBuscarCotizacion.BackColor = System.Drawing.Color.DimGray;
             this.btnBuscarCotizacion.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarCotizacion.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnBuscarCotizacion.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
             this.btnBuscarCotizacion.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.btnBuscarCotizacion.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.btnBuscarCotizacion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscarCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnBuscarCotizacion.ForeColor = System.Drawing.Color.White;
-            this.btnBuscarCotizacion.Location = new System.Drawing.Point(368, 35);
+            this.btnBuscarCotizacion.Location = new System.Drawing.Point(368, 25);
             this.btnBuscarCotizacion.Name = "btnBuscarCotizacion";
-            this.btnBuscarCotizacion.Size = new System.Drawing.Size(88, 29);
+            this.btnBuscarCotizacion.Size = new System.Drawing.Size(88, 39);
             this.btnBuscarCotizacion.TabIndex = 37;
             this.btnBuscarCotizacion.Text = "Buscar";
             this.btnBuscarCotizacion.UseVisualStyleBackColor = false;
@@ -152,10 +152,10 @@
             this.txtBuscarCotizacion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtBuscarCotizacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscarCotizacion.Location = new System.Drawing.Point(159, 35);
+            this.txtBuscarCotizacion.Location = new System.Drawing.Point(159, 25);
             this.txtBuscarCotizacion.Multiline = true;
             this.txtBuscarCotizacion.Name = "txtBuscarCotizacion";
-            this.txtBuscarCotizacion.Size = new System.Drawing.Size(191, 28);
+            this.txtBuscarCotizacion.Size = new System.Drawing.Size(191, 38);
             this.txtBuscarCotizacion.TabIndex = 0;
             this.txtBuscarCotizacion.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtBuscarCotizacion_KeyPress);
             // 
@@ -233,7 +233,7 @@
             this.btnAgregarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnAgregarProducto.BackColor = System.Drawing.Color.DarkGreen;
             this.btnAgregarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAgregarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnAgregarProducto.FlatAppearance.BorderColor = System.Drawing.Color.DarkGreen;
             this.btnAgregarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.btnAgregarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnAgregarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -295,7 +295,7 @@
             this.btnBuscarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnBuscarProducto.BackColor = System.Drawing.Color.DimGray;
             this.btnBuscarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBuscarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnBuscarProducto.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
             this.btnBuscarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
             this.btnBuscarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DimGray;
             this.btnBuscarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -317,7 +317,7 @@
             this.txtIDProducto.Location = new System.Drawing.Point(159, 41);
             this.txtIDProducto.Multiline = true;
             this.txtIDProducto.Name = "txtIDProducto";
-            this.txtIDProducto.Size = new System.Drawing.Size(191, 27);
+            this.txtIDProducto.Size = new System.Drawing.Size(191, 33);
             this.txtIDProducto.TabIndex = 3;
             this.txtIDProducto.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtIDProducto_KeyPress);
             // 
@@ -350,8 +350,8 @@
             this.tblCotizaciones.AllowUserToResizeRows = false;
             this.tblCotizaciones.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.tblCotizaciones.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            this.tblProductos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
             dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
@@ -415,7 +415,7 @@
             this.btnEliminarProducto.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnEliminarProducto.BackColor = System.Drawing.Color.Red;
             this.btnEliminarProducto.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEliminarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnEliminarProducto.FlatAppearance.BorderColor = System.Drawing.Color.Red;
             this.btnEliminarProducto.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Firebrick;
             this.btnEliminarProducto.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
             this.btnEliminarProducto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -457,7 +457,7 @@
             this.btnRegistrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnRegistrar.BackColor = System.Drawing.Color.DarkBlue;
             this.btnRegistrar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRegistrar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnRegistrar.FlatAppearance.BorderColor = System.Drawing.Color.DarkBlue;
             this.btnRegistrar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.MidnightBlue;
             this.btnRegistrar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.RoyalBlue;
             this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -476,7 +476,7 @@
             this.btnLimpiar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnLimpiar.BackColor = System.Drawing.Color.Gray;
             this.btnLimpiar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnLimpiar.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnLimpiar.FlatAppearance.BorderColor = System.Drawing.Color.Gray;
             this.btnLimpiar.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
             this.btnLimpiar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Silver;
             this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -830,6 +830,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ControlLight;
             this.ClientSize = new System.Drawing.Size(1264, 681);
             this.Controls.Add(this.gbxMenu);
             this.Controls.Add(this.grbOp);
