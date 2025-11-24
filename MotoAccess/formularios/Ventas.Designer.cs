@@ -139,6 +139,7 @@
             this.btnBuscarVenta.TabIndex = 37;
             this.btnBuscarVenta.Text = "Buscar";
             this.btnBuscarVenta.UseVisualStyleBackColor = false;
+            this.btnBuscarVenta.Click += new System.EventHandler(this.btnBuscarVenta_Click);
             // 
             // txtIDVenta
             // 
@@ -236,6 +237,7 @@
             this.btnAgregar.TabIndex = 40;
             this.btnAgregar.Text = "Agregar";
             this.btnAgregar.UseVisualStyleBackColor = false;
+            this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
             // 
             // lblCantidad
             // 
@@ -297,6 +299,7 @@
             this.btnBuscarProducto.TabIndex = 36;
             this.btnBuscarProducto.Text = "Buscar";
             this.btnBuscarProducto.UseVisualStyleBackColor = false;
+            this.btnBuscarProducto.Click += new System.EventHandler(this.btnBuscarProducto_Click);
             // 
             // txtIDProducto
             // 
@@ -391,6 +394,7 @@
             this.btnEliminar.TabIndex = 43;
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = false;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
             // 
             // gbxTablaVentas
             // 
@@ -444,6 +448,7 @@
             this.btnLimpiar.TabIndex = 69;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = false;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // btnRegistrar
             // 
@@ -462,6 +467,7 @@
             this.btnRegistrar.TabIndex = 68;
             this.btnRegistrar.Text = "Registrar";
             this.btnRegistrar.UseVisualStyleBackColor = false;
+            this.btnRegistrar.Click += new System.EventHandler(this.btnRegistrar_Click);
             // 
             // txtCambio
             // 
@@ -584,6 +590,7 @@
             this.chkDescuento.TabIndex = 57;
             this.chkDescuento.Text = "Descuento";
             this.chkDescuento.UseVisualStyleBackColor = true;
+            this.chkDescuento.CheckedChanged += new System.EventHandler(this.chkDescuento_CheckedChanged);
             // 
             // lblVentas
             // 
@@ -635,6 +642,7 @@
             this.btnBuscarCotizacion.TabIndex = 37;
             this.btnBuscarCotizacion.Text = "Buscar";
             this.btnBuscarCotizacion.UseVisualStyleBackColor = false;
+            this.btnBuscarCotizacion.Click += new System.EventHandler(this.btnBuscarCotizacion_Click);
             // 
             // txtIDCotizacion
             // 

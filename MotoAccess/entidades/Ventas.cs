@@ -10,10 +10,10 @@ namespace MotoAccess.entidades
     public class Ventas
     {
         [PrimaryKey, Identity]
-        public int idventa { set; get; }
-        public int idcotizacion { set; get; }
+        public int IDVenta { set; get; }
+        public int IDCotizacion { set; get; }
         [Nullable]
-        public decimal total { set; get; }
+        public decimal Total { set; get; }
         public DateTime Fecha { set; get; }
         
 

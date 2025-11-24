@@ -187,6 +187,7 @@
             this.btnGenerar.TabIndex = 69;
             this.btnGenerar.Text = "Generar";
             this.btnGenerar.UseVisualStyleBackColor = false;
+            this.btnGenerar.Click += new System.EventHandler(this.btnGenerar_Click);
             // 
             // btnLimpiar
             // 
@@ -202,6 +203,7 @@
             this.btnLimpiar.TabIndex = 71;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = false;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // gbxTipoReporte
             // 
@@ -226,6 +228,7 @@
             this.rbtnProductos.TabStop = true;
             this.rbtnProductos.Text = "Productos";
             this.rbtnProductos.UseVisualStyleBackColor = true;
+            this.rbtnProductos.CheckedChanged += new System.EventHandler(this.rbtnProductos_CheckedChanged);
             // 
             // rbtnVentas
             // 
@@ -238,6 +241,7 @@
             this.rbtnVentas.TabStop = true;
             this.rbtnVentas.Text = "Ventas";
             this.rbtnVentas.UseVisualStyleBackColor = true;
+            this.rbtnVentas.CheckedChanged += new System.EventHandler(this.rbtnVentas_CheckedChanged);
             // 
             // lblMenuFecha
             // 
@@ -464,6 +468,7 @@
             this.gbxFechaFinal.TabIndex = 75;
             this.gbxFechaFinal.TabStop = false;
             this.gbxFechaFinal.Text = "Fecha de final";
+            this.gbxFechaFinal.Enter += new System.EventHandler(this.gbxFechaFinal_Enter);
             // 
             // timer1
             // 

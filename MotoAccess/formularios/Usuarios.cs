@@ -595,11 +595,11 @@ namespace MotoAccess
 
         }
 
-<<<<<<< HEAD
+
         private void tblUsuarios_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
+        }
 
-=======
         private void rbtnGerente_CheckedChanged(object sender, EventArgs e)
         {
             if (rbtnGerente.Checked)
@@ -616,7 +616,6 @@ namespace MotoAccess
         {
             if (rbtnEncargadoCaja.Checked)
                 ConfigurarPermisosPorRol("Encargado de caja");
->>>>>>> 94d0ac8455d46f6d6ec3d38f9b6de5e2ddc68895
         }
     }
 }

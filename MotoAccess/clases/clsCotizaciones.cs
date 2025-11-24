@@ -10,31 +10,24 @@ namespace MotoAccess.clases
 {
     public class clsCotizaciones
     {
-     /*   public Cotizaciones buscar(int IDCotizacion)
+        public Cotizaciones Buscar(int IDCotizacion)
         {
-            Cotizaciones cotizacion = new Cotizaciones();
             using (var db = new Conexion())
             {
-                cotizacion = db._Cotizaciones
-                    .LoadWith(c => c.DetallesCotizacion)
+                return db._Cotizaciones
                     .FirstOrDefault(c => c.IDCotizacion == IDCotizacion);
             }
-            return cotizacion;
         }
 
-        public List<Cotizaciones> buscar()
+        public List<Cotizaciones> Buscar()
         {
-            List<Cotizaciones> cotizaciones = new List<Cotizaciones>();
             using (var db = new Conexion())
             {
-                cotizaciones = db._Cotizaciones
-                    .LoadWith(c => c.DetallesCotizacion)
-                    .ToList();
+                return db._Cotizaciones.ToList();
             }
-            return cotizaciones;
         }
 
-        public bool registrar(Cotizaciones cotizacion, List<DetallesCotizacion> detalles)
+        public bool Registrar(Cotizaciones cotizacion, List<DetallesCotizacion> detalles)
         {
             using (var db = new Conexion())
             {
@@ -42,17 +35,17 @@ namespace MotoAccess.clases
                 {
                     try
                     {
-                        // 1. INSERTAR COTIZACIÓN
-                        cotizacion.idcotizacion = db.InsertWithInt32Identity(cotizacion);
+                        // 1. INSERTAR COTIZACIÓN (corregido)
+                        cotizacion.IDCotizacion = Convert.ToInt32(db.InsertWithIdentity(cotizacion));
 
-                        // 2. INSERTAR DETALLES (SOLO VERIFICAR STOCK, NO MODIFICAR)
+                        // 2. INSERTAR DETALLES (VERIFICAR STOCK)
                         foreach (var detalle in detalles)
                         {
-                            detalle.idcotizacion = cotizacion.idcotizacion;
+                            detalle.IDCotizacion = cotizacion.IDCotizacion;
 
                             // VERIFICAR STOCK DISPONIBLE
                             var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
-                            if (producto != null && producto.Stock < detalle.cantidad)
+                            if (producto != null && producto.Stock < detalle.Cantidad)
                             {
                                 transaction.Rollback();
                                 return false; // Stock insuficiente
@@ -64,16 +57,17 @@ namespace MotoAccess.clases
                         transaction.Commit();
                         return true;
                     }
-                    catch (Exception)
+                    catch (Exception ex)
                     {
                         transaction.Rollback();
+                        Console.WriteLine($"Error al registrar cotización: {ex.Message}");
                         return false;
                     }
                 }
             }
         }
 
-        public bool modificar(Cotizaciones cotizacion, List<DetallesCotizacion> nuevosDetalles)
+        public bool Modificar(Cotizaciones cotizacion, List<DetallesCotizacion> nuevosDetalles)
         {
             using (var db = new Conexion())
             {
@@ -82,7 +76,9 @@ namespace MotoAccess.clases
                     try
                     {
                         // 1. OBTENER COTIZACIÓN EXISTENTE
-                        var cotizacionExistente = db._Cotizaciones.FirstOrDefault(c => c.idcotizacion == cotizacion.idcotizacion);
+                        var cotizacionExistente = db._Cotizaciones
+                            .FirstOrDefault(c => c.IDCotizacion == cotizacion.IDCotizacion);
+
                         if (cotizacionExistente == null)
                         {
                             transaction.Rollback();
@@ -91,21 +87,21 @@ namespace MotoAccess.clases
 
                         // 2. ELIMINAR DETALLES EXISTENTES
                         db._DetallesCotizacion
-                            .Where(d => d.idcotizacion == cotizacion.idcotizacion)
+                            .Where(d => d.IDCotizacion == cotizacion.IDCotizacion)
                             .Delete();
 
-                        // 3. ACTUALIZAR COTIZACIÓN
-                        cotizacion.Fecha = cotizacionExistente.Fecha; // Mantener fecha original
+                        // 3. ACTUALIZAR COTIZACIÓN (mantener fecha original)
+                        cotizacion.Fecha = cotizacionExistente.Fecha;
                         db.Update(cotizacion);
 
                         // 4. INSERTAR NUEVOS DETALLES (VERIFICAR STOCK)
                         foreach (var detalle in nuevosDetalles)
                         {
-                            detalle.idcotizacion = cotizacion.idcotizacion;
+                            detalle.IDCotizacion = cotizacion.IDCotizacion;
 
                             // VERIFICAR STOCK DISPONIBLE
                             var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
-                            if (producto != null && producto.Stock < detalle.cantidad)
+                            if (producto != null && producto.Stock < detalle.Cantidad)
                             {
                                 transaction.Rollback();
                                 return false; // Stock insuficiente
@@ -117,16 +113,17 @@ namespace MotoAccess.clases
                         transaction.Commit();
                         return true;
                     }
-                    catch (Exception)
+                    catch (Exception ex)
                     {
                         transaction.Rollback();
+                        Console.WriteLine($"Error al modificar cotización: {ex.Message}");
                         return false;
                     }
                 }
             }
         }
 
-        public bool eliminar(int IDCotizacion)
+        public bool Eliminar(int IDCotizacion)
         {
             using (var db = new Conexion())
             {
@@ -136,22 +133,21 @@ namespace MotoAccess.clases
                     {
                         // 1. ELIMINAR DETALLES (CASCADE)
                         db._DetallesCotizacion
-                            .Where(d => d.idcotizacion == IDCotizacion)
+                            .Where(d => d.IDCotizacion == IDCotizacion)
                             .Delete();
 
                         // 2. ELIMINAR COTIZACIÓN
-                        var cotizacion = db._Cotizaciones.FirstOrDefault(c => c.idcotizacion == IDCotizacion);
-                        if (cotizacion != null)
-                        {
-                            db.Delete(cotizacion);
-                        }
+                        db._Cotizaciones
+                            .Where(c => c.IDCotizacion == IDCotizacion)
+                            .Delete();
 
                         transaction.Commit();
                         return true;
                     }
-                    catch (Exception)
+                    catch (Exception ex)
                     {
                         transaction.Rollback();
+                        Console.WriteLine($"Error al eliminar cotización: {ex.Message}");
                         return false;
                     }
                 }
@@ -159,99 +155,33 @@ namespace MotoAccess.clases
         }
 
         // MÉTODO PARA OBTENER DETALLES DE UNA COTIZACIÓN
-        public List<DetallesCotizacion> obtenerDetalles(int IDCotizacion)
+        public List<DetallesCotizacion> ObtenerDetalles(int IDCotizacion)
         {
-            List<DetallesCotizacion> detalles = new List<DetallesCotizacion>();
             using (var db = new Conexion())
             {
-                detalles = db._DetallesCotizacion
-                    .LoadWith(d => d.idproducto)
-                    .Where(d => d.idcotizacion == IDCotizacion)
+                return db._DetallesCotizacion
+                    .Where(d => d.IDCotizacion == IDCotizacion)
                     .ToList();
             }
-            return detalles;
         }
 
-        // MÉTODO PARA CONVERTIR COTIZACIÓN EN VENTA (Y ELIMINAR COTIZACIÓN)
-        public bool convertirEnVenta(int IDCotizacion)
+        // MÉTODO PARA OBTENER COTIZACIÓN COMPLETA CON DETALLES
+        public (Cotizaciones cotizacion, List<DetallesCotizacion> detalles) ObtenerCotizacionCompleta(int IDCotizacion)
         {
             using (var db = new Conexion())
             {
-                using (var transaction = db.BeginTransaction())
+                var cotizacion = db._Cotizaciones.FirstOrDefault(c => c.IDCotizacion == IDCotizacion);
+                var detalles = new List<DetallesCotizacion>();
+
+                if (cotizacion != null)
                 {
-                    try
-                    {
-                        // 1. OBTENER COTIZACIÓN Y SUS DETALLES
-                        var cotizacion = db._Cotizaciones.FirstOrDefault(c => c.idcotizacion == IDCotizacion);
-                        var detalles = db._DetallesCotizacion
-                            .Where(d => d.idcotizacion == IDCotizacion)
-                            .ToList();
-
-                        if (cotizacion == null || detalles.Count == 0)
-                        {
-                            transaction.Rollback();
-                            return false;
-                        }
-
-                        // 2. CREAR VENTA
-                        var venta = new Ventas
-                        {
-                            idcotizacion = IDCotizacion,
-                            total = cotizacion.total ?? 0,
-                            Fecha = DateTime.Now
-                        };
-
-                        // 3. CONVERTIR DETALLES DE COTIZACIÓN A DETALLES DE VENTA
-                        var detallesVenta = detalles.Select(d => new DetallesVentas
-                        {
-                            idproducto = d.idproducto,
-                            cantidad = d.cantidad
-                        }).ToList();
-
-                        // 4. REGISTRAR VENTA
-                        venta.idventa = db.InsertWithInt32Identity(venta);
-
-                        foreach (var detalle in detallesVenta)
-                        {
-                            detalle.idventa = venta.idventa;
-                            db.Insert(detalle);
-
-                            // ACTUALIZAR STOCK DEL PRODUCTO
-                            var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.idproducto);
-                            if (producto != null)
-                            {
-                                if (producto.Stock >= detalle.cantidad)
-                                {
-                                    producto.Stock -= detalle.cantidad;
-                                    db.Update(producto);
-                                }
-                                else
-                                {
-                                    transaction.Rollback();
-                                    return false; // Stock insuficiente
-                                }
-                            }
-                        }
-
-                        // 5. ELIMINAR COTIZACIÓN Y SUS DETALLES
-                        db._DetallesCotizacion
-                            .Where(d => d.idcotizacion == IDCotizacion)
-                            .Delete();
-
-                        db._Cotizaciones
-                            .Where(c => c.idcotizacion == IDCotizacion)
-                            .Delete();
-
-                        transaction.Commit();
-                        return true;
-                    }
-                    catch (Exception)
-                    {
-                        transaction.Rollback();
-                        return false;
-                    }
+                    detalles = db._DetallesCotizacion
+                        .Where(d => d.IDCotizacion == IDCotizacion)
+                        .ToList();
                 }
+
+                return (cotizacion, detalles);
             }
-        } */
+        }
     }
 }

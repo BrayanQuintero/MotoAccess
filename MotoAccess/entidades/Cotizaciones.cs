@@ -10,10 +10,10 @@ namespace MotoAccess.entidades
     public class Cotizaciones
     {
         [PrimaryKey, Identity]
-        public int idcotizacion { set; get; }
-        public decimal total { set; get; }
+        public int IDCotizacion { set; get; }
+        public decimal Total { set; get; }
         public DateTime Fecha { set; get; }
 
-        public string estado { set; get; }
+        public string Estado { set; get; }
     }
 }

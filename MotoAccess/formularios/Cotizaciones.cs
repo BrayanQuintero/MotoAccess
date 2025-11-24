@@ -1,8 +1,14 @@
 ﻿using InterfazProductos;
 using InterfazVenta;
 using MotoAccess;
+using MotoAccess.clases;
+using MotoAccess.entidades;
 using System;
+using System.Collections.Generic;
+using System.Data;
 using System.Drawing;
+using System.Globalization;
+using System.Linq;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
@@ -10,6 +16,15 @@ namespace InterfazCotizacion
 {
     public partial class frmCotizaciones : Form
     {
+        // Variables para manejar los datos
+        private List<DetallesCotizacion> detallesCotizacion = new List<DetallesCotizacion>();
+        private Cotizaciones cotizacionActual = null;
+        private clsCotizaciones managerCotizaciones = new clsCotizaciones();
+        private clsProductos managerProductos = new clsProductos();
+
+        // DataTable para mostrar detalles en el DataGridView
+        private System.Data.DataTable tablaDetalles = new System.Data.DataTable();
+
         // Importar la API de Windows para modificar los botones
         [DllImport("user32.dll")]
         private static extern IntPtr GetSystemMenu(IntPtr hWnd, bool bRevert);
@@ -28,6 +43,7 @@ namespace InterfazCotizacion
             IntPtr hMenu = GetSystemMenu(this.Handle, false);
             RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);
             mostrarPorRoles();
+            InicializarDataTable();
         }
 
         private void mostrarPorRoles()
@@ -51,6 +67,18 @@ namespace InterfazCotizacion
                     this.lblMenuReportes.Visible = false;
                     break;
             }
+        }
+
+
+        private void InicializarDataTable()
+        {
+            tablaDetalles = new System.Data.DataTable();
+            // Crear columnas para detalles
+            tablaDetalles.Columns.Add("IDProducto", typeof(int));
+            tablaDetalles.Columns.Add("Producto", typeof(string));
+            tablaDetalles.Columns.Add("Precio", typeof(decimal));
+            tablaDetalles.Columns.Add("Cantidad", typeof(int));
+            tablaDetalles.Columns.Add("Subtotal", typeof(decimal));
         }
         private void mouseEnterMenu(Label label)
         {
@@ -77,6 +105,53 @@ namespace InterfazCotizacion
                 e.Cancel = true;  // Cancela el cierre si no fue por la "X" (es decir, por código)
             }
         }
+
+        private void CargarDetalles()
+        {
+
+            // Configurar DataGridView para mostrar detalles
+            tblCotizaciones.DataSource = null; // IMPORTANTE: Liberar primero
+            tblCotizaciones.Columns.Clear();
+
+            // Si el DataTable no está inicializado, inicializarlo
+            if (tablaDetalles == null)
+            {
+                InicializarDataTable();
+            }
+            else
+            {
+                tablaDetalles.Clear();
+            }
+
+            // Llenar el DataTable con los detalles actuales
+            CargarDetallesEnDataGridView();
+
+            // Asignar el DataSource
+            tblCotizaciones.DataSource = tablaDetalles;
+        }
+
+        // NUEVO MÉTODO PARA LLENAR EL DATATABLE
+        private void CargarDetallesEnDataGridView()
+        {
+            tablaDetalles.Rows.Clear();
+
+            foreach (var detalle in detallesCotizacion)
+            {
+                var producto = managerProductos.buscar(detalle.IDProducto);
+                if (producto != null)
+                {
+                    decimal subtotal = producto.Precio * detalle.Cantidad;
+                    tablaDetalles.Rows.Add(
+                        detalle.IDProducto,
+                        producto.Nombre,
+                        producto.Precio,
+                        detalle.Cantidad,
+                        subtotal
+                    );
+                }
+            }
+        }
+
 
         private void lblMenuInicio_MouseEnter(object sender, EventArgs e)
         {
@@ -198,16 +273,330 @@ namespace InterfazCotizacion
             {
                 lblMenuUbicacion.Text = "Ubicación no disponible";
             }
+
+            // Mostrar cotizaciones al cargar el formulario
+            CargarCotizaciones();
         }
 
         private void btnBuscarCotizacion_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrEmpty(txtBuscarCotizacion.Text))
+            {
+                MessageBox.Show("Ingrese un ID de cotización", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
 
+            if (!int.TryParse(txtBuscarCotizacion.Text, out int idCotizacion))
+            {
+                MessageBox.Show("ID de cotización inválido", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            cotizacionActual = managerCotizaciones.Buscar(idCotizacion);
+
+            if (cotizacionActual != null)
+            {
+                // Cargar detalles de la cotización
+                detallesCotizacion = managerCotizaciones.ObtenerDetalles(idCotizacion);
+                CargarDetalles();
+                btnRegistrar.Text = "Modificar";
+                btnRegistrar.BackColor = Color.Orange;
+                CalcularTotales();
+            }
+            else
+            {
+                MessageBox.Show("Cotización no encontrada", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
         }
 
         private void lblMenuCotizaciones_Click(object sender, EventArgs e)
         {
 
         }
+
+        private void btnBuscarProducto_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(txtIDProducto.Text))
+            {
+                MessageBox.Show("Ingrese un ID de producto", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (!int.TryParse(txtIDProducto.Text, out int idProducto))
+            {
+                MessageBox.Show("ID de producto inválido", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            var producto = managerProductos.buscar(idProducto);
+
+            if (producto != null)
+            {
+                txtProducto.Text = producto.Nombre;
+                txtPrecio.Text = producto.Precio.ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
+                txtStock.Text = producto.Stock.ToString();
+                nudCantidad.Maximum = producto.Stock;
+                nudCantidad.Value = 1;
+            }
+            else
+            {
+                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                LimpiarCamposProducto();
+            }
+        }
+
+        private void btnAgregarProducto_Click(object sender, EventArgs e)
+        {
+
+            if (string.IsNullOrEmpty(txtIDProducto.Text) || string.IsNullOrEmpty(txtProducto.Text))
+            {
+                MessageBox.Show("Busque un producto primero", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (!int.TryParse(txtIDProducto.Text, out int idProducto))
+            {
+                MessageBox.Show("ID de producto inválido", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            // ALTERNATIVA MÁS SEGURA - Obtener el precio directamente del producto
+            var producto = managerProductos.buscar(idProducto);
+            if (producto == null)
+            {
+                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            decimal precio = producto.Precio; // Usar el precio directamente de la base de datos
+            int cantidad = (int)nudCantidad.Value;
+
+            // Verificar si el producto ya está en la lista
+            var detalleExistente = detallesCotizacion.FirstOrDefault(d => d.IDProducto == idProducto);
+
+            if (detalleExistente != null)
+            {
+                detalleExistente.Cantidad += cantidad;
+            }
+            else
+            {
+                detallesCotizacion.Add(new DetallesCotizacion
+                {
+                    IDProducto = idProducto,
+                    Cantidad = cantidad
+                });
+            }
+
+            // Cambiar a vista de detalles y cargar los datos
+            CargarDetalles();
+            CalcularTotales();
+            LimpiarCamposProducto();
+        }
+
+        private void btnEliminarProducto_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnRegistrar_Click(object sender, EventArgs e)
+        {
+            if (detallesCotizacion.Count == 0)
+            {
+                MessageBox.Show("Agregue al menos un producto", "Advertencia",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            // FORMA CORRECTA DE CONVERTIR EL TOTAL con cultura MXN
+            decimal total;
+            if (!decimal.TryParse(txtTotal.Text, NumberStyles.Currency, new CultureInfo("es-MX"), out total))
+            {
+                MessageBox.Show("Formato de total inválido", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+
+            // La línea problemática original era:
+            // decimal total = decimal.Parse(txtTotal.Text.Replace("$", "").Replace(",", ""));
+
+            if (cotizacionActual == null)
+            {
+                // NUEVA COTIZACIÓN
+                var nuevaCotizacion = new Cotizaciones
+                {
+                    Total = total,
+                    Fecha = DateTime.Now,
+                    Estado = "Pendiente"
+                };
+
+                if (managerCotizaciones.Registrar(nuevaCotizacion, detallesCotizacion))
+                {
+                    MessageBox.Show("Cotización registrada correctamente", "Éxito",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    LimpiarFormulario();
+                    CargarCotizaciones();
+                }
+                else
+                {
+                    MessageBox.Show("Error al registrar la cotización", "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+            else
+            {
+                // MODIFICAR COTIZACIÓN EXISTENTE
+                cotizacionActual.Total = total;
+
+                if (managerCotizaciones.Modificar(cotizacionActual, detallesCotizacion))
+                {
+                    MessageBox.Show("Cotización modificada correctamente", "Éxito",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    LimpiarFormulario();
+                    CargarCotizaciones();
+                }
+                else
+                {
+                    MessageBox.Show("Error al modificar la cotización", "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+        }
+
+        private void btnLimpiar_Click(object sender, EventArgs e)
+        {
+            LimpiarFormulario();
+        }
+
+        private void chkDescuento_CheckedChanged(object sender, EventArgs e)
+        {
+            CalcularTotales();
+        }
+
+        private void nudCantidad_ValueChanged(object sender, EventArgs e)
+        {
+            if (!string.IsNullOrEmpty(txtIDProducto.Text) && int.TryParse(txtIDProducto.Text, out int idProducto))
+            {
+                var producto = managerProductos.buscar(idProducto);
+                if (producto != null)
+                {
+                    int cantidad = (int)nudCantidad.Value;
+                    txtSubtotal.Text = (producto.Precio * cantidad).ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
+                }
+            }
+        }
+
+        private void txtBuscarCotizacion_KeyPress(object sender, KeyPressEventArgs e)
+        {
+           
+        }
+
+        private void txtIDProducto_KeyPress(object sender, KeyPressEventArgs e)
+        {
+
+        }
+
+        private void txtPagaCon_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtPagaCon_KeyPress(object sender, KeyPressEventArgs e)
+        {
+
+        }
+
+        // ========== MÉTODOS AUXILIARES ==========
+
+        private void CargarCotizaciones()
+        {
+            // Configurar DataGridView para mostrar cotizaciones
+            tblCotizaciones.DataSource = null; // IMPORTANTE: Liberar el DataSource primero
+            tblCotizaciones.Columns.Clear();
+
+            // Agregar columnas para cotizaciones
+            tblCotizaciones.Columns.Add("IDCotizacion", "ID Cotización");
+            tblCotizaciones.Columns.Add("Fecha", "Fecha");
+            tblCotizaciones.Columns.Add("Total", "Total");
+            tblCotizaciones.Columns.Add("Estado", "Estado");
+
+            var cotizaciones = managerCotizaciones.Buscar();
+
+            // Limpiar filas de forma segura
+            if (tblCotizaciones.Rows.Count > 0)
+            {
+                tblCotizaciones.Rows.Clear();
+            }
+
+            foreach (var cotizacion in cotizaciones)
+            {
+                tblCotizaciones.Rows.Add(
+                    cotizacion.IDCotizacion,
+                    cotizacion.Fecha.ToString("dd/MM/yyyy"),
+                    cotizacion.Total.ToString("C2", new CultureInfo("es-MX")),
+                    cotizacion.Estado
+                );
+            }
+        }
+
+        private void CalcularTotales()
+        {
+            decimal subtotal = 0;
+
+            foreach (DataRow row in tablaDetalles.Rows)
+            {
+                subtotal += Convert.ToDecimal(row["Subtotal"]);
+            }
+
+            txtSubtotal.Text = subtotal.ToString("C2", new CultureInfo("es-MX"));
+            // Cambio aquí
+
+            decimal descuento = 0;
+            if (chkDescuento.Checked)
+            {
+                descuento = subtotal * 0.10m;
+            }
+
+            txtDescuento.Text = descuento.ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
+
+            decimal total = subtotal - descuento;
+            txtTotal.Text = total.ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
+
+        }
+
+     
+
+        private void LimpiarFormulario()
+        {
+            cotizacionActual = null;
+            detallesCotizacion.Clear();
+            txtBuscarCotizacion.Clear();
+            LimpiarCamposProducto();
+
+            // Limpiar el DataTable de forma segura
+            if (tablaDetalles != null)
+            {
+                tablaDetalles.Clear();
+            }
+
+            txtSubtotal.Text = 0.ToString("C2", new CultureInfo("es-MX"));
+            txtDescuento.Text = 0.ToString("C2", new CultureInfo("es-MX"));
+            txtTotal.Text = 0.ToString("C2", new CultureInfo("es-MX"));
+            txtPagaCon.Text = 0.ToString("C2", new CultureInfo("es-MX"));
+            txtCambio.Text = 0.ToString("C2", new CultureInfo("es-MX"));
+            chkDescuento.Checked = false;
+            btnRegistrar.Text = "Registrar";
+
+            // Volver a vista de cotizaciones
+            CargarCotizaciones(); // Esto ahora funcionará correctamente
+        }
+
+        private void LimpiarCamposProducto()
+        {
+            txtIDProducto.Clear();
+            txtProducto.Clear();
+            txtPrecio.Clear();
+            txtStock.Clear();
+            nudCantidad.Value = 1;
+        }
+
     }
 }

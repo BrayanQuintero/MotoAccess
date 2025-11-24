@@ -208,5 +208,30 @@ namespace MotoAccess
         {
 
         }
+
+        private void gbxFechaFinal_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rbtnProductos_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rbtnVentas_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnGenerar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnLimpiar_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

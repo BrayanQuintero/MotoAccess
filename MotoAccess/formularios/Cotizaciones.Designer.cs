@@ -52,7 +52,7 @@
             this.txtIDProducto = new System.Windows.Forms.TextBox();
             this.lblIDProducto = new System.Windows.Forms.Label();
             this.grbTablaVentas = new System.Windows.Forms.GroupBox();
-            this.tblProductos = new System.Windows.Forms.DataGridView();
+            this.tblCotizaciones = new System.Windows.Forms.DataGridView();
             this.IDCotizacion = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Fecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Total = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -90,7 +90,7 @@
             this.grbInfoProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).BeginInit();
             this.grbTablaVentas.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblCotizaciones)).BeginInit();
             this.grbOp.SuspendLayout();
             this.gbxMenu.SuspendLayout();
             this.SuspendLayout();
@@ -157,6 +157,7 @@
             this.txtBuscarCotizacion.Name = "txtBuscarCotizacion";
             this.txtBuscarCotizacion.Size = new System.Drawing.Size(191, 28);
             this.txtBuscarCotizacion.TabIndex = 0;
+            this.txtBuscarCotizacion.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtBuscarCotizacion_KeyPress);
             // 
             // grbInfoProducto
             // 
@@ -194,6 +195,7 @@
             0,
             0,
             0});
+            this.nudCantidad.ValueChanged += new System.EventHandler(this.nudCantidad_ValueChanged);
             // 
             // txtStock
             // 
@@ -243,6 +245,7 @@
             this.btnAgregarProducto.TabIndex = 40;
             this.btnAgregarProducto.Text = "Agregar";
             this.btnAgregarProducto.UseVisualStyleBackColor = false;
+            this.btnAgregarProducto.Click += new System.EventHandler(this.btnAgregarProducto_Click);
             // 
             // lblCantidad
             // 
@@ -304,6 +307,7 @@
             this.btnBuscarProducto.TabIndex = 36;
             this.btnBuscarProducto.Text = "Buscar";
             this.btnBuscarProducto.UseVisualStyleBackColor = false;
+            this.btnBuscarProducto.Click += new System.EventHandler(this.btnBuscarProducto_Click);
             // 
             // txtIDProducto
             // 
@@ -315,6 +319,7 @@
             this.txtIDProducto.Name = "txtIDProducto";
             this.txtIDProducto.Size = new System.Drawing.Size(191, 27);
             this.txtIDProducto.TabIndex = 3;
+            this.txtIDProducto.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtIDProducto_KeyPress);
             // 
             // lblIDProducto
             // 
@@ -330,7 +335,7 @@
             // 
             this.grbTablaVentas.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            this.grbTablaVentas.Controls.Add(this.tblProductos);
+            this.grbTablaVentas.Controls.Add(this.tblCotizaciones);
             this.grbTablaVentas.Controls.Add(this.btnEliminarProducto);
             this.grbTablaVentas.Location = new System.Drawing.Point(18, 356);
             this.grbTablaVentas.Name = "grbTablaVentas";
@@ -338,14 +343,14 @@
             this.grbTablaVentas.TabIndex = 70;
             this.grbTablaVentas.TabStop = false;
             // 
-            // tblProductos
+            // tblCotizaciones
             // 
-            this.tblProductos.AllowUserToDeleteRows = false;
-            this.tblProductos.AllowUserToResizeColumns = false;
-            this.tblProductos.AllowUserToResizeRows = false;
-            this.tblProductos.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            this.tblCotizaciones.AllowUserToDeleteRows = false;
+            this.tblCotizaciones.AllowUserToResizeColumns = false;
+            this.tblCotizaciones.AllowUserToResizeRows = false;
+            this.tblCotizaciones.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.tblProductos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.tblCotizaciones.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
@@ -353,9 +358,9 @@
             dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.tblProductos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            this.tblProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.tblProductos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.tblCotizaciones.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.tblCotizaciones.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.tblCotizaciones.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.IDCotizacion,
             this.Fecha,
             this.Total,
@@ -367,9 +372,9 @@
             dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.tblProductos.DefaultCellStyle = dataGridViewCellStyle2;
-            this.tblProductos.Location = new System.Drawing.Point(6, 13);
-            this.tblProductos.Name = "tblProductos";
+            this.tblCotizaciones.DefaultCellStyle = dataGridViewCellStyle2;
+            this.tblCotizaciones.Location = new System.Drawing.Point(6, 13);
+            this.tblCotizaciones.Name = "tblCotizaciones";
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
@@ -377,13 +382,13 @@
             dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.tblProductos.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
-            this.tblProductos.RowHeadersVisible = false;
-            this.tblProductos.RowHeadersWidth = 60;
-            this.tblProductos.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            this.tblProductos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.tblProductos.Size = new System.Drawing.Size(736, 294);
-            this.tblProductos.TabIndex = 42;
+            this.tblCotizaciones.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            this.tblCotizaciones.RowHeadersVisible = false;
+            this.tblCotizaciones.RowHeadersWidth = 60;
+            this.tblCotizaciones.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            this.tblCotizaciones.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.tblCotizaciones.Size = new System.Drawing.Size(736, 294);
+            this.tblCotizaciones.TabIndex = 42;
             // 
             // IDCotizacion
             // 
@@ -422,6 +427,7 @@
             this.btnEliminarProducto.TabIndex = 43;
             this.btnEliminarProducto.Text = "Eliminar";
             this.btnEliminarProducto.UseVisualStyleBackColor = false;
+            this.btnEliminarProducto.Click += new System.EventHandler(this.btnEliminarProducto_Click);
             // 
             // grbOp
             // 
@@ -463,6 +469,7 @@
             this.btnRegistrar.TabIndex = 70;
             this.btnRegistrar.Text = "Registrar";
             this.btnRegistrar.UseVisualStyleBackColor = false;
+            this.btnRegistrar.Click += new System.EventHandler(this.btnRegistrar_Click);
             // 
             // btnLimpiar
             // 
@@ -481,6 +488,7 @@
             this.btnLimpiar.TabIndex = 69;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = false;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // txtCambio
             // 
@@ -514,6 +522,8 @@
             this.txtPagaCon.ReadOnly = true;
             this.txtPagaCon.Size = new System.Drawing.Size(161, 35);
             this.txtPagaCon.TabIndex = 65;
+            this.txtPagaCon.TextChanged += new System.EventHandler(this.txtPagaCon_TextChanged);
+            this.txtPagaCon.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtPagaCon_KeyPress);
             // 
             // lblPagaCon
             // 
@@ -604,6 +614,7 @@
             this.chkDescuento.TabIndex = 57;
             this.chkDescuento.Text = "Descuento";
             this.chkDescuento.UseVisualStyleBackColor = true;
+            this.chkDescuento.CheckedChanged += new System.EventHandler(this.chkDescuento_CheckedChanged);
             // 
             // gbxMenu
             // 
@@ -839,7 +850,7 @@
             this.grbInfoProducto.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudCantidad)).EndInit();
             this.grbTablaVentas.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.tblProductos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.tblCotizaciones)).EndInit();
             this.grbOp.ResumeLayout(false);
             this.grbOp.PerformLayout();
             this.gbxMenu.ResumeLayout(false);
@@ -868,7 +879,7 @@
         private System.Windows.Forms.TextBox txtIDProducto;
         private System.Windows.Forms.Label lblIDProducto;
         private System.Windows.Forms.GroupBox grbTablaVentas;
-        private System.Windows.Forms.DataGridView tblProductos;
+        private System.Windows.Forms.DataGridView tblCotizaciones;
         private System.Windows.Forms.Button btnEliminarProducto;
         private System.Windows.Forms.GroupBox grbOp;
         private System.Windows.Forms.Button btnLimpiar;

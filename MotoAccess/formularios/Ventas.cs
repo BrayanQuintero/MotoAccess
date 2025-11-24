@@ -203,5 +203,45 @@ namespace InterfazVenta
         {
 
         }
+
+        private void btnBuscarVenta_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBuscarCotizacion_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBuscarProducto_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnAgregar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnEliminar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnRegistrar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnLimpiar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chkDescuento_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
