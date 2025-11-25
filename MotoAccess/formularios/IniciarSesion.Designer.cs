@@ -76,13 +76,13 @@
             // 
             // btnIniciar
             // 
-            this.btnIniciar.BackColor = System.Drawing.Color.SteelBlue;
+            this.btnIniciar.BackColor = System.Drawing.Color.DarkBlue;
             this.btnIniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnIniciar.FlatAppearance.BorderSize = 0;
             this.btnIniciar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.RoyalBlue;
             this.btnIniciar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnIniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnIniciar.ForeColor = System.Drawing.Color.Black;
+            this.btnIniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnIniciar.ForeColor = System.Drawing.Color.White;
             this.btnIniciar.Location = new System.Drawing.Point(90, 379);
             this.btnIniciar.Name = "btnIniciar";
             this.btnIniciar.Size = new System.Drawing.Size(220, 33);
@@ -93,7 +93,7 @@
             // 
             // gbxInfo
             // 
-            this.gbxInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(249)))), ((int)(((byte)(248)))));
+            this.gbxInfo.BackColor = System.Drawing.SystemColors.ControlLight;
             this.gbxInfo.Controls.Add(this.lineaContra);
             this.gbxInfo.Controls.Add(this.lineaEmail);
             this.gbxInfo.Controls.Add(this.lblBienvenida);
@@ -126,11 +126,11 @@
             // 
             this.lblBienvenida.AutoSize = true;
             this.lblBienvenida.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBienvenida.Location = new System.Drawing.Point(22, 77);
+            this.lblBienvenida.Location = new System.Drawing.Point(107, 49);
             this.lblBienvenida.Name = "lblBienvenida";
-            this.lblBienvenida.Size = new System.Drawing.Size(351, 37);
+            this.lblBienvenida.Size = new System.Drawing.Size(203, 37);
             this.lblBienvenida.TabIndex = 1;
-            this.lblBienvenida.Text = "¡Bienvenido de nuevo!";
+            this.lblBienvenida.Text = "¡Bienvenido!";
             // 
             // pbxLogo
             // 
