@@ -102,10 +102,6 @@
             // 
             this.txtBuscarCategoria.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-
-            this.txtBuscarCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 25);
-
             this.txtBuscarCategoria.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtBuscarCategoria.Location = new System.Drawing.Point(156, 21);
             this.txtBuscarCategoria.Multiline = true;
@@ -408,13 +404,14 @@
             // lblMenuFecha
             // 
             this.lblMenuFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuFecha.AutoSize = true;
             this.lblMenuFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuFecha.ForeColor = System.Drawing.Color.White;
-            this.lblMenuFecha.Location = new System.Drawing.Point(800, 9);
+            this.lblMenuFecha.Location = new System.Drawing.Point(775, 13);
             this.lblMenuFecha.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuFecha.Name = "lblMenuFecha";
-            this.lblMenuFecha.Size = new System.Drawing.Size(146, 21);
+            this.lblMenuFecha.Size = new System.Drawing.Size(69, 20);
             this.lblMenuFecha.TabIndex = 4;
             this.lblMenuFecha.Text = "Fecha: ";
             this.lblMenuFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -422,13 +419,14 @@
             // lblMenuUbicacion
             // 
             this.lblMenuUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuUbicacion.AutoSize = true;
             this.lblMenuUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblMenuUbicacion.Location = new System.Drawing.Point(777, 30);
+            this.lblMenuUbicacion.Location = new System.Drawing.Point(775, 33);
             this.lblMenuUbicacion.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuUbicacion.Name = "lblMenuUbicacion";
-            this.lblMenuUbicacion.Size = new System.Drawing.Size(277, 36);
+            this.lblMenuUbicacion.Size = new System.Drawing.Size(93, 20);
             this.lblMenuUbicacion.TabIndex = 8;
             this.lblMenuUbicacion.Text = "Ubicacion:";
             this.lblMenuUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -436,13 +434,14 @@
             // lblMenuHora
             // 
             this.lblMenuHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMenuHora.AutoSize = true;
             this.lblMenuHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuHora.ForeColor = System.Drawing.Color.White;
-            this.lblMenuHora.Location = new System.Drawing.Point(955, 9);
+            this.lblMenuHora.Location = new System.Drawing.Point(940, 13);
             this.lblMenuHora.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuHora.Name = "lblMenuHora";
-            this.lblMenuHora.Size = new System.Drawing.Size(99, 21);
+            this.lblMenuHora.Size = new System.Drawing.Size(53, 20);
             this.lblMenuHora.TabIndex = 9;
             this.lblMenuHora.Text = "Hora:";
             this.lblMenuHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -504,6 +503,7 @@
             this.gbxInformacionProducto.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tblCategorias)).EndInit();
             this.gbxMenu.ResumeLayout(false);
+            this.gbxMenu.PerformLayout();
             this.ResumeLayout(false);
 
         }

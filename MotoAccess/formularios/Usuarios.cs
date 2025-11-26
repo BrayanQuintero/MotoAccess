@@ -427,7 +427,7 @@ namespace MotoAccess
                     usuario.permisos != usuarioOriginal.permisos;
 
                 if (!hayCambios)
-                {// NO muestra mensaje, solo limpia
+                {
                     limpiar();
                     return;
                 }
@@ -616,6 +616,11 @@ namespace MotoAccess
         {
             if (rbtnEncargadoCaja.Checked)
                 ConfigurarPermisosPorRol("Encargado de caja");
+        }
+
+        private void txtBuscarUsuario_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            textBoxEvent.numberKeyPress(e); 
         }
     }
 }

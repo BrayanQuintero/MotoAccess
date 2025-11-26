@@ -44,7 +44,7 @@ namespace InterfazProductos
             uploadImage = new UploadImage();
             cargarCategorias();
             llenarTabla();
-
+            this.txtIDProducto.Enabled = true;
             textBoxEvent = new TextBoxEvent();
         }
 
@@ -247,6 +247,7 @@ namespace InterfazProductos
 
             if (this.btnRegistrar.Text.Equals("Registrar"))
             {
+
                 if (productosManager.registrar(producto))
                 {
                     MessageBox.Show("Producto registrado", "Éxito",
@@ -406,7 +407,7 @@ namespace InterfazProductos
             this.pbxProducto.Image = null;
             this.btnRegistrar.BackColor = System.Drawing.Color.Green;
             this.btnRegistrar.Text = "Registrar";
-
+            this.txtIDProducto.Enabled = true;
             this.idBtnBuscar = -1024;
         }
 
@@ -436,6 +437,7 @@ namespace InterfazProductos
 
             this.btnRegistrar.BackColor = Color.Orange;
             this.btnRegistrar.Text = "Modificar";
+            this.txtIDProducto.Enabled = false;
 
         }
 
