@@ -86,6 +86,7 @@ namespace InterfazProductos
 
         private void Productos_FormClosing(object sender, FormClosingEventArgs e)
         {
+            //¿Se usa?
             if (e.CloseReason == CloseReason.UserClosing)
             {
                 // Finalmente, llamar a Application.Exit() para asegurarnos de que la aplicación se cierre
