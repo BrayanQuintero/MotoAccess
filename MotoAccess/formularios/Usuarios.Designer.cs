@@ -408,6 +408,7 @@
             this.txtBuscarUsuario.Size = new System.Drawing.Size(165, 35);
             this.txtBuscarUsuario.TabIndex = 0;
             this.txtBuscarUsuario.TextChanged += new System.EventHandler(this.txtBuscarUsuario_TextChanged);
+            this.txtBuscarUsuario.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtBuscarUsuario_KeyPress);
             // 
             // tblUsuarios
             // 
@@ -685,7 +686,7 @@
             this.lblMenuHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuHora.ForeColor = System.Drawing.Color.White;
-            this.lblMenuHora.Location = new System.Drawing.Point(949, 9);
+            this.lblMenuHora.Location = new System.Drawing.Point(936, 13);
             this.lblMenuHora.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuHora.Name = "lblMenuHora";
             this.lblMenuHora.Size = new System.Drawing.Size(53, 20);
@@ -699,7 +700,7 @@
             this.lblMenuUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblMenuUbicacion.Location = new System.Drawing.Point(771, 30);
+            this.lblMenuUbicacion.Location = new System.Drawing.Point(771, 33);
             this.lblMenuUbicacion.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuUbicacion.Name = "lblMenuUbicacion";
             this.lblMenuUbicacion.Size = new System.Drawing.Size(93, 20);
@@ -727,7 +728,7 @@
             this.lblMenuFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblMenuFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMenuFecha.ForeColor = System.Drawing.Color.White;
-            this.lblMenuFecha.Location = new System.Drawing.Point(796, 9);
+            this.lblMenuFecha.Location = new System.Drawing.Point(771, 13);
             this.lblMenuFecha.Margin = new System.Windows.Forms.Padding(0);
             this.lblMenuFecha.Name = "lblMenuFecha";
             this.lblMenuFecha.Size = new System.Drawing.Size(64, 20);

@@ -23,6 +23,7 @@ namespace InterfazVenta
         private clsVentas managerVentas = new clsVentas();
         private clsCotizaciones managerCotizaciones = new clsCotizaciones();
         private clsProductos managerProductos = new clsProductos();
+        private TextBoxEvent textBoxEvent;
 
         // DataTable para mostrar detalles en el DataGridView
         private System.Data.DataTable tablaDetalles = new System.Data.DataTable();
@@ -45,6 +46,7 @@ namespace InterfazVenta
             RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);
             mostrarPorRoles();
             InicializarDataTable();
+            textBoxEvent = new TextBoxEvent();
         }
         private void mostrarPorRoles()
         {
@@ -621,22 +623,22 @@ namespace InterfazVenta
 
         private void txtPagaCon_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void txtIDProducto_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void txtIDVenta_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void txtIDCotizacion_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void CargarVentas()
@@ -753,6 +755,11 @@ namespace InterfazVenta
         private void txtPagaCon_TextChanged(object sender, EventArgs e)
         {
             CalcularCambio();
+        }
+
+        private void txtIDCotizacion_TextChanged(object sender, EventArgs e)
+        {
+           
         }
     }
 }

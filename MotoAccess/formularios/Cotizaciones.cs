@@ -21,6 +21,7 @@ namespace InterfazCotizacion
         private Cotizaciones cotizacionActual = null;
         private clsCotizaciones managerCotizaciones = new clsCotizaciones();
         private clsProductos managerProductos = new clsProductos();
+        private TextBoxEvent textBoxEvent;
 
         // DataTable para mostrar detalles en el DataGridView
         private System.Data.DataTable tablaDetalles = new System.Data.DataTable();
@@ -44,6 +45,7 @@ namespace InterfazCotizacion
             RemoveMenu(hMenu, SC_CLOSE, MF_BYCOMMAND);
             mostrarPorRoles();
             InicializarDataTable();
+            textBoxEvent = new TextBoxEvent();
         }
 
         private void mostrarPorRoles()
@@ -501,12 +503,12 @@ namespace InterfazCotizacion
 
         private void txtBuscarCotizacion_KeyPress(object sender, KeyPressEventArgs e)
         {
-           
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void txtIDProducto_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         private void txtPagaCon_TextChanged(object sender, EventArgs e)
@@ -516,7 +518,7 @@ namespace InterfazCotizacion
 
         private void txtPagaCon_KeyPress(object sender, KeyPressEventArgs e)
         {
-
+            textBoxEvent.numberKeyPress(e);
         }
 
         // ========== MÉTODOS AUXILIARES ==========

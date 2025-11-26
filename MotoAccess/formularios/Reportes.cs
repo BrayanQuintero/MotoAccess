@@ -17,7 +17,7 @@ using iTextSharp.text;
 using iTextSharp.text.pdf;
 using System.IO;
 using System.Drawing.Imaging;
-using System.Windows.Forms;
+using System.Globalization;
 
 namespace MotoAccess
 {
@@ -190,7 +190,7 @@ namespace MotoAccess
                             producto.Nombre,
                             producto.categoria?.Nombre ?? "Sin categoría",
                             producto.Stock,
-                            producto.Precio,
+                            producto.Precio.ToString("C2", new CultureInfo("es-MX")),
                             producto.FechaRegistro.ToString("dd/MM/yyyy")
                         );
                     }
@@ -234,7 +234,7 @@ namespace MotoAccess
                         tblProductos.Rows.Add(
                             venta.IDVenta,
                             venta.Fecha.ToString("dd/MM/yyyy"),
-                            venta.Total,
+                            venta.Total.ToString("C2", new CultureInfo("es-MX")),
                             venta.IDCotizacion?.ToString() ?? "N/A"
                         );
                     }
@@ -524,9 +524,9 @@ namespace MotoAccess
                                 if (tblProductos.Columns[cell.ColumnIndex].HeaderText == "Precio" ||
                                     tblProductos.Columns[cell.ColumnIndex].HeaderText == "Total")
                                 {
-                                    if (decimal.TryParse(cellValue.Replace("$", "").Replace(",", ""), out decimal valor))
+                                    if (decimal.TryParse(cellValue, NumberStyles.Currency, new CultureInfo("es-MX"), out decimal valor))
                                     {
-                                        cellValue = valor.ToString("C2");
+                                        cellValue = valor.ToString("C2", new CultureInfo("es-MX"));
                                     }
                                 }
 

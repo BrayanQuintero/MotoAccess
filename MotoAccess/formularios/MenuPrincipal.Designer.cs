@@ -299,13 +299,14 @@
             // lblFecha
             // 
             this.lblFecha.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblFecha.AutoSize = true;
             this.lblFecha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFecha.ForeColor = System.Drawing.Color.White;
-            this.lblFecha.Location = new System.Drawing.Point(794, 9);
+            this.lblFecha.Location = new System.Drawing.Point(771, 13);
             this.lblFecha.Margin = new System.Windows.Forms.Padding(0);
             this.lblFecha.Name = "lblFecha";
-            this.lblFecha.Size = new System.Drawing.Size(146, 21);
+            this.lblFecha.Size = new System.Drawing.Size(64, 20);
             this.lblFecha.TabIndex = 4;
             this.lblFecha.Text = "Fecha:";
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -313,27 +314,30 @@
             // lblHora
             // 
             this.lblHora.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblHora.AutoSize = true;
             this.lblHora.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblHora.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblHora.ForeColor = System.Drawing.Color.White;
-            this.lblHora.Location = new System.Drawing.Point(949, 9);
+            this.lblHora.Location = new System.Drawing.Point(945, 13);
             this.lblHora.Margin = new System.Windows.Forms.Padding(0);
             this.lblHora.Name = "lblHora";
-            this.lblHora.Size = new System.Drawing.Size(99, 21);
+            this.lblHora.Size = new System.Drawing.Size(53, 20);
             this.lblHora.TabIndex = 9;
             this.lblHora.Text = "Hora:";
             this.lblHora.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblHora.Click += new System.EventHandler(this.lblHora_Click);
             // 
             // lblUbicacion
             // 
             this.lblUbicacion.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblUbicacion.AutoSize = true;
             this.lblUbicacion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(49)))), ((int)(((byte)(49)))));
             this.lblUbicacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblUbicacion.ForeColor = System.Drawing.Color.White;
-            this.lblUbicacion.Location = new System.Drawing.Point(771, 30);
+            this.lblUbicacion.Location = new System.Drawing.Point(771, 33);
             this.lblUbicacion.Margin = new System.Windows.Forms.Padding(0);
             this.lblUbicacion.Name = "lblUbicacion";
-            this.lblUbicacion.Size = new System.Drawing.Size(277, 35);
+            this.lblUbicacion.Size = new System.Drawing.Size(93, 20);
             this.lblUbicacion.TabIndex = 8;
             this.lblUbicacion.Text = "Ubicacion:";
             this.lblUbicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -404,6 +408,7 @@
             this.gbxMenuVertical.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbxUsuario)).EndInit();
             this.gbxMenuHorizontal.ResumeLayout(false);
+            this.gbxMenuHorizontal.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbxLogo)).EndInit();
             this.ResumeLayout(false);
 

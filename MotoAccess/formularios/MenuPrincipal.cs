@@ -124,5 +124,10 @@ namespace MotoAccess
             cotizaciones.Show();
             this.Hide();
         }
+
+        private void lblHora_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
