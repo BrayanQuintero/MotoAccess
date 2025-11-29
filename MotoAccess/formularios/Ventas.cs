@@ -283,7 +283,7 @@ namespace InterfazVenta
         {
             if (string.IsNullOrEmpty(txtIDVenta.Text))
             {
-                MessageBox.Show("Ingrese un ID de venta", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Ingrese el ID de venta", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -305,7 +305,7 @@ namespace InterfazVenta
             }
             else
             {
-                MessageBox.Show("Venta no encontrada", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Venta inexistente", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -359,7 +359,7 @@ namespace InterfazVenta
             }
             else
             {
-                MessageBox.Show("Cotización no encontrada", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Cotización inexistente", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -367,7 +367,7 @@ namespace InterfazVenta
         {
             if (string.IsNullOrEmpty(txtIDProducto.Text))
             {
-                MessageBox.Show("Ingrese un ID de producto", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Ingrese el ID de producto", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -389,7 +389,7 @@ namespace InterfazVenta
             }
             else
             {
-                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Producto inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 LimpiarCamposProducto();
             }
         }
@@ -398,7 +398,7 @@ namespace InterfazVenta
         {
             if (string.IsNullOrEmpty(txtIDProducto.Text) || string.IsNullOrEmpty(txtProducto.Text))
             {
-                MessageBox.Show("Busque un producto primero", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Busque un producto", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -411,7 +411,7 @@ namespace InterfazVenta
             var producto = managerProductos.buscar(idProducto);
             if (producto == null)
             {
-                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Producto inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -565,7 +565,7 @@ namespace InterfazVenta
 
                     if (managerVentas.Registrar(nuevaVenta, detallesVenta))
                     {
-                        MessageBox.Show("Venta registrada correctamente", "Éxito",
+                        MessageBox.Show("Venta realizada exitosamente", "Éxito",
                             MessageBoxButtons.OK, MessageBoxIcon.Information);
                         LimpiarFormulario();
                         CargarVentas();
@@ -583,7 +583,7 @@ namespace InterfazVenta
 
                     if (managerVentas.Modificar(ventaActual, detallesVenta))
                     {
-                        MessageBox.Show("Venta modificada correctamente", "Éxito",
+                        MessageBox.Show("Datos modificados exitosamente", "Éxito",
                             MessageBoxButtons.OK, MessageBoxIcon.Information);
                         LimpiarFormulario();
                         CargarVentas();

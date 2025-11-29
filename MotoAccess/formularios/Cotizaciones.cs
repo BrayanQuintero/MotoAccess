@@ -307,7 +307,7 @@ namespace InterfazCotizacion
             }
             else
             {
-                MessageBox.Show("Cotización no encontrada", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Cotización inexistente", "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -342,7 +342,7 @@ namespace InterfazCotizacion
             }
             else
             {
-                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Producto inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 LimpiarCamposProducto();
             }
         }
@@ -352,7 +352,7 @@ namespace InterfazCotizacion
 
             if (string.IsNullOrEmpty(txtIDProducto.Text) || string.IsNullOrEmpty(txtProducto.Text))
             {
-                MessageBox.Show("Busque un producto primero", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Busque un producto", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -366,7 +366,7 @@ namespace InterfazCotizacion
             var producto = managerProductos.buscar(idProducto);
             if (producto == null)
             {
-                MessageBox.Show("Producto no encontrado", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Producto inexistente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -447,7 +447,7 @@ namespace InterfazCotizacion
 
                 if (managerCotizaciones.Registrar(nuevaCotizacion, detallesCotizacion))
                 {
-                    MessageBox.Show("Cotización registrada correctamente", "Éxito",
+                    MessageBox.Show("Cotización realizada exitosamente", "Éxito",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                     LimpiarFormulario();
                     CargarCotizaciones();
@@ -465,7 +465,7 @@ namespace InterfazCotizacion
 
                 if (managerCotizaciones.Modificar(cotizacionActual, detallesCotizacion))
                 {
-                    MessageBox.Show("Cotización modificada correctamente", "Éxito",
+                    MessageBox.Show("Cotización modificada exitosamente", "Éxito",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                     LimpiarFormulario();
                     CargarCotizaciones();

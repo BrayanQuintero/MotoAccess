@@ -76,12 +76,13 @@ namespace MotoAccess
                 return false;
             }
 
-            if (!EsNombreValido(this.txtNombreCategoria.Text))
-            {
-                MessageBox.Show("El nombre solo debe contener letras y un espacio entre palabras", "Error",
-                                MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return false;
-            }
+            ////ELIMINAR
+            //if (!EsNombreValido(this.txtNombreCategoria.Text))
+            //{
+            //    MessageBox.Show("El nombre solo debe contener letras y un espacio entre palabras", "Error",
+            //                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            //    return false;
+            //}
 
             return true;
         }
@@ -97,14 +98,15 @@ namespace MotoAccess
         private bool validarNumeros()
         {
 
+            //ELIMINAR
             // Solo validar el campo de búsqueda cuando se use para buscar
-            if (!string.IsNullOrEmpty(txtBuscarCategoria.Text) &&
-                !int.TryParse(this.txtBuscarCategoria.Text, out int numero))
-            {
-                MessageBox.Show("El campo ID de búsqueda no es un número válido", "Error",
-                                MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return false;
-            }
+            //if (!string.IsNullOrEmpty(txtBuscarCategoria.Text) &&
+            //    !int.TryParse(this.txtBuscarCategoria.Text, out int numero))
+            //{
+            //    MessageBox.Show("El campo ID de búsqueda no es un número válido", "Error",
+            //                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            //    return false;
+            //}
 
             return true;
         }
@@ -136,16 +138,17 @@ namespace MotoAccess
 
         private void frmCategorias_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			if (e.CloseReason == CloseReason.UserClosing)
-			{
-				// Finalmente, llamar a Application.Exit() para asegurarnos de que la aplicación se cierre
-				Console.WriteLine("Cerrado por x desde categorias");
-				Application.Exit();
-			}
-			else
-			{
-				e.Cancel = true;  // Cancela el cierre si no fue por la "X" (es decir, por código)
-			}
+            //DUDOSO
+			//if (e.CloseReason == CloseReason.UserClosing)
+			//{
+			//	// Finalmente, llamar a Application.Exit() para asegurarnos de que la aplicación se cierre
+			//	Console.WriteLine("Cerrado por x desde categorias");
+			//	Application.Exit();
+			//}
+			//else
+			//{
+			//	e.Cancel = true;  // Cancela el cierre si no fue por la "X" (es decir, por código)
+			//}
 		}
 
 		private void lblMenuInicio_MouseEnter(object sender, EventArgs e)
@@ -296,11 +299,12 @@ namespace MotoAccess
             }
             else if (this.btnGuardar.Text.Equals("Modificar"))
             {
+                //DUDOSO
                 // Buscar la categoría original en base de datos
                 var categoriaOriginal = categoriasManager.Buscar(idBtnBuscar);
                 if (categoriaOriginal == null)
                 {
-                    MessageBox.Show("No se encontró la categoría para modificar.", "Error",
+                    MessageBox.Show("Categoría inexistente.", "Error",
                                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
@@ -385,7 +389,7 @@ namespace MotoAccess
             int IDCategoria;
             if (!int.TryParse(this.txtBuscarCategoria.Text, out IDCategoria))
             {
-                MessageBox.Show("El campo ID no es un número", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Ingrese el ID de la categoría", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 

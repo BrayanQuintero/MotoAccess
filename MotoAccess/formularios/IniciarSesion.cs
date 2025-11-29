@@ -40,16 +40,25 @@ namespace Formulario1
             {
                 txtContraseña.ForeColor = Color.Gray;
                 lineaContra.BackColor = Color.Black;
-
-            } else if (txtContraseña.Text.Equals("La contraseña es requerida") || txtContraseña.Text.Equals("Contraseña incorrecta")) {
-                lineaContra.BackColor = Color.Red;
-                txtContraseña.ForeColor = Color.Red;
-            }
-            else
+            } else
             {
                 txtContraseña.ForeColor = Color.DarkGreen;
                 lineaContra.BackColor = Color.DarkGreen;
             }
+            //if (txtContraseña.Text.Equals("Contraseña") || txtContraseña.Text.Equals(string.Empty))
+            //{
+            //    txtContraseña.ForeColor = Color.Gray;
+            //    lineaContra.BackColor = Color.Black;
+            //} 
+            //else if (txtContraseña.Text.Equals("La contraseña es requerida") || txtContraseña.Text.Equals("Contraseña incorrecta")) {
+            //    lineaContra.BackColor = Color.Red;
+            //    txtContraseña.ForeColor = Color.Red;
+            //}
+            //else
+            //{
+            //    txtContraseña.ForeColor = Color.DarkGreen;
+            //    lineaContra.BackColor = Color.DarkGreen;
+            //}
 
         }
 
@@ -76,7 +85,8 @@ namespace Formulario1
 
         private void txtEmail_Leave(object sender, EventArgs e)
         {
-            if (string.IsNullOrEmpty(txtEmail.Text)) {
+            if (string.IsNullOrEmpty(txtEmail.Text))
+            {
                 txtEmail.Text = "Email";
                 txtEmail.ForeColor = Color.Gray;
             }
@@ -86,7 +96,8 @@ namespace Formulario1
         {
             txtEmail.SelectionStart = txtEmail.Text.Length;
             txtEmail.SelectionLength = 0;
-            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals("El email no es valido") || txtEmail.Text.Equals("Correo no encontrado")) {
+            if (txtEmail.Text.Equals("Email") || txtEmail.Text.Equals("El email no es valido") || txtEmail.Text.Equals("Correo no encontrado"))
+            {
                 txtEmail.Text = "";
             }
         }
@@ -136,10 +147,18 @@ namespace Formulario1
         }
 
         private bool iniciarSesion(String email, String contraseña) {
+            if (string.IsNullOrWhiteSpace(contraseña) || contraseña == "Contraseña")
+            {
+                MessageBox.Show("La contraseña es requerida", "Advertencia",
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
             usuario = usuariosManager.buscarUsuarioPorEmail(email);
 
             if (usuario == null) {
                 MessageBox.Show("Email incorrecto","Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                lineaEmail.BackColor = Color.Red;
+                txtEmail.ForeColor = Color.Red;
                 return false;
             }
 
@@ -147,7 +166,11 @@ namespace Formulario1
                 return true;
             }
             MessageBox.Show("Contraseña incorrecta", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            lineaContra.BackColor = Color.Red;
+            txtContraseña.ForeColor = Color.Red;
             return false;
+
         }
+
     }
 }

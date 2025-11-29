@@ -362,17 +362,17 @@ namespace MotoAccess
             if (!validarDatos()) return;
 
             // Validar nombre
-            if (!EsNombreValido(txtNombre.Text))
-            {
-                MessageBox.Show("El nombre solo puede contener letras y un espacio entre palabras", "Error",
-                    MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
-            }
+            //if (!EsNombreValido(txtNombre.Text))
+            //{
+            //    MessageBox.Show("El nombre solo puede contener letras y un espacio entre palabras", "Error",
+            //        MessageBoxButtons.OK, MessageBoxIcon.Error);
+            //    return;
+            //}
 
             // Validar email directamente con tu método (sin modificar el texto)
             if (!textBoxEvent.comprobarFormatoEmail(txtEmail.Text.Trim()))
             {
-                MessageBox.Show("El formato del email no es válido", "Error",
+                MessageBox.Show("Formato inválido de Email", "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
@@ -403,7 +403,7 @@ namespace MotoAccess
                 }
                 else
                 {
-                    MessageBox.Show("Error al registrar el usuario - El email ya existe", "Error",
+                    MessageBox.Show("El Email ya existe", "Error",
                                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
@@ -411,12 +411,12 @@ namespace MotoAccess
             {
                 // Buscar el usuario original en base de datos
                 var usuarioOriginal = usuariosManager.buscar(idBtnBuscar);
-                if (usuarioOriginal == null)
-                {
-                    MessageBox.Show("No se encontró el usuario para modificar.", "Error",
-                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    return;
-                }
+                //if (usuarioOriginal == null)
+                //{
+                //    MessageBox.Show("No se encontró el usuario para modificar.", "Error",
+                //                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //    return;
+                //}
 
                 // Verificar si hay cambios
                 bool hayCambios =
@@ -433,7 +433,7 @@ namespace MotoAccess
                 }
                 // Confirmar antes de modificar
                 DialogResult confirm = MessageBox.Show(
-                    "¿Desea modificar este usuario?",
+                    "¿Desea modificar el usuario?",
                     "Confirmar modificación",
                     MessageBoxButtons.YesNo,
                     MessageBoxIcon.Question
@@ -448,13 +448,13 @@ namespace MotoAccess
                 usuario.idusuario = idBtnBuscar;
                 if (usuariosManager.modificar(usuario))
                 {
-                    MessageBox.Show("Datos modificados exitosamente", "Éxito",
+                    MessageBox.Show("Datos guardados exitosamente", "Éxito",
                                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                     llenarTabla();
                 }
                 else
                 {
-                    MessageBox.Show("Error al modificar el usuario - El email ya está en uso", "Error",
+                    MessageBox.Show("El email ya existe", "Error",
                                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
@@ -467,19 +467,19 @@ namespace MotoAccess
         {
             if (this.idBtnBuscar == -1024)
             {
-                MessageBox.Show("Ingresa el usuario primero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Busque a un usuario", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
             DialogResult resultado = MessageBox.Show(
-                "¿Desea eliminar este usuario?", "Confirmar",
+                "¿Desea eliminar el usuario?", "Confirmar",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (resultado == DialogResult.Yes)
             {
                 if (usuariosManager.eliminar(idBtnBuscar))
                 {
-                    MessageBox.Show("Usuario eliminado exitosamente", "Éxito",
+                    MessageBox.Show("Datos eliminados exitosamente", "Éxito",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else
@@ -503,7 +503,7 @@ namespace MotoAccess
             if (!int.TryParse(this.txtBuscarUsuario.Text, out IDusuario))
             {
                 string campo = txtBuscarUsuario.Name.Replace("txt", "");
-                MessageBox.Show($"El campo {campo} no es un numero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Ingrese el ID del usuario", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 

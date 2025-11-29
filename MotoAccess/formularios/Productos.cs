@@ -266,7 +266,7 @@ namespace InterfazProductos
                 var productoOriginal = productosManager.buscar(idBtnBuscar);
                 if (productoOriginal == null)
                 {
-                    MessageBox.Show("No se encontró el producto para modificar.", "Error",
+                    MessageBox.Show("Producto inexistente", "Error",
                                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
@@ -350,18 +350,18 @@ namespace InterfazProductos
         private bool validarNumeros() {
             if (!int.TryParse(this.txtPrecio.Text, out int numero)) {
                 string campo = txtPrecio.Name.Replace("txt", "");
-                MessageBox.Show($"El campo {campo} no es un numero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"El campo {campo} debe ser un número", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             if (!int.TryParse(this.txtStock.Text, out int numero2)) {
                 string campo = txtStock.Name.Replace("txt", "");
-                MessageBox.Show($"El campo {campo} no es un numero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"El campo {campo} debe ser un número", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             if (!int.TryParse(this.txtIDProducto.Text, out int numero3))
             {
                 string campo = txtIDProducto.Name.Replace("txt", "");
-                MessageBox.Show($"El campo {campo} no es un numero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"El campo {campo} debe ser un número", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
             return true;
@@ -417,7 +417,7 @@ namespace InterfazProductos
             if (!int.TryParse(this.txtBuscar.Text, out IDProducto))
             {
                 string campo = txtBuscar.Name.Replace("txt", "");
-                MessageBox.Show($"El campo {campo} no es un numero", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Ingrese el ID del producto", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -449,7 +449,7 @@ namespace InterfazProductos
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             if (this.idBtnBuscar == -1024) {
-                MessageBox.Show("Ingresa el IDProducto", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Ingresa el ID del producto", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 

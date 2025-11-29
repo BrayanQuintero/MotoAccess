@@ -564,7 +564,7 @@ namespace MotoAccess
                     total.SpacingBefore = 10f;
                     document.Add(total);
 
-                    MessageBox.Show($"Reporte generado exitosamente:\n{saveFileDialog.FileName}",
+                    MessageBox.Show($"Reporte guardado exitosamente:\n{saveFileDialog.FileName}",
                                   "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 catch (Exception ex)
