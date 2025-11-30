@@ -385,7 +385,7 @@ namespace InterfazVenta
                 txtPrecio.Text = producto.Precio.ToString("C2", new CultureInfo("es-MX"));
                 txtStock.Text = producto.Stock.ToString();
                 nudCantidad.Maximum = producto.Stock;
-                nudCantidad.Value = 1;
+                nudCantidad.Minimum = 1;
             }
             else
             {
@@ -415,10 +415,9 @@ namespace InterfazVenta
                 return;
             }
 
-            decimal precio = producto.Precio;
             int cantidad = (int)nudCantidad.Value;
 
-            // Verificar stock
+            // Verificar stock disponible para la cantidad solicitada
             if (producto.Stock < cantidad)
             {
                 MessageBox.Show("Stock insuficiente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -430,7 +429,7 @@ namespace InterfazVenta
 
             if (detalleExistente != null)
             {
-                // Verificar stock total
+                // Verificar stock total (existente + nuevo)
                 if (producto.Stock < detalleExistente.Cantidad + cantidad)
                 {
                     MessageBox.Show("Stock insuficiente para la cantidad solicitada", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -481,17 +480,6 @@ namespace InterfazVenta
                 return;
             }
 
-            // Verificar stock antes de registrar
-            foreach (var detalle in detallesVenta)
-            {
-                var producto = managerProductos.buscar(detalle.IDProducto);
-                if (producto == null || producto.Stock < detalle.Cantidad)
-                {
-                    MessageBox.Show($"Stock insuficiente para el producto {producto?.Nombre}", "Error",
-                        MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    return;
-                }
-            }
             // 1. VERIFICAR PAGO
             if (string.IsNullOrEmpty(txtPagaCon.Text) || txtPagaCon.Text == "$0.00")
             {
@@ -516,6 +504,18 @@ namespace InterfazVenta
             // Si hay una cotización seleccionada, usar el método MODIFICADO
             if (cotizacionSeleccionada != null && ventaActual == null)
             {
+                // VERIFICAR STOCK SOLO PARA COTIZACIONES
+                foreach (var detalle in detallesVenta)
+                {
+                    var producto = managerProductos.buscar(detalle.IDProducto);
+                    if (producto == null || producto.Stock < detalle.Cantidad)
+                    {
+                        MessageBox.Show($"Stock insuficiente para el producto {producto?.Nombre}", "Error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        return;
+                    }
+                }
+
                 // Crear venta con los detalles ACTUALES (no los originales de la cotización)
                 var nuevaVenta = new Ventas
                 {
@@ -555,6 +555,18 @@ namespace InterfazVenta
                 // Código original para ventas normales o modificación
                 if (ventaActual == null)
                 {
+                    // VERIFICAR STOCK SOLO PARA NUEVAS VENTAS
+                    foreach (var detalle in detallesVenta)
+                    {
+                        var producto = managerProductos.buscar(detalle.IDProducto);
+                        if (producto == null || producto.Stock < detalle.Cantidad)
+                        {
+                            MessageBox.Show($"Stock insuficiente para el producto {producto?.Nombre}", "Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
+                    }
+
                     // NUEVA VENTA NORMAL (sin cotización)
                     var nuevaVenta = new Ventas
                     {
@@ -578,20 +590,103 @@ namespace InterfazVenta
                 }
                 else
                 {
-                    // MODIFICAR VENTA EXISTENTE
+                    // MODIFICAR VENTA EXISTENTE - CON VALIDACIÓN DE CAMBIOS
+                    var detallesOriginales = managerVentas.ObtenerDetalles(ventaActual.IDVenta);
+
+                    // Verificar si hay cambios
+                    bool hayCambios = false;
+
+                    // Verificar cambio en total
+                    if (ventaActual.Total != total)
+                    {
+                        hayCambios = true;
+                    }
+                    else
+                    {
+                        // Verificar cambios en detalles (solo si el total es igual)
+                        if (detallesVenta.Count != detallesOriginales.Count)
+                        {
+                            hayCambios = true;
+                        }
+                        else
+                        {
+                            // Comparar cada detalle
+                            for (int i = 0; i < detallesVenta.Count; i++)
+                            {
+                                var detalleNuevo = detallesVenta[i];
+                                var detalleOriginal = detallesOriginales[i];
+
+                                if (detalleNuevo.IDProducto != detalleOriginal.IDProducto ||
+                                    detalleNuevo.Cantidad != detalleOriginal.Cantidad)
+                                {
+                                    hayCambios = true;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+
+                    if (!hayCambios)
+                    {
+                        LimpiarFormulario();
+                        return; // ← Aquí se sale SIN verificar stock
+                    }
+
+                    // SOLO VERIFICAR STOCK SI HAY CAMBIOS
+                    foreach (var detalle in detallesVenta)
+                    {
+                        var producto = managerProductos.buscar(detalle.IDProducto);
+                        if (producto == null)
+                        {
+                            MessageBox.Show($"Producto {detalle.IDProducto} no encontrado", "Error",
+                                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
+
+                        // Encontrar la cantidad original de este producto
+                        var detalleOriginal = detallesOriginales.FirstOrDefault(d => d.IDProducto == detalle.IDProducto);
+                        int cantidadOriginal = detalleOriginal?.Cantidad ?? 0;
+
+                        // Calcular la diferencia de stock necesaria
+                        int diferenciaStock = detalle.Cantidad - cantidadOriginal;
+
+                        // Verificar si hay suficiente stock para la diferencia
+                        if (diferenciaStock > 0 && producto.Stock < diferenciaStock)
+                        {
+                            MessageBox.Show($"Stock insuficiente para modificar el producto {producto.Nombre}. " +
+                                          $"Se necesitan {diferenciaStock} unidades adicionales, pero solo hay {producto.Stock} disponibles",
+                                          "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            return;
+                        }
+                    }
+
+                    // Confirmar antes de modificar
+                    DialogResult confirm = MessageBox.Show(
+                        "¿Desea modificar esta venta?",
+                        "Confirmar modificación",
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Question
+                    );
+
+                    if (confirm != DialogResult.Yes)
+                    {
+                        LimpiarFormulario();
+                        return;
+                    }
+
                     ventaActual.Total = total;
 
                     if (managerVentas.Modificar(ventaActual, detallesVenta))
                     {
                         MessageBox.Show("Datos modificados exitosamente", "Éxito",
-                            MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                        MessageBoxButtons.OK, MessageBoxIcon.Information);
                         LimpiarFormulario();
                         CargarVentas();
                     }
                     else
                     {
                         MessageBox.Show("Error al modificar la venta", "Error",
-                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                        MessageBoxButtons.OK, MessageBoxIcon.Error);
                     }
                 }
             }

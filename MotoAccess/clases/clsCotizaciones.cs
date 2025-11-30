@@ -39,23 +39,22 @@ namespace MotoAccess.clases
                 {
                     try
                     {
-                        // 1. INSERTAR COTIZACIÓN (corregido)
+                        // 1. INSERTAR COTIZACIÓN
                         cotizacion.IDCotizacion = Convert.ToInt32(db.InsertWithIdentity(cotizacion));
 
-                        // 2. INSERTAR DETALLES (VERIFICAR STOCK)
+                        // 2. INSERTAR DETALLES SIN VERIFICAR STOCK
                         foreach (var detalle in detalles)
                         {
                             detalle.IDCotizacion = cotizacion.IDCotizacion;
-
-                            // VERIFICAR STOCK DISPONIBLE
-                            var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
-                            if (producto != null && producto.Stock < detalle.Cantidad)
-                            {
-                                transaction.Rollback();
-                                return false; // Stock insuficiente
-                            }
-
                             db.Insert(detalle);
+
+                            // ELIMINADO: Verificación de stock
+                            // var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
+                            // if (producto != null && producto.Stock < detalle.Cantidad)
+                            // {
+                            //     transaction.Rollback();
+                            //     return false; // Stock insuficiente
+                            // }
                         }
 
                         transaction.Commit();
@@ -98,20 +97,19 @@ namespace MotoAccess.clases
                         cotizacion.Fecha = cotizacionExistente.Fecha;
                         db.Update(cotizacion);
 
-                        // 4. INSERTAR NUEVOS DETALLES (VERIFICAR STOCK)
+                        // 4. INSERTAR NUEVOS DETALLES SIN VERIFICAR STOCK
                         foreach (var detalle in nuevosDetalles)
                         {
                             detalle.IDCotizacion = cotizacion.IDCotizacion;
-
-                            // VERIFICAR STOCK DISPONIBLE
-                            var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
-                            if (producto != null && producto.Stock < detalle.Cantidad)
-                            {
-                                transaction.Rollback();
-                                return false; // Stock insuficiente
-                            }
-
                             db.Insert(detalle);
+
+                            // ELIMINADO: Verificación de stock
+                            // var producto = db._Productos.FirstOrDefault(p => p.IDProducto == detalle.IDProducto);
+                            // if (producto != null && producto.Stock < detalle.Cantidad)
+                            // {
+                            //     transaction.Rollback();
+                            //     return false; // Stock insuficiente
+                            // }
                         }
 
                         transaction.Commit();

@@ -338,7 +338,7 @@ namespace InterfazCotizacion
                 txtPrecio.Text = producto.Precio.ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
                 txtStock.Text = producto.Stock.ToString();
                 nudCantidad.Maximum = producto.Stock;
-                nudCantidad.Value = 1;
+                nudCantidad.Minimum = 1;
             }
             else
             {
@@ -432,9 +432,6 @@ namespace InterfazCotizacion
                 return;
             }
 
-            // La línea problemática original era:
-            // decimal total = decimal.Parse(txtTotal.Text.Replace("$", "").Replace(",", ""));
-
             if (cotizacionActual == null)
             {
                 // NUEVA COTIZACIÓN
@@ -460,7 +457,62 @@ namespace InterfazCotizacion
             }
             else
             {
-                // MODIFICAR COTIZACIÓN EXISTENTE
+                // MODIFICAR COTIZACIÓN EXISTENTE - CON VALIDACIÓN DE CAMBIOS
+                var detallesOriginales = managerCotizaciones.ObtenerDetalles(cotizacionActual.IDCotizacion);
+
+                // Verificar si hay cambios
+                bool hayCambios = false;
+
+                // Verificar cambio en total
+                if (cotizacionActual.Total != total)
+                {
+                    hayCambios = true;
+                }
+                else
+                {
+                    // Verificar cambios en detalles (solo si el total es igual)
+                    if (detallesCotizacion.Count != detallesOriginales.Count)
+                    {
+                        hayCambios = true;
+                    }
+                    else
+                    {
+                        // Comparar cada detalle
+                        for (int i = 0; i < detallesCotizacion.Count; i++)
+                        {
+                            var detalleNuevo = detallesCotizacion[i];
+                            var detalleOriginal = detallesOriginales[i];
+
+                            if (detalleNuevo.IDProducto != detalleOriginal.IDProducto ||
+                                detalleNuevo.Cantidad != detalleOriginal.Cantidad)
+                            {
+                                hayCambios = true;
+                                break;
+                            }
+                        }
+                    }
+                }
+
+                if (!hayCambios)
+                {
+                    LimpiarFormulario();
+                    return;
+                }
+
+                // Confirmar antes de modificar
+                DialogResult confirm = MessageBox.Show(
+                    "¿Desea modificar esta cotización?",
+                    "Confirmar modificación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question
+                );
+
+                if (confirm != DialogResult.Yes)
+                {
+                    LimpiarFormulario();
+                    return;
+                }
+
                 cotizacionActual.Total = total;
 
                 if (managerCotizaciones.Modificar(cotizacionActual, detallesCotizacion))
