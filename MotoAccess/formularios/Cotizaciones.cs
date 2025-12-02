@@ -337,7 +337,7 @@ namespace InterfazCotizacion
                 txtProducto.Text = producto.Nombre;
                 txtPrecio.Text = producto.Precio.ToString("C2", new CultureInfo("es-MX")); // Cambio aquí
                 txtStock.Text = producto.Stock.ToString();
-                nudCantidad.Maximum = producto.Stock;
+                nudCantidad.Maximum = 999999;
                 nudCantidad.Minimum = 1;
             }
             else
